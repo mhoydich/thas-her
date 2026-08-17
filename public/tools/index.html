@@ -1,0 +1,1840 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE PRO SHOP — THAS HER</title>
+<meta name="description" content="THE PRO SHOP: every interactive tool from THAS HER, the ladies pickleball monthly — the firefight trainer, stack planner, kitchen metronome, serve judge, doubles vows, scout desk, and the ladder read live.">
+<meta property="og:title" content="THE PRO SHOP — every THAS HER tool">
+<meta property="og:description" content="Seven tools from nine issues of the ladies pickleball monthly, on one page, forever.">
+<meta property="og:url" content="https://thasher.xyz/tools/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/tools/">
+<meta name="theme-color" content="#5F9EAE">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23DCCE52' stroke='%231C1B17' stroke-width='2'/><circle cx='11' cy='12' r='2' fill='%231C1B17'/><circle cx='20' cy='11' r='2' fill='%231C1B17'/><circle cx='16' cy='19' r='2' fill='%231C1B17'/><circle cx='23' cy='19' r='2' fill='%231C1B17'/><circle cx='9' cy='20' r='2' fill='%231C1B17'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5F9EAE; --teal-deep:#33646F; --acid:#DCCE52; --coral:#D94F38;
+    --paper:#F2E8D0; --pink:#D96A8A; --ink:#1C1B17;
+    --mono:"Departure Mono", ui-monospace, Menlo, "Courier New", monospace;
+    --serif: Georgia, "Times New Roman", serif;
+    --display:"Anton", "Arial Narrow", Impact, sans-serif;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ background:var(--teal-deep); scroll-behavior:smooth; }
+  body{ background:var(--teal); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; overflow-x:hidden; position:relative; }
+  ::selection{ background:var(--acid); color:var(--ink); }
+
+  body::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.11 0 0 0 0 0.105 0 0 0 0 0.09 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:280px 280px;
+  }
+
+  .sheet{ max-width:1080px; margin:0 auto; padding:0 20px 0; }
+
+  header{ position:relative; overflow:hidden; border-bottom:4px solid var(--ink); }
+  .mast-eyebrow{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--paper);
+    padding:14px 0 0; flex-wrap:wrap;
+  }
+  .mast-eyebrow b{ color:var(--acid); font-weight:400; }
+  .masthead{
+    font-family:var(--display); font-size:clamp(60px, 14vw, 170px);
+    line-height:.85; letter-spacing:-.005em; color:var(--acid);
+    text-shadow:5px 4px 0 var(--teal-deep);
+    margin:8px 0 -0.1em -0.02em; user-select:none; white-space:nowrap;
+  }
+  .mast-sub{
+    position:absolute; right:20px; bottom:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--paper);
+    background:var(--ink); padding:5px 9px;
+  }
+
+  .net{
+    height:56px; border-top:3px solid var(--ink); border-bottom:3px solid var(--ink);
+    background:
+      repeating-linear-gradient(63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      repeating-linear-gradient(-63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      var(--teal);
+  }
+  .net.thin{ height:30px; }
+
+  .coverlines{ display:flex; flex-wrap:wrap; gap:0; border-bottom:4px solid var(--ink); background:var(--paper); }
+  .coverlines a{
+    flex:1 1 150px; padding:12px 14px;
+    font-family:var(--display); font-size:clamp(13px, 1.5vw, 17px); text-transform:uppercase; letter-spacing:.02em;
+    color:var(--ink); text-decoration:none; border-right:3px solid var(--ink);
+    display:flex; align-items:baseline; gap:8px;
+  }
+  .coverlines a:last-child{ border-right:none; }
+  .coverlines a:hover{ background:var(--acid); }
+  .coverlines .pg{ font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:var(--coral); }
+
+  section{ padding:52px 0; position:relative; }
+  .kicker{
+    font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--paper); display:inline-block; background:var(--teal-deep); padding:5px 10px; margin-bottom:14px;
+  }
+  h2{
+    font-family:var(--display); font-size:clamp(38px, 6vw, 66px); line-height:.9; text-transform:uppercase;
+    color:var(--paper); text-shadow:4px 3px 0 var(--coral);
+    text-wrap:balance; margin-bottom:14px;
+  }
+  h3{ font-family:var(--display); font-size:22px; text-transform:uppercase; letter-spacing:.02em; margin-bottom:8px; }
+  .standfirst{ font-style:italic; font-size:clamp(17px, 2vw, 21px); line-height:1.4; max-width:38em; margin-bottom:24px; }
+  .fromissue{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:16px; }
+  .fromissue a{ color:var(--coral); }
+
+  .shell{ background:var(--paper); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); }
+  .shell-head{
+    border-bottom:4px solid var(--ink); padding:18px 24px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .shell-head h3{ margin:0; font-size:clamp(22px,3vw,32px); }
+  .shell-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; }
+
+  .btn{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:.03em; font-size:17px;
+    background:var(--acid); color:var(--ink); border:3px solid var(--ink); box-shadow:5px 5px 0 var(--ink);
+    padding:11px 20px; cursor:pointer; transition:transform .06s ease, box-shadow .06s ease;
+    text-decoration:none; display:inline-block;
+  }
+  .btn:hover{ transform:translate(2px,2px); box-shadow:3px 3px 0 var(--ink); }
+  .btn:active{ transform:translate(5px,5px); box-shadow:0 0 0 var(--ink); }
+  .btn.coral{ background:var(--coral); color:var(--paper); }
+  .btn.rose{ background:var(--pink); color:var(--paper); }
+  .btn.deepbtn{ background:var(--teal-deep); color:var(--paper); }
+  .btn.small{ font-size:13px; padding:8px 14px; box-shadow:3px 3px 0 var(--ink); }
+
+  .hud{ display:flex; gap:10px; flex-wrap:wrap; font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
+  .hud span{ background:var(--ink); color:var(--acid); padding:6px 10px; font-variant-numeric:tabular-nums; }
+  .hud span.rec{ color:var(--pink); }
+  .keys{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--teal-deep); line-height:2.2; }
+  .keycap{ border:2px solid var(--ink); background:var(--paper); box-shadow:2px 2px 0 var(--ink); padding:1px 7px; font-weight:bold; color:var(--ink); }
+  .toolbar{ display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; padding:16px 22px; }
+
+  canvas.game{ display:block; width:100%; height:auto; background:var(--teal); border-bottom:4px solid var(--ink); cursor:pointer; touch-action:manipulation; }
+
+  /* trainer result row */
+  .trainer-result{ display:none; border-top:3px dashed var(--teal-deep); padding:16px 22px; align-items:center; gap:16px; flex-wrap:wrap; }
+  .trainer-result.show{ display:flex; }
+  .trainer-result .verdict-line{ font-family:var(--display); text-transform:uppercase; font-size:20px; }
+  .trainer-result .verdict-line em{ font-style:normal; color:var(--coral); }
+
+  /* planner */
+  .split{ display:grid; grid-template-columns:1fr 1.1fr; gap:0; }
+  .split .ctrl{ padding:24px; border-right:4px solid var(--ink); display:flex; flex-direction:column; gap:16px; }
+  .split .out{ padding:24px; display:flex; flex-direction:column; gap:12px; }
+  .who{ font-family:var(--display); text-transform:uppercase; font-size:20px; margin-bottom:6px; }
+  .who small{ font-family:var(--mono); font-size:10px; letter-spacing:.12em; color:var(--teal-deep); display:block; text-transform:uppercase; }
+  .toggle{ display:inline-flex; border:3px solid var(--ink); box-shadow:4px 4px 0 var(--ink); width:fit-content; }
+  .toggle button{
+    font-family:var(--display); text-transform:uppercase; font-size:16px; letter-spacing:.03em;
+    background:var(--paper); color:var(--ink); border:none; border-right:3px solid var(--ink);
+    padding:8px 16px; cursor:pointer;
+  }
+  .toggle button:last-child{ border-right:none; }
+  .toggle button[aria-pressed="true"]{ background:var(--coral); color:var(--paper); }
+  #stackCv, #reviewCv{ display:block; width:100%; height:auto; border:3px solid var(--ink); background:var(--teal); }
+  .planner-verdict{ font-family:var(--display); text-transform:uppercase; font-size:clamp(18px,2.4vw,24px); line-height:1.05; }
+  .planner-verdict em{ font-style:normal; color:var(--coral); }
+  .note{ font-family:var(--mono); font-size:11px; letter-spacing:.04em; line-height:1.8; color:var(--teal-deep); }
+
+  /* metronome */
+  .metro-visual{ padding:28px 24px; border-right:4px solid var(--ink); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; background:var(--teal); }
+  .metro-orb{
+    width:130px; height:130px; border-radius:50%;
+    border:4px solid var(--ink);
+    background:radial-gradient(circle at 34% 30%, var(--ink) 0 7px, transparent 8px),
+              radial-gradient(circle at 66% 34%, var(--ink) 0 7px, transparent 8px),
+              radial-gradient(circle at 50% 66%, var(--ink) 0 7px, transparent 8px),
+              var(--acid);
+    box-shadow:6px 6px 0 var(--ink);
+    transition:transform .06s ease-out;
+  }
+  .metro-orb.tick{ transform:scale(1.12); }
+  .metro-side{ font-family:var(--display); text-transform:uppercase; font-size:20px; color:var(--paper); letter-spacing:.04em; }
+  .metro-bpm{ display:flex; align-items:baseline; gap:12px; }
+  .metro-bpm b{ font-family:var(--display); font-size:56px; line-height:1; color:var(--teal-deep); text-shadow:3px 2px 0 var(--acid); font-variant-numeric:tabular-nums; }
+  .metro-bpm span{ font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); }
+  input[type=range]{ width:100%; margin:10px 0 4px; appearance:none; background:transparent; cursor:pointer; }
+  input[type=range]::-webkit-slider-runnable-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-webkit-slider-thumb{
+    appearance:none; width:28px; height:28px; margin-top:-10px;
+    background:var(--acid); border:3px solid var(--ink); border-radius:50%;
+  }
+  input[type=range]::-moz-range-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-moz-range-thumb{ width:22px; height:22px; background:var(--acid); border:3px solid var(--ink); border-radius:50%; }
+  .chips{ display:flex; gap:10px; flex-wrap:wrap; }
+  .chip{
+    font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    background:var(--paper); color:var(--ink); border:2px solid var(--ink); box-shadow:2px 2px 0 var(--ink);
+    padding:7px 11px; cursor:pointer;
+  }
+  .chip[aria-pressed="true"]{ background:var(--acid); }
+
+  /* selects */
+  .field label{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:var(--teal-deep); display:block; margin-bottom:6px; }
+  .field select{
+    width:100%; font-family:var(--serif); font-size:16px; padding:9px 12px;
+    background:var(--paper); color:var(--ink); border:3px solid var(--ink); box-shadow:3px 3px 0 var(--ink);
+    border-radius:0; appearance:auto; cursor:pointer;
+  }
+
+  /* vows + scout cards */
+  .vows-card{
+    border:3px solid var(--ink);
+    background:
+      radial-gradient(circle at 88% 10%, var(--pink) 0 34px, transparent 35px),
+      radial-gradient(circle at 94% 24%, var(--acid) 0 17px, transparent 18px),
+      var(--teal-deep);
+    box-shadow:8px 8px 0 var(--pink); padding:22px; color:var(--paper); min-height:260px;
+  }
+  .vows-card .vc-mast{ font-family:var(--display); font-size:22px; color:var(--acid); text-shadow:2px 2px 0 var(--ink); text-transform:uppercase; margin-bottom:12px; }
+  .vows-card .vc-body{ font-style:italic; font-size:16px; line-height:1.7; }
+  .vows-card .vc-body b{ font-style:normal; font-family:var(--display); font-weight:400; color:var(--acid); letter-spacing:.02em; }
+  .vows-card .vc-sign{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; margin-top:16px; color:var(--pink); }
+
+  .scout-card{ border:3px solid var(--ink); background:var(--ink); box-shadow:8px 8px 0 var(--coral); padding:22px; color:var(--paper); min-height:260px; }
+  .scout-card .sc-mast{ font-family:var(--display); font-size:22px; color:var(--acid); text-transform:uppercase; margin-bottom:4px; }
+  .scout-card .sc-sub{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--pink); margin-bottom:14px; }
+  .scout-card .sc-line{ display:flex; gap:10px; margin-bottom:11px; font-size:15px; line-height:1.55; }
+  .scout-card .sc-line .tag{
+    flex:0 0 auto; font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase;
+    background:var(--teal-deep); color:var(--paper); padding:3px 7px; height:fit-content; margin-top:3px;
+  }
+  .scout-card .sc-line b{ color:var(--acid); font-family:var(--display); font-weight:400; letter-spacing:.02em; }
+  .scout-card .sc-foot{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--teal); border-top:2px dashed var(--teal-deep); padding-top:12px; margin-top:6px; }
+
+  /* ladder review */
+  .review-body{ padding:24px; }
+  .review-topline{ display:flex; gap:0; border:3px solid var(--ink); margin-bottom:20px; flex-wrap:wrap; font-variant-numeric:tabular-nums; }
+  .review-topline div{ flex:1 1 120px; padding:12px 10px; text-align:center; border-right:3px solid var(--ink); }
+  .review-topline div:last-child{ border-right:none; }
+  .review-topline b{ font-family:var(--display); font-size:34px; display:block; color:var(--coral); line-height:1; }
+  .review-topline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:var(--teal-deep); }
+  .review-caption{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; text-transform:uppercase; color:var(--teal-deep); text-align:center; margin:8px 0 18px; }
+  .review-empty{ text-align:center; padding:26px 10px; }
+  .review-empty .big{ font-family:var(--display); text-transform:uppercase; font-size:clamp(26px,4.5vw,44px); color:var(--teal-deep); text-shadow:3px 2px 0 var(--coral); line-height:.95; }
+  .review-empty p{ font-style:italic; font-size:17px; margin:12px 0 18px; }
+  .review-roster h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:10px; color:var(--teal-deep); }
+  .review-roster ol{ list-style:none; font-family:var(--mono); font-size:12px; }
+  .review-roster li{ display:flex; justify-content:space-between; gap:10px; padding:7px 0; border-bottom:1px dashed var(--teal-deep); }
+  .review-roster li .rk{ color:var(--teal-deep); }
+  .review-roster li .lv{ color:var(--coral); font-weight:bold; }
+
+  footer{ border-top:4px solid var(--ink); background:var(--teal-deep); color:var(--paper); padding:40px 0 90px; }
+  footer .sheet{ display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; }
+  footer .fmast{ font-family:var(--display); font-size:40px; color:var(--acid); text-shadow:3px 2px 0 var(--ink); line-height:1; }
+  footer p{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; line-height:2; max-width:46em; }
+  footer a{ color:var(--acid); }
+
+  /* ode tools (issues 010-012) */
+  .vogue{ font-family:"Bodoni Moda", Didot, serif; }
+  #coverCv{ display:block; width:100%; max-width:380px; height:auto; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--ink); background:var(--paper); }
+  .q-counter{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:10px; }
+  .q-text{ font-family:"Bodoni Moda", Didot, serif; font-weight:700; font-style:italic; font-size:clamp(22px,3vw,34px); line-height:1.15; margin-bottom:20px; min-height:2.2em; }
+  .q-answers{ display:flex; gap:12px; flex-wrap:wrap; }
+  .q-answers button{ font-family:"Bodoni Moda", Didot, serif; font-weight:700; font-size:16px; background:var(--paper); color:var(--ink); border:3px solid var(--ink); box-shadow:4px 4px 0 var(--ink); padding:11px 18px; cursor:pointer; }
+  .q-answers button:hover{ background:var(--acid); }
+  .q-progress{ height:10px; border:2px solid var(--ink); margin-top:22px; background:var(--paper); }
+  .q-progress i{ display:block; height:100%; background:var(--pink); width:0%; transition:width .2s ease; }
+  .q-profile{ display:none; }
+  .q-profile.show{ display:block; }
+  .qp-title{ font-family:"Bodoni Moda", Didot, serif; font-weight:700; font-style:italic; font-size:clamp(24px,3.4vw,36px); line-height:1.1; color:var(--teal-deep); margin:10px 0 12px; }
+  .qp-quotes{ margin:14px 0; border-left:4px solid var(--pink); padding-left:14px; font-family:"Bodoni Moda", Didot, serif; font-style:italic; font-size:17px; line-height:1.8; color:var(--teal-deep); }
+  .qp-foot{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); margin-top:12px; }
+
+  /* party tools (issues 013-015) */
+  .seq{ display:flex; flex-direction:column; gap:10px; margin-bottom:18px; }
+  .seq-row{ display:flex; align-items:center; gap:10px; }
+  .seq-label{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); width:56px; flex:0 0 56px; }
+  .seq-cells{ display:grid; grid-template-columns:repeat(8, 1fr); gap:8px; flex:1; }
+  .cellq{ aspect-ratio:1; min-width:0; border:3px solid var(--teal-deep); background:transparent; cursor:pointer; }
+  .cellq[aria-pressed="true"]{ background:var(--pink); border-color:var(--pink); }
+  .seq-row.r-clapq .cellq[aria-pressed="true"]{ background:var(--acid); border-color:var(--acid); }
+  .seq-row.r-synq .cellq[aria-pressed="true"]{ background:var(--coral); border-color:var(--coral); }
+  #pq{ display:block; width:100%; height:auto; background:var(--ink); border-bottom:4px solid var(--ink); cursor:pointer; touch-action:none; }
+  #ybCv{ display:block; width:100%; max-width:380px; height:auto; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--pink); background:var(--ink); }
+
+  @media (max-width: 820px){
+    .split{ grid-template-columns:1fr; }
+    .split .ctrl, .metro-visual{ border-right:none; border-bottom:4px solid var(--ink); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sheet">
+    <div class="mast-eyebrow">
+      <span><a href="/" style="color:var(--acid); text-decoration:none;">← THAS HER, THE FRONT DESK</a></span>
+      <span><b>THE PRO SHOP</b> — PERMANENT COLLECTION</span>
+      <span>EL SEGUNDO, CALIF. — <b>ALL TOOLS, ALL ISSUES</b></span>
+    </div>
+    <h1 class="masthead">THE PRO SHOP</h1>
+    <div class="mast-sub">EVERY TOOL THIS MAGAZINE EVER BUILT. STILL FREE.</div>
+  </div>
+</header>
+
+<div class="net" role="presentation"></div>
+
+<nav class="coverlines" aria-label="Tool index">
+  <a href="#trainer"><span class="pg">003</span> Firefight trainer</a>
+  <a href="#planner"><span class="pg">004</span> Stack planner</a>
+  <a href="#metronome"><span class="pg">005</span> Kitchen metronome</a>
+  <a href="#judge"><span class="pg">007</span> Serve judge</a>
+  <a href="#vows"><span class="pg">008</span> Doubles vows</a>
+  <a href="#scout"><span class="pg">009</span> Scout desk</a>
+  <a href="#covershoot"><span class="pg">010</span> Cover shoot</a>
+  <a href="#seventythree"><span class="pg">011</span> 73 questions</a>
+  <a href="#netgala"><span class="pg">012</span> Net gala critic</a>
+  <a href="#mixtape"><span class="pg">013</span> Mixtape deck</a>
+  <a href="#arcade"><span class="pg">014</span> Paddle quest</a>
+  <a href="#photoday"><span class="pg">015</span> Yearbook portrait</a>
+  <a href="#review"><span class="pg">006</span> The ladder, live</a>
+</nav>
+
+<!-- ================= FIREFIGHT TRAINER ================= -->
+<section id="trainer">
+  <div class="sheet">
+    <span class="kicker">Reflex · Hands battle</span>
+    <h2>The Firefight Trainer</h2>
+    <p class="fromissue">FROM <a href="/issue-003/">ISSUE Nº 003 — HANDS</a></p>
+    <p class="standfirst">Low balls get reset. Sitters get fired. The rally speeds up until she cracks — and the final rally converts to a suggested self-rating for the ladder.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--teal-deep);">
+        <h3 style="color:var(--paper); text-shadow:3px 2px 0 var(--ink);">Hands Battle Simulator</h3>
+        <span class="tm" style="color:var(--acid);">SPEED INCREASES · NO REFUNDS ON DIGNITY</span>
+      </div>
+      <canvas class="game" id="ff" width="900" height="420" aria-label="The firefight trainer reflex game. Low balls are reset with S or left arrow, high balls fired with F or right arrow. Tap left or right half on touch screens."></canvas>
+      <div class="toolbar">
+        <div class="hud">
+          <span>RALLY <b id="ffScore">0</b></span>
+          <span class="rec">HOUSE RECORD <b id="ffBest">0</b></span>
+        </div>
+        <div class="keys">
+          LOW → <span class="keycap">S</span>/<span class="keycap">←</span> RESET · SITTER → <span class="keycap">F</span>/<span class="keycap">→</span> FIRE · TOUCH: LEFT RESETS, RIGHT FIRES
+        </div>
+        <button class="btn" id="ffStart">Step to the line</button>
+      </div>
+      <div class="trainer-result" id="ffResult">
+        <span class="verdict-line" id="ffVerdict"></span>
+        <a class="btn coral" href="/#slsaas">File it on the ladder</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= STACK PLANNER ================= -->
+<section id="planner">
+  <div class="sheet">
+    <span class="kicker">Strategy · Mixed doubles</span>
+    <h2>The Stack Planner</h2>
+    <p class="fromissue">FROM <a href="/issue-004/">ISSUE Nº 004 — THE MIDDLE</a></p>
+    <p class="standfirst">Set who's a lefty and who's a righty. The planner draws the formation that keeps both forehands in the middle.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--acid);">
+        <h3>Forehands-In-The-Middle Calculator</h3>
+        <span class="tm" style="color:var(--teal-deep);">THE SEAM IS SACRED</span>
+      </div>
+      <div class="split">
+        <div class="ctrl">
+          <div>
+            <div class="who">Her<small>The one reading this</small></div>
+            <div class="toggle" role="group" aria-label="Her handedness">
+              <button id="herR" aria-pressed="true">Righty</button>
+              <button id="herL" aria-pressed="false">Lefty</button>
+            </div>
+          </div>
+          <div>
+            <div class="who">Partner<small>Positioning on autopilot since March</small></div>
+            <div class="toggle" role="group" aria-label="Partner handedness">
+              <button id="parR" aria-pressed="true">Righty</button>
+              <button id="parL" aria-pressed="false">Lefty</button>
+            </div>
+          </div>
+          <p class="note">Yellow paddles are forehands. The dashed lane is the middle seam — point both forehands into it.</p>
+        </div>
+        <div class="out">
+          <canvas id="stackCv" width="520" height="360" aria-label="Top-down half-court diagram of where each partner should stand based on handedness."></canvas>
+          <div class="planner-verdict" id="stackVerdict"></div>
+          <div class="note" id="stackNote"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= KITCHEN METRONOME ================= -->
+<section id="metronome">
+  <div class="sheet">
+    <span class="kicker">Drilling · Live audio</span>
+    <h2>The Kitchen Metronome</h2>
+    <p class="fromissue">FROM <a href="/issue-005/">ISSUE Nº 005 — THE SOFT GAME</a></p>
+    <p class="standfirst">Set the tempo, feed a dink on every tick. The drill is staying at one speed while the rally begs her to hurry.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--ink);">
+        <h3 style="color:var(--acid);">Dink Tempo Trainer</h3>
+        <span class="tm" style="color:var(--paper);">LIVE WEBAUDIO · ONE TEMPO, HELD</span>
+      </div>
+      <div class="split">
+        <div class="metro-visual">
+          <div class="metro-orb" id="metroOrb" aria-hidden="true"></div>
+          <div class="metro-side" id="metroSide">READY</div>
+        </div>
+        <div class="out">
+          <div class="metro-bpm"><b id="bpmVal">64</b><span>BPM</span></div>
+          <input type="range" id="bpmSlider" min="40" max="120" step="2" value="64" aria-label="Metronome tempo in beats per minute">
+          <div class="chips" role="group" aria-label="Tempo presets">
+            <button class="chip" data-bpm="52" aria-pressed="false">52 · WARM-UP</button>
+            <button class="chip" data-bpm="64" aria-pressed="true">64 · STEADY</button>
+            <button class="chip" data-bpm="84" aria-pressed="false">84 · PRESSURE</button>
+            <button class="chip" data-bpm="104" aria-pressed="false">104 · HANDS</button>
+          </div>
+          <div style="margin-top:8px;"><button class="btn" id="metroToggle">Start the beat</button></div>
+          <p class="note">Woodblock on the beat, brighter every 4th. Synthesized live — no files. Browsers wake audio on a click.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= SERVE JUDGE ================= -->
+<section id="judge">
+  <div class="sheet">
+    <span class="kicker">Timing · The first ball</span>
+    <h2>The Serve Judge</h2>
+    <p class="fromissue">FROM <a href="/issue-007/">ISSUE Nº 007 — THE SERVE</a></p>
+    <p class="standfirst">Tap to toss, tap to strike. Catch the meter in the deep zone and the hold grows. One fault ends it.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--acid);">
+        <h3>Depth Meter · Service Court</h3>
+        <span class="tm" style="color:var(--teal-deep);">THE JUDGE ACCEPTS NO APOLOGIES</span>
+      </div>
+      <canvas class="game" id="sjCv" width="900" height="330" aria-label="The serve judge timing game. Tap or press space to start the meter, tap again to strike."></canvas>
+      <div class="toolbar">
+        <div class="hud">
+          <span>THE HOLD <b id="sjHold">0</b></span>
+          <span class="rec">HOUSE RECORD <b id="sjBest">0</b></span>
+        </div>
+        <div class="keys"><span class="keycap">TAP</span>/<span class="keycap">SPACE</span> — TOSS, THEN STRIKE · DEEP +2 · SHORT +1 · NET/LONG = OVER</div>
+        <button class="btn" id="sjStart">Step to the baseline</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= DOUBLES VOWS ================= -->
+<section id="vows">
+  <div class="sheet">
+    <span class="kicker">Ceremony · Generator</span>
+    <h2>The Doubles Vows</h2>
+    <p class="fromissue">FROM <a href="/issue-008/">ISSUE Nº 008 — THE PARTNER ISSUE</a></p>
+    <p class="standfirst">State the union; the desk drafts the ceremony. Binding on all courts of the 90245.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--pink);">
+        <h3 style="color:var(--paper); text-shadow:3px 2px 0 var(--ink);">Partnership Registry</h3>
+        <span class="tm" style="color:var(--ink);">NO REFUNDS, NO ANNULMENTS</span>
+      </div>
+      <div class="split">
+        <div class="ctrl">
+          <div class="field">
+            <label for="vowSelf">She plays like</label>
+            <select id="vowSelf">
+              <option value="poacher">The Poacher — crosses the centerline like rent is due</option>
+              <option value="metronome">The Metronome — one tempo, forever</option>
+              <option value="counter">The Counterpuncher — never speeds up first</option>
+              <option value="opener">The Opener — serves deep like a standing appointment</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="vowSin">Her partner's known sin</label>
+            <select id="vowSin">
+              <option value="sorry">Apologizes at the net, repeatedly, mid-rally</option>
+              <option value="poach">Poaches her forehand — her actual forehand</option>
+              <option value="stack">Refuses to stack ("it confuses the neighbors")</option>
+              <option value="yours">Calls every middle ball "yours"</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="vowGoal">The shared ambition</label>
+            <select id="vowGoal">
+              <option value="league">Win the Tuesday league, finally</option>
+              <option value="middle">Hold the middle all season</option>
+              <option value="rally">A 68-dink rally, witnessed</option>
+              <option value="dignity">Dignity at 9-9, both of them</option>
+            </select>
+          </div>
+          <button class="btn rose" id="vowBtn">Exchange the vows</button>
+        </div>
+        <div class="out">
+          <div class="vows-card">
+            <div class="vc-mast">THAS HER · CERTIFICATE OF DOUBLES</div>
+            <div class="vc-body" id="vowText" style="opacity:.85;"><i>The ceremony prints here once the union is declared.</i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= SCOUT DESK ================= -->
+<section id="scout">
+  <div class="sheet">
+    <span class="kicker">Strategy · Game plans</span>
+    <h2>The Scout Desk</h2>
+    <p class="fromissue">FROM <a href="/issue-009/">ISSUE Nº 009 — TOURNAMENT SEASON</a> · BUILT ON <a href="/issue-002/">THE FIELD GUIDE (Nº 002)</a></p>
+    <p class="standfirst">Six minutes at the fence, four questions, one plan.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--teal-deep);">
+        <h3 style="color:var(--paper); text-shadow:3px 2px 0 var(--ink);">Match Plan Generator</h3>
+        <span class="tm" style="color:var(--acid);">SCREENSHOT = LAMINATE</span>
+      </div>
+      <div class="split">
+        <div class="ctrl">
+          <div class="field">
+            <label for="scSpecies">The opponent, per the field guide</label>
+            <select id="scSpecies">
+              <option value="banger">The Banger — hits everything at 100%</option>
+              <option value="dinker">The Dinker — will trade forty and love it</option>
+              <option value="poacher">The Poacher — the centerline means nothing</option>
+              <option value="lobber">The Lobber — never trusts the ground game</option>
+              <option value="wall">The Wall — returns everything, plans nothing</option>
+              <option value="athlete">The Athlete — covers like weather</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="scVenue">The court</label>
+            <select id="scVenue">
+              <option value="indoor">Indoor — true bounce</option>
+              <option value="outdoor">Outdoor — sun games</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="scWind">The wind report</label>
+            <select id="scWind">
+              <option value="calm">Calm — under 8 mph</option>
+              <option value="rude">Rude — the onshore is up</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="scPaddle">Her paddle today</label>
+            <select id="scPaddle">
+              <option value="p16">The 16mm — control</option>
+              <option value="p13">The 13mm — first strike</option>
+              <option value="elong">The Elongated — reach</option>
+            </select>
+          </div>
+          <button class="btn deepbtn" id="scBtn">Print the plan</button>
+        </div>
+        <div class="out">
+          <div class="scout-card">
+            <div class="sc-mast">THAS HER · MATCH PLAN</div>
+            <div class="sc-sub" id="scSub">AWAITING THE FENCE REPORT</div>
+            <div id="scBody" style="font-style:italic; opacity:.8;">Six minutes at the fence, then press the button.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+
+<!-- ================= COVER SHOOT (Nº 010) ================= -->
+<section id="covershoot">
+  <div class="sheet">
+    <span class="kicker">Couture · The ode</span>
+    <h2>The Cover Shoot</h2>
+    <p class="fromissue">FROM <a href="/issue-010/">ISSUE Nº 010 — THE STYLE ISSUE</a></p>
+    <p class="standfirst">Palette, cover line, level. The desk sets it in the good serif; she takes the newsstand copy home.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--ink);">
+        <h3 class="vogue" style="color:var(--paper); font-style:italic;">Cover Studio</h3>
+        <span class="tm" style="color:var(--pink);">SHE IS THE SEPTEMBER ISSUE</span>
+      </div>
+      <div class="split">
+        <div class="ctrl">
+          <div class="field">
+            <label for="csPalette">The palette</label>
+            <select id="csPalette">
+              <option value="florals">Florals for Spring</option>
+              <option value="citrus">Citrus Court</option>
+              <option value="blanc">Blanc de Blanc</option>
+              <option value="noir">Kitchen Noir</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="csWord">The cover line</label>
+            <select id="csWord">
+              <option value="DINK RESPONSIBLY">DINK RESPONSIBLY</option>
+              <option value="THE RESET IS THE LOOK">THE RESET IS THE LOOK</option>
+              <option value="POACH SEASON">POACH SEASON</option>
+              <option value="DIGNITY AT 9-9">DIGNITY AT 9-9</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="csLevel">Her level, on the record</label>
+            <select id="csLevel">
+              <option value="3.25">3.25</option>
+              <option value="4.00">4.00</option>
+              <option value="4.25" selected>4.25</option>
+              <option value="5.00">5.00</option>
+            </select>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn" id="csBtn">Shoot the cover</button>
+            <a class="btn coral" id="csSave" download="thas-her-cover.png" hidden>Take it home</a>
+          </div>
+        </div>
+        <div class="out" style="align-items:center; background:var(--teal);">
+          <canvas id="coverCv" width="630" height="840" aria-label="Her generated magazine cover."></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= 73 QUESTIONS (Nº 011) ================= -->
+<section id="seventythree">
+  <div class="sheet">
+    <span class="kicker">The interview · The ode</span>
+    <h2>73 Questions</h2>
+    <p class="fromissue">FROM <a href="/issue-011/">ISSUE Nº 011 — 73 QUESTIONS</a></p>
+    <p class="standfirst">The walking interview. Twelve of the seventy-three, one take, and her answers write her profile.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--pink);">
+        <h3 class="vogue" style="color:var(--paper); font-style:italic; text-shadow:2px 2px 0 var(--ink);">The Walking Interview</h3>
+        <span class="tm" style="color:var(--ink);">CAMERA IS ROLLING</span>
+      </div>
+      <div style="padding:28px 24px;">
+        <div id="qLive">
+          <div class="q-counter" id="qCounter">READY WHEN SHE IS</div>
+          <div class="q-text" id="qText">Seventy-three questions, one take, and she is mid-warm-up. Begin?</div>
+          <div class="q-answers" id="qAnswers"><button id="qBegin">Roll it</button></div>
+          <div class="q-progress"><i id="qBar"></i></div>
+        </div>
+        <div class="q-profile" id="qProfile">
+          <div class="qp-title" id="qpTitle"></div>
+          <div id="qpBody" style="font-size:16px; line-height:1.7; max-width:44em;"></div>
+          <div class="qp-quotes" id="qpQuotes"></div>
+          <div class="qp-foot" id="qpFoot"></div>
+          <div style="margin-top:14px;"><button class="btn" id="qAgain">Run the take again</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= NET GALA CRITIC (Nº 012) ================= -->
+<section id="netgala">
+  <div class="sheet">
+    <span class="kicker">The carpet · The ode</span>
+    <h2>The Net Gala Critic</h2>
+    <p class="fromissue">FROM <a href="/issue-012/">ISSUE Nº 012 — THE NET GALA</a></p>
+    <p class="standfirst">Theme, silhouette, accessory. The critic files the review in pickleballs, out of five.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--acid);">
+        <h3 class="vogue" style="font-style:italic;">Best In Theme · The Jury of One</h3>
+        <span class="tm" style="color:var(--teal-deep);">THEME: SLEEVES AT THE SEAM</span>
+      </div>
+      <div class="split">
+        <div class="ctrl">
+          <div class="field">
+            <label for="rcTheme">Her reading of the theme</label>
+            <select id="rcTheme">
+              <option value="literal">Literal — sleeves, as instructed</option>
+              <option value="subversive">Subversive — sleeves, detached, carried</option>
+              <option value="became">She became the seam</option>
+              <option value="late">Late, sleeveless, unapologetic</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rcSilh">The silhouette</label>
+            <select id="rcSilh">
+              <option value="cape">The detachable cape</option>
+              <option value="gownskort">The floor-length skort</option>
+              <option value="set">The matching set</option>
+              <option value="vintage">The 2019 tournament tee</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rcAcc">The accessory</label>
+            <select id="rcAcc">
+              <option value="clutch">The paddle clutch</option>
+              <option value="tiara">The visor, worn as a tiara</option>
+              <option value="gloves">Opera-length wristbands</option>
+              <option value="earrings">Pickleball earrings</option>
+            </select>
+          </div>
+          <div><button class="btn coral" id="rcBtn">Face the critic</button></div>
+        </div>
+        <div class="out">
+          <div id="rcCard" style="border:3px solid var(--ink); background:var(--ink); box-shadow:8px 8px 0 var(--acid); padding:22px; color:var(--paper); min-height:260px;">
+            <div class="vogue" style="font-weight:700; font-size:20px; color:var(--acid); text-transform:uppercase; margin-bottom:4px;">THAS HER · THE REVIEW</div>
+            <div id="rcSub" style="font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--pink); margin-bottom:14px;">THE CRITIC AWAITS HER</div>
+            <div id="rcBalls" style="font-size:26px; letter-spacing:.2em; margin-bottom:12px;"></div>
+            <div id="rcBody" class="vogue" style="font-style:italic; font-size:16px; line-height:1.7; opacity:.85;">She has not stepped onto the carpet yet. The critic is patient. It is the deadliest thing about her.</div>
+            <div id="rcFoot" style="font-family:var(--mono); font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--teal); border-top:2px dashed var(--teal-deep); padding-top:10px; margin-top:14px; display:none;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+
+<!-- ================= MIXTAPE DECK (Nº 013) ================= -->
+<section id="mixtape">
+  <div class="sheet">
+    <span class="kicker">Party · Live WebAudio</span>
+    <h2>The Mixtape Deck</h2>
+    <p class="fromissue">FROM <a href="/issue-013/">ISSUE Nº 013 — SIDE A</a></p>
+    <p class="standfirst">Three tracks, eight steps, synthesized live. Program the warm-up; hold the tempo like it's 9-9.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--pink);">
+        <h3 style="color:var(--ink);">Side A · 4-Track Recorder</h3>
+        <span class="tm" style="color:var(--ink);">KICK = FOOTWORK · CLAP = RESET · SYNTH = FIREFIGHT</span>
+      </div>
+      <div style="padding:24px;">
+        <div class="seq">
+          <div class="seq-row r-kickq"><span class="seq-label">KICK</span><div class="seq-cells" data-track="0"></div></div>
+          <div class="seq-row r-clapq"><span class="seq-label">CLAP</span><div class="seq-cells" data-track="1"></div></div>
+          <div class="seq-row r-synq"><span class="seq-label">SYNTH</span><div class="seq-cells" data-track="2"></div></div>
+        </div>
+        <div style="display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap;">
+          <div class="chips" role="group" aria-label="Tempo">
+            <button class="chip" data-bpm="96" aria-pressed="false">96 · DINK</button>
+            <button class="chip" data-bpm="110" aria-pressed="true">110 · DRILL</button>
+            <button class="chip" data-bpm="120" aria-pressed="false">120 · AEROBICS</button>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn" id="deckDemo" style="background:var(--pink); color:var(--ink);">Load the demo tape</button>
+            <button class="btn" id="deckPlay">Press play</button>
+          </div>
+        </div>
+        <p class="note" style="margin-top:12px;">Synthesized live — if silent, press play again; browsers wake audio on a click.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= PADDLE QUEST (Nº 014) ================= -->
+<section id="arcade">
+  <div class="sheet">
+    <span class="kicker">Party · One quarter</span>
+    <h2>Paddle Quest</h2>
+    <p class="fromissue">FROM <a href="/issue-014/">ISSUE Nº 014 — THE ARCADE ISSUE</a></p>
+    <p class="standfirst">One paddle, one wall of sitters, three side-outs. The machine doesn't care — that's the gift.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--ink);">
+        <h3 style="color:var(--acid);">The Backboard Cabinet</h3>
+        <span class="tm" style="color:var(--pink);">← → OR MOUSE · MISS = SIDE OUT</span>
+      </div>
+      <canvas id="pq" width="900" height="520" aria-label="Paddle Quest: a breakout-style arcade game."></canvas>
+      <div class="toolbar">
+        <div class="hud">
+          <span>SCORE <b id="pqScore">0</b></span>
+          <span class="rec">HOUSE RECORD <b id="pqBest">0</b></span>
+          <span>SIDE-OUTS <b id="pqLives">3</b></span>
+        </div>
+        <button class="btn" id="pqStart">Insert coin</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= YEARBOOK PORTRAIT (Nº 015) ================= -->
+<section id="photoday">
+  <div class="sheet">
+    <span class="kicker">Party · Picture day</span>
+    <h2>The Yearbook Portrait</h2>
+    <p class="fromissue">FROM <a href="/issue-015/">ISSUE Nº 015 — THE PROM ISSUE</a></p>
+    <p class="standfirst">Lasers on, chin down, paddle up. Hair, superlative, quote — retakes unlimited, like re-rates.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--pink);">
+        <h3 style="color:var(--paper); text-shadow:2px 2px 0 var(--ink);">Picture Day · Under The Net</h3>
+        <span class="tm" style="color:var(--ink);">GARY RUNS THE FOG</span>
+      </div>
+      <div class="split">
+        <div class="ctrl">
+          <div class="field">
+            <label for="ybHair">The hair</label>
+            <select id="ybHair">
+              <option value="big">Big — regulation altitude</option>
+              <option value="bigger">Bigger — the marine layer reroutes</option>
+              <option value="side">Side ponytail, competition legal</option>
+              <option value="visor">The visor IS the hair</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ybSup">The superlative</label>
+            <select id="ybSup">
+              <option value="MOST LIKELY TO POACH">Most Likely To Poach</option>
+              <option value="BEST HANDS, BAR NONE">Best Hands, Bar None</option>
+              <option value="PROM QUEEN OF THE KITCHEN">Prom Queen of the Kitchen</option>
+              <option value="NEVER BLINKED ONCE">Never Blinked Once</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ybQuote">The yearbook quote</label>
+            <select id="ybQuote">
+              <option value="See you at the kitchen line.">"See you at the kitchen line."</option>
+              <option value="The fence knows me. That's plenty.">"The fence knows me. That's plenty."</option>
+              <option value="Tuesdays matter.">"Tuesdays matter."</option>
+              <option value="Side out, sweetheart.">"Side out, sweetheart."</option>
+            </select>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn" id="ybBtn" style="background:var(--pink); color:var(--ink);">Take the picture</button>
+            <a class="btn" id="ybSave" download="thas-her-yearbook.png" hidden>Order the 8x10</a>
+          </div>
+        </div>
+        <div class="out" style="align-items:center;">
+          <canvas id="ybCv" width="630" height="790" aria-label="Her generated 80s yearbook portrait."></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= LADDER REVIEW ================= -->
+<section id="review">
+  <div class="sheet">
+    <span class="kicker">The ledger · Live off the ladder</span>
+    <h2>The Ladder, Read Live</h2>
+    <p class="fromissue">FROM <a href="/issue-006/">ISSUE Nº 006 — YEAR-END DOUBLE</a> · SOURCE: /API/LADDER</p>
+    <p class="standfirst">Every self-rating ever signed to the ladder, drawn the moment this loads. The desk ranks no one — it just remembers.</p>
+    <div class="shell">
+      <div class="shell-head" style="background:var(--coral);">
+        <h3 style="color:var(--paper); text-shadow:3px 2px 0 var(--ink);">The Roster</h3>
+        <span class="tm" style="color:var(--paper);">SIGNED ON TEZOS · SLSAAS™</span>
+      </div>
+      <div class="review-body" id="reviewBody">
+        <p class="review-caption">Reading the ledger…</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THE PRO SHOP</div>
+      <p style="margin-top:10px;">A THAS HER PERMANENT COLLECTION · SEVEN TOOLS, NINE ISSUES · EL SEGUNDO, CA</p>
+    </div>
+    <p>
+      <a href="/">← THE CURRENT ISSUE</a> · <a href="/#slsaas">RATE HERSELF ON THE LADDER</a><br>
+      EVERY TOOL RUNS IN HER BROWSER. NOTHING PHONES HOME EXCEPT THE LADDER, WHICH IS THE POINT.<br>
+      HOUSE RECORDS BELONG TO WHOEVER'S BROWSER THEY LIVE IN.<br>
+      MASTHEAD SET IN ANTON · BODY IN GEORGIA · RECEIPTS IN MONO. THAS HER.
+    </p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var TEAL="#5F9EAE", DEEP="#33646F", ACID="#DCCE52", CORAL="#D94F38", PAPER="#F2E8D0", INK="#1C1B17", PINK="#D96A8A";
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function fmtLevel(v){ return Number(v).toFixed(2); }
+  function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
+
+  /* ============ THE FIREFIGHT TRAINER (Nº 003) ============ */
+  (function trainer(){
+    var W = 900, H = 420, NET_Y = 210, PADDLE_X = 118;
+    var ZONE_IN = 195, ZONE_OUT = 72, EARLY = 235;
+    var BEST_KEY = "thasher-firefight-best";
+    var cv = document.getElementById("ff"), ctx = cv.getContext("2d");
+    var scoreEl = document.getElementById("ffScore"), bestEl = document.getElementById("ffBest");
+    var startBtn = document.getElementById("ffStart"), resultRow = document.getElementById("ffResult"), verdictEl = document.getElementById("ffVerdict");
+    var state = "idle", score = 0, best = Number(localStorage.getItem(BEST_KEY) || 0);
+    var ball = null, gapT = 0, lastT = 0, overReason = "", suggested = "2.50", flash = 0, raf = null;
+    bestEl.textContent = best;
+    function speed(){ return 300 + score * 24; }
+    function toLevel(s){ return Math.min(5.75, Math.round((2.5 + s * 0.08) / 0.25) * 0.25).toFixed(2); }
+    function serveBall(){
+      var high = Math.random() < 0.45;
+      ball = { x: W + 30, y: high ? 118 + Math.random()*40 : 280 + Math.random()*46, type: high ? "high" : "low" };
+    }
+    function start(){
+      score = 0; scoreEl.textContent = "0"; state = "running"; overReason = "";
+      resultRow.classList.remove("show"); startBtn.textContent = "Rally in progress…"; startBtn.disabled = true;
+      ball = null; gapT = 600; lastT = 0;
+      if (!raf) raf = requestAnimationFrame(loop);
+    }
+    function over(reason){
+      state = "over"; overReason = reason; suggested = toLevel(score);
+      if (score > best){ best = score; localStorage.setItem(BEST_KEY, String(best)); bestEl.textContent = best; }
+      startBtn.textContent = "Run it back"; startBtn.disabled = false;
+      verdictEl.innerHTML = "RALLY OF " + score + " — THE TRAINER MAKES HER A <em>" + suggested + "</em>";
+      resultRow.classList.add("show");
+    }
+    function act(action){
+      if (state !== "running" || !ball) return;
+      flash = 120;
+      if (ball.x > EARLY){ over("SHE SWUNG EARLY"); return; }
+      if (ball.x > ZONE_IN){ return; }
+      if (ball.x < ZONE_OUT){ return; }
+      var want = ball.type === "low" ? "reset" : "fire";
+      if (action === want){ score++; scoreEl.textContent = score; ball = null; gapT = Math.max(160, 420 - score*6); }
+      else { over(ball.type === "low" ? "SHE FIRED A LOW BALL — INTO THE NET" : "SHE RESET A SITTER — PUNISHED"); }
+    }
+    function loop(t){
+      raf = requestAnimationFrame(loop);
+      if (!lastT) lastT = t;
+      var dt = Math.min(50, t - lastT); lastT = t;
+      if (state === "running"){
+        if (ball){ ball.x -= speed() * dt / 1000; if (ball.x < ZONE_OUT) over("TOO SLOW — IT'S PAST HER"); }
+        else { gapT -= dt; if (gapT <= 0) serveBall(); }
+      }
+      if (flash > 0) flash -= dt;
+      draw();
+    }
+    function draw(){
+      ctx.clearRect(0,0,W,H); ctx.fillStyle = TEAL; ctx.fillRect(0,0,W,H);
+      ctx.fillStyle = DEEP; ctx.globalAlpha = .25; ctx.fillRect(0,0,88,H); ctx.globalAlpha = 1;
+      ctx.fillStyle = INK; ctx.fillRect(88,0,4,H);
+      ctx.strokeStyle = PAPER; ctx.setLineDash([10,8]); ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(92, NET_Y); ctx.lineTo(W, NET_Y); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = "rgba(242,232,208,.75)"; ctx.font = "700 13px Menlo, monospace";
+      ctx.fillText("FIRE ZONE — SITTERS LIVE UP HERE", 210, 34);
+      ctx.fillText("RESET ZONE — LET IT DIE SOFT", 210, H - 22);
+      var py = ball ? Math.max(60, Math.min(H-60, ball.y)) : NET_Y;
+      ctx.save(); ctx.translate(PADDLE_X, py); ctx.rotate(flash > 0 ? -0.28 : -0.08);
+      ctx.fillStyle = ACID; ctx.strokeStyle = INK; ctx.lineWidth = 5;
+      ctx.beginPath(); ctx.ellipse(0,-14,26,34,0,0,7); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = INK; ctx.fillRect(-7,18,14,36); ctx.restore();
+      if (ball){
+        ctx.beginPath(); ctx.fillStyle = ball.type === "high" ? CORAL : ACID;
+        ctx.arc(ball.x, ball.y, 15, 0, 7); ctx.fill();
+        ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+        ctx.fillStyle = INK;
+        [[-5,-4],[5,-5],[0,5]].forEach(function(h){ ctx.beginPath(); ctx.arc(ball.x+h[0], ball.y+h[1], 2.2, 0, 7); ctx.fill(); });
+      }
+      ctx.textAlign = "center";
+      if (state === "idle"){
+        ctx.fillStyle = PAPER; ctx.font = "64px Anton, Impact, sans-serif"; ctx.fillText("THE FIREFIGHT", W/2, 180);
+        ctx.fillStyle = ACID; ctx.fillText("TRAINER", W/2, 250);
+        ctx.fillStyle = PAPER; ctx.font = "700 14px Menlo, monospace"; ctx.fillText("STEP TO THE LINE WHEN SHE'S READY", W/2, 300);
+      } else if (state === "over"){
+        ctx.fillStyle = "rgba(28,27,23,.55)"; ctx.fillRect(0,0,W,H);
+        ctx.fillStyle = CORAL; ctx.font = "700 16px Menlo, monospace"; ctx.fillText(overReason, W/2, 140);
+        ctx.fillStyle = PAPER; ctx.font = "84px Anton, Impact, sans-serif"; ctx.fillText("RALLY " + score, W/2, 235);
+        ctx.fillStyle = ACID; ctx.font = "34px Anton, Impact, sans-serif"; ctx.fillText("THE TRAINER MAKES HER A " + suggested, W/2, 296);
+      }
+      ctx.textAlign = "left";
+    }
+    startBtn.addEventListener("click", start);
+    document.addEventListener("keydown", function(e){
+      if (state !== "running") return;
+      if (e.key === "s" || e.key === "S" || e.key === "ArrowLeft"){ e.preventDefault(); act("reset"); }
+      else if (e.key === "f" || e.key === "F" || e.key === "ArrowRight"){ e.preventDefault(); act("fire"); }
+    });
+    cv.addEventListener("pointerdown", function(e){
+      if (state === "idle" || state === "over"){ start(); return; }
+      var rect = cv.getBoundingClientRect();
+      act((e.clientX - rect.left) / rect.width < 0.5 ? "reset" : "fire");
+    });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden){ lastT = 0; } });
+    draw();
+  })();
+
+  /* ============ THE STACK PLANNER (Nº 004) ============ */
+  (function planner(){
+    var cv = document.getElementById("stackCv"), ctx = cv.getContext("2d");
+    var W = 520, H = 360, her = "R", partner = "R";
+    var verdictEl = document.getElementById("stackVerdict"), noteEl = document.getElementById("stackNote");
+    function press(a, b, on){ document.getElementById(a).setAttribute("aria-pressed", on ? "true" : "false"); document.getElementById(b).setAttribute("aria-pressed", on ? "false" : "true"); }
+    function plan(){
+      var herMidSide = her === "R" ? "R" : "L";
+      var parMidSide = partner === "R" ? "R" : "L";
+      if (herMidSide !== parMidSide){
+        return { herSide: herMidSide, parSide: parMidSide,
+          verdict: "DIAMOND FORMATION — <em>both forehands own the middle.</em>",
+          note: "A lefty/righty pair is the dream: lefty LEFT (deuce), righty RIGHT (ad) — two forehands into the seam. Stack whenever the score would break this. Worth the footwork every time." };
+      }
+      var hs = herMidSide, ps = herMidSide === "R" ? "L" : "R";
+      return { herSide: hs, parSide: ps,
+        verdict: "SAME-HANDED — <em>one forehand holds the seam. Give it to her.</em>",
+        note: "Two " + (her === "R" ? "righties" : "lefties") + " can't both point forehands at the middle. Park HER forehand on the seam; her partner guards the line and poaches behind. Stack to keep it that way." };
+    }
+    function drawPlayer(x, y, hand, isHer){
+      ctx.beginPath(); ctx.arc(x, y, 22, 0, 7);
+      ctx.fillStyle = isHer ? CORAL : DEEP; ctx.fill();
+      ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = "700 12px Menlo, monospace"; ctx.textAlign = "center";
+      ctx.fillText(isHer ? "HER" : "PAR", x, y - 30);
+      ctx.fillText(hand === "R" ? "RIGHTY" : "LEFTY", x, y + 40);
+      var fhDir = hand === "R" ? -1 : 1;
+      ctx.beginPath(); ctx.ellipse(x + fhDir*30, y - 4, 12, 15, 0, 0, 7);
+      ctx.fillStyle = ACID; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.textAlign = "left";
+    }
+    function draw(){
+      var p = plan();
+      ctx.clearRect(0,0,W,H); ctx.fillStyle = TEAL; ctx.fillRect(0,0,W,H);
+      ctx.fillStyle = DEEP; ctx.globalAlpha = .22; ctx.fillRect(0,0,W,86); ctx.globalAlpha = 1;
+      ctx.fillStyle = INK; ctx.fillRect(0,84,W,4);
+      ctx.strokeStyle = PAPER; ctx.lineWidth = 3; ctx.strokeRect(30,10,W-60,H-40);
+      ctx.beginPath(); ctx.moveTo(W/2, 88); ctx.lineTo(W/2, H-30); ctx.stroke();
+      ctx.fillStyle = "rgba(217,79,56,.16)"; ctx.fillRect(W/2-34, 88, 68, H-118);
+      ctx.setLineDash([9,7]); ctx.strokeStyle = CORAL; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(W/2, 92); ctx.lineTo(W/2, H-34); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = PAPER; ctx.font = "700 11px Menlo, monospace"; ctx.textAlign = "center";
+      ctx.fillText("NET", W/2, 26); ctx.fillText("THE SEAM", W/2, H-14);
+      ctx.textAlign = "left"; ctx.font = "700 10px Menlo, monospace"; ctx.fillStyle = "rgba(242,232,208,.8)";
+      ctx.fillText("DEUCE / LEFT", 40, 104); ctx.textAlign = "right"; ctx.fillText("AD / RIGHT", W-40, 104); ctx.textAlign = "left";
+      var yLine = 150, xL = W*0.30, xR = W*0.70;
+      drawPlayer(p.herSide === "L" ? xL : xR, yLine, her, true);
+      drawPlayer(p.parSide === "L" ? xL : xR, yLine, partner, false);
+      verdictEl.innerHTML = p.verdict; noteEl.textContent = p.note;
+    }
+    document.getElementById("herR").addEventListener("click", function(){ her = "R"; press("herR","herL",true); draw(); });
+    document.getElementById("herL").addEventListener("click", function(){ her = "L"; press("herR","herL",false); draw(); });
+    document.getElementById("parR").addEventListener("click", function(){ partner = "R"; press("parR","parL",true); draw(); });
+    document.getElementById("parL").addEventListener("click", function(){ partner = "L"; press("parR","parL",false); draw(); });
+    draw();
+  })();
+
+  /* ============ THE KITCHEN METRONOME (Nº 005) ============ */
+  (function metronome(){
+    var orb = document.getElementById("metroOrb"), sideEl = document.getElementById("metroSide");
+    var bpmVal = document.getElementById("bpmVal"), bpmSlider = document.getElementById("bpmSlider");
+    var toggle = document.getElementById("metroToggle");
+    var chips = Array.prototype.slice.call(document.querySelectorAll(".chips .chip"));
+    var bpm = 64, running = false, actx = null, timer = null, beat = 0, nextTime = 0;
+    var SIDES = ["CROSS-COURT", "MIDDLE", "CROSS-COURT", "LINE"];
+    function setBpm(v){
+      bpm = Math.max(40, Math.min(120, v)); bpmVal.textContent = bpm;
+      if (String(bpmSlider.value) !== String(bpm)) bpmSlider.value = bpm;
+      chips.forEach(function(c){ c.setAttribute("aria-pressed", Number(c.dataset.bpm) === bpm ? "true" : "false"); });
+    }
+    function click(time, accent){
+      if (!actx) return;
+      var osc = actx.createOscillator(), gain = actx.createGain();
+      osc.type = "square"; osc.frequency.value = accent ? 1100 : 720;
+      gain.gain.setValueAtTime(0.0001, time);
+      gain.gain.exponentialRampToValueAtTime(accent ? 0.5 : 0.32, time + 0.002);
+      gain.gain.exponentialRampToValueAtTime(0.0001, time + 0.06);
+      osc.connect(gain); gain.connect(actx.destination);
+      osc.start(time); osc.stop(time + 0.08);
+    }
+    function flash(){ orb.classList.add("tick"); setTimeout(function(){ orb.classList.remove("tick"); }, 90); }
+    function scheduler(){
+      if (!running) return;
+      var spb = 60 / bpm;
+      while (nextTime < actx.currentTime + 0.1){
+        var accent = (beat % 4) === 0;
+        click(nextTime, accent);
+        (function(b, when){
+          var delay = (when - actx.currentTime) * 1000;
+          setTimeout(function(){ if (running){ flash(); sideEl.textContent = SIDES[b % 4]; } }, Math.max(0, delay));
+        })(beat, nextTime);
+        nextTime += spb; beat = (beat + 1) % 4;
+      }
+      timer = setTimeout(scheduler, 25);
+    }
+    function startBeat(){
+      if (!actx){ actx = new (window.AudioContext || window.webkitAudioContext)(); }
+      if (actx.state === "suspended") actx.resume();
+      running = true; beat = 0; nextTime = actx.currentTime + 0.06;
+      toggle.textContent = "Stop the beat"; toggle.classList.add("coral");
+      scheduler();
+    }
+    function stopBeat(){
+      running = false; if (timer) clearTimeout(timer);
+      toggle.textContent = "Start the beat"; toggle.classList.remove("coral");
+      sideEl.textContent = "READY"; orb.classList.remove("tick");
+    }
+    toggle.addEventListener("click", function(){ running ? stopBeat() : startBeat(); });
+    bpmSlider.addEventListener("input", function(){ setBpm(Number(bpmSlider.value)); });
+    chips.forEach(function(c){ c.addEventListener("click", function(){ setBpm(Number(c.dataset.bpm)); }); });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden && running) stopBeat(); });
+    setBpm(64);
+  })();
+
+  /* ============ THE SERVE JUDGE (Nº 007) ============ */
+  (function judge(){
+    var W = 900, H = 330, BEST_KEY = "thasher-serve-best";
+    var Z_NET = 40, Z_DEEP_LO = 64, Z_DEEP_HI = 88;
+    var cv = document.getElementById("sjCv"), ctx = cv.getContext("2d");
+    var holdEl = document.getElementById("sjHold"), bestEl = document.getElementById("sjBest"), startBtn = document.getElementById("sjStart");
+    var state = "idle", hold = 0, best = Number(localStorage.getItem(BEST_KEY) || 0);
+    var t0 = 0, pos = 0, lastResult = "", lockTimer = 0, raf = null, lastT = 0;
+    bestEl.textContent = best;
+    function sweepMs(){ return Math.max(560, 1300 - hold * 28); }
+    function startHold(){
+      hold = 0; holdEl.textContent = "0"; state = "armed"; t0 = 0; lastResult = "";
+      startBtn.textContent = "Serving…"; startBtn.disabled = true;
+      if (!raf) raf = requestAnimationFrame(loop);
+    }
+    function nextServe(){ state = "armed"; t0 = 0; }
+    function strike(){
+      var p = pos;
+      if (p < Z_NET){ endHold("INTO THE NET AT " + Math.round(p) + "%"); }
+      else if (p >= Z_DEEP_LO && p <= Z_DEEP_HI){ hold += 2; holdEl.textContent = hold; lastResult = "DEEP — +2. THE RETURNER SIGHS."; state = "locked"; lockTimer = 620; }
+      else if (p > Z_DEEP_HI){ endHold("LONG — OUT AT " + Math.round(p) + "%"); }
+      else { hold += 1; holdEl.textContent = hold; lastResult = "SHORT BUT IN — +1. SHE'S BEEN WARNED."; state = "locked"; lockTimer = 620; }
+    }
+    function endHold(reason){
+      state = "over"; lastResult = reason;
+      if (hold > best){ best = hold; localStorage.setItem(BEST_KEY, String(best)); bestEl.textContent = best; }
+      startBtn.textContent = "Serve again"; startBtn.disabled = false;
+    }
+    function act(){
+      if (state === "idle" || state === "over"){ startHold(); return; }
+      if (state === "armed"){ strike(); }
+    }
+    function loop(t){
+      raf = requestAnimationFrame(loop);
+      if (!lastT) lastT = t;
+      var dt = Math.min(50, t - lastT); lastT = t;
+      if (state === "armed"){
+        if (!t0) t0 = t;
+        var cycle = (t - t0) % (2 * sweepMs());
+        pos = cycle < sweepMs() ? (cycle / sweepMs()) * 100 : (2 - cycle / sweepMs()) * 100;
+      } else if (state === "locked"){
+        lockTimer -= dt; if (lockTimer <= 0) nextServe();
+      }
+      draw();
+    }
+    function draw(){
+      ctx.clearRect(0,0,W,H); ctx.fillStyle = TEAL; ctx.fillRect(0,0,W,H);
+      var cy = 66, ch = 64;
+      ctx.fillStyle = DEEP; ctx.globalAlpha = .25; ctx.fillRect(60, cy-ch/2, W-120, ch); ctx.globalAlpha = 1;
+      ctx.strokeStyle = PAPER; ctx.lineWidth = 3; ctx.strokeRect(60, cy-ch/2, W-120, ch);
+      ctx.fillStyle = INK; ctx.fillRect(56, cy-ch/2-6, 6, ch+12);
+      ctx.fillStyle = PAPER; ctx.font = "700 11px Menlo, monospace"; ctx.textAlign = "left";
+      ctx.fillText("NET", 60, cy-ch/2-12);
+      ctx.textAlign = "right"; ctx.fillText("BASELINE", W-60, cy-ch/2-12); ctx.textAlign = "left";
+      var dx0 = 60 + (W-120)*(Z_DEEP_LO/100), dx1 = 60 + (W-120)*(Z_DEEP_HI/100);
+      ctx.fillStyle = "rgba(220,206,82,.35)"; ctx.fillRect(dx0, cy-ch/2, dx1-dx0, ch);
+      if (state === "locked" || state === "over"){
+        var bx = 60 + (W-120)*(Math.min(100,pos)/100);
+        ctx.beginPath(); ctx.fillStyle = pos >= Z_DEEP_LO && pos <= Z_DEEP_HI ? ACID : CORAL;
+        ctx.arc(bx, cy, 11, 0, 7); ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+      }
+      var my = 190, mh = 46, mx = 60, mw = W-120;
+      ctx.fillStyle = DEEP;  ctx.fillRect(mx, my, mw*(Z_NET/100), mh);
+      ctx.fillStyle = PAPER; ctx.fillRect(mx + mw*(Z_NET/100), my, mw*((Z_DEEP_LO-Z_NET)/100), mh);
+      ctx.fillStyle = ACID;  ctx.fillRect(mx + mw*(Z_DEEP_LO/100), my, mw*((Z_DEEP_HI-Z_DEEP_LO)/100), mh);
+      ctx.fillStyle = CORAL; ctx.fillRect(mx + mw*(Z_DEEP_HI/100), my, mw*((100-Z_DEEP_HI)/100), mh);
+      ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.strokeRect(mx, my, mw, mh);
+      ctx.font = "700 10px Menlo, monospace"; ctx.textAlign = "center";
+      ctx.fillStyle = PAPER; ctx.fillText("NET", mx + mw*(Z_NET/200), my+mh+16);
+      ctx.fillStyle = INK;   ctx.fillText("SHORT BUT IN", mx + mw*((Z_NET+Z_DEEP_LO)/200), my+mh+16);
+      ctx.fillStyle = PAPER; ctx.fillText("DEEP", mx + mw*((Z_DEEP_LO+Z_DEEP_HI)/200), my+mh+16);
+      ctx.fillText("LONG", mx + mw*((Z_DEEP_HI+100)/200), my+mh+16);
+      if (state !== "idle"){
+        var px = mx + mw*(pos/100);
+        ctx.beginPath(); ctx.fillStyle = ACID; ctx.arc(px, my+mh/2, 17, 0, 7); ctx.fill();
+        ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+        ctx.fillStyle = INK;
+        [[-5,-4],[5,-5],[0,5]].forEach(function(h){ ctx.beginPath(); ctx.arc(px+h[0], my+mh/2+h[1], 2.4, 0, 7); ctx.fill(); });
+      }
+      ctx.textAlign = "center";
+      if (state === "idle"){
+        ctx.fillStyle = PAPER; ctx.font = "56px Anton, Impact, sans-serif"; ctx.fillText("THE SERVE JUDGE", W/2, 292);
+      } else if (state === "over"){
+        ctx.fillStyle = CORAL; ctx.font = "700 15px Menlo, monospace"; ctx.fillText(lastResult, W/2, 268);
+        ctx.fillStyle = PAPER; ctx.font = "42px Anton, Impact, sans-serif"; ctx.fillText("THE HOLD ENDS AT " + hold, W/2, 308);
+      } else if (lastResult){
+        ctx.fillStyle = PAPER; ctx.font = "700 14px Menlo, monospace"; ctx.fillText(lastResult, W/2, 292);
+      } else {
+        ctx.fillStyle = PAPER; ctx.font = "700 13px Menlo, monospace"; ctx.fillText("STRIKE IN THE ACID ZONE. DEPTH IS THE WHOLE SERMON.", W/2, 292);
+      }
+      ctx.textAlign = "left";
+    }
+    startBtn.addEventListener("click", act);
+    cv.addEventListener("pointerdown", act);
+    document.addEventListener("keydown", function(e){
+      if (e.key === " " || e.key === "Enter"){
+        var tag = document.activeElement && document.activeElement.tagName;
+        if (tag === "BUTTON" || tag === "INPUT" || tag === "A" || tag === "SELECT") return;
+        e.preventDefault(); act();
+      }
+    });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden){ lastT = 0; t0 = 0; } });
+    draw();
+  })();
+
+  /* ============ THE DOUBLES VOWS (Nº 008) ============ */
+  (function vows(){
+    var SELF = {
+      poacher:  { name: "a Poacher", vow: "I vow to cross the centerline only for balls I can end, and to say “mine” before my feet move, not after." },
+      metronome:{ name: "a Metronome", vow: "I vow to hold one tempo when the rally begs me to hurry, and to let your speed-ups be the loud one in this family." },
+      counter:  { name: "a Counterpuncher", vow: "I vow never to start the fight and always to finish it, and to return every donation of pace with interest, to the armpit it came from." },
+      opener:   { name: "an Opener", vow: "I vow to start every point like a thesis statement — deep, to the backhand, no apologies filed." }
+    };
+    var SIN = {
+      sorry: { clause: "the apologies", vow: "And I accept your apologies at the net — all of them, even mid-rally — on the condition that they slowly become poaches." },
+      poach: { clause: "the forehand poaching", vow: "And I forgive the poaching of my forehand — my actual forehand — provided every stolen ball is a winner. Miss one, and the coffee clause activates." },
+      stack: { clause: "the stacking refusal", vow: "And I accept that you find stacking “confusing for the neighbors,” while reserving the right to drill you on it until the neighbors applaud." },
+      yours: { clause: "the “yours” habit", vow: "And I embrace your habit of calling every middle ball “yours” — henceforth I will simply take them all, and we will call the resulting statistics love." }
+    };
+    var GOAL = {
+      league:  { text: "until the Tuesday league is ours" },
+      middle:  { text: "until the middle answers to this household" },
+      rally:   { text: "until the 68-dink rally is witnessed and notarized" },
+      dignity: { text: "until we both walk off at 9-9 with our dignity holding" }
+    };
+    document.getElementById("vowBtn").addEventListener("click", function(){
+      var s = SELF[document.getElementById("vowSelf").value];
+      var p = SIN[document.getElementById("vowSin").value];
+      var g = GOAL[document.getElementById("vowGoal").value];
+      var out = document.getElementById("vowText");
+      out.style.opacity = "1";
+      out.innerHTML =
+        "<b>Dearly beloved of the kitchen line,</b> we are gathered on this court to join two paddles in regulation doubles.<br><br>" +
+        "Speaking as " + s.name + ": " + s.vow + "<br><br>" + p.vow + "<br><br>" +
+        "<b>To have and to hold the middle,</b> " + g.text + " — and even after that, <b>till the lob do us part.</b>" +
+        "<div class='vc-sign'>WITNESSED BY THE DESK · " + new Date().toISOString().slice(0,10) + " · CLAUSE OF RECORD: " + p.clause.toUpperCase() + "</div>";
+    });
+  })();
+
+  /* ============ THE SCOUT DESK (Nº 009) ============ */
+  (function scout(){
+    var SPECIES = {
+      banger:  { name: "THE BANGER",  first: "Absorb pace and reset — make her play soft; she'd rather lose.", second: "Feed nothing above the net. Her power runs on your donations." },
+      dinker:  { name: "THE DINKER",  first: "Change pace and pull her off the line — force the first fire.", second: "Set a patience budget: you will not blink before ball forty." },
+      poacher: { name: "THE POACHER", first: "Attack behind her and down the line — make every crossing expensive.", second: "Call the middle early and loud; her whole game is your hesitation." },
+      lobber:  { name: "THE LOBBER",  first: "Overhead consistency and transition calm — never turn and sprint.", second: "Stay a half-step off the kitchen line; the sky is her only door." },
+      wall:    { name: "THE WALL",    first: "Patience. Construct the point brick by brick; win it twice if you must.", second: "No hero balls. She has no plan except your despair — decline to provide it." },
+      athlete: { name: "THE ATHLETE", first: "Take away time — play the middle, make her speed irrelevant.", second: "Beat her before the fundamentals arrive. They are arriving monthly." }
+    };
+    var VENUE = {
+      indoor:  "Indoor: true bounce, no sun, no excuses — trust the drilled tempo and play the percentages.",
+      outdoor: "Outdoor: pick the sun side like it's match point, and re-check the sky every changeover."
+    };
+    var WIND = {
+      calm: "Wind is calm — the full playbook is open, lobs included.",
+      rude: "Wind is rude — shorten the love letters: lower arc, deeper targets, more margin, no cursive."
+    };
+    var PADDLE = {
+      p16:   "The 16mm is in her hand: reset city. Let the soft game do the interrogating.",
+      p13:   "The 13mm is in her hand: first strike wins — take the speed-up before they do.",
+      elong: "The Elongated is in her hand: serve heat and seam reach — annex the extra inches."
+    };
+    document.getElementById("scBtn").addEventListener("click", function(){
+      var sp = SPECIES[document.getElementById("scSpecies").value];
+      var ve = VENUE[document.getElementById("scVenue").value];
+      var wi = WIND[document.getElementById("scWind").value];
+      var pa = PADDLE[document.getElementById("scPaddle").value];
+      document.getElementById("scSub").textContent = "OPPONENT: " + sp.name + " · FILED " + new Date().toISOString().slice(0,10);
+      var body = document.getElementById("scBody");
+      body.style.fontStyle = "normal"; body.style.opacity = "1";
+      body.innerHTML =
+        '<div class="sc-line"><span class="tag">PLAN A</span><span><b>' + sp.name + ':</b> ' + sp.first + '</span></div>' +
+        '<div class="sc-line"><span class="tag">PLAN B</span><span>' + sp.second + '</span></div>' +
+        '<div class="sc-line"><span class="tag">COURT</span><span>' + ve + '</span></div>' +
+        '<div class="sc-line"><span class="tag">WIND</span><span>' + wi + '</span></div>' +
+        '<div class="sc-line"><span class="tag">PADDLE</span><span>' + pa + '</span></div>' +
+        '<div class="sc-foot">SIX MINUTES AT THE FENCE · FOUR BULLETS · ZERO PANIC</div>';
+    });
+  })();
+
+  /* ============ THE COVER SHOOT (Nº 010) ============ */
+  (function shoot(){
+    var PALETTES = {
+      florals: { bg: TEAL,  dress: PINK,  accent: CORAL, text: PAPER, floral: true,  name: "FLORALS FOR SPRING" },
+      citrus:  { bg: ACID,  dress: CORAL, accent: DEEP,  text: INK,   floral: false, name: "CITRUS COURT" },
+      blanc:   { bg: PAPER, dress: PAPER, accent: PINK,  text: INK,   floral: false, name: "BLANC DE BLANC" },
+      noir:    { bg: INK,   dress: DEEP,  accent: ACID,  text: PAPER, floral: false, name: "KITCHEN NOIR" }
+    };
+    var cv = document.getElementById("coverCv"), ctx = cv.getContext("2d");
+    var W = 630, H = 840;
+    var saveBtn = document.getElementById("csSave");
+    function draw(){
+      var pal = PALETTES[document.getElementById("csPalette").value];
+      var word = document.getElementById("csWord").value;
+      var level = document.getElementById("csLevel").value;
+      ctx.clearRect(0,0,W,H);
+      ctx.fillStyle = pal.bg; ctx.fillRect(0,0,W,H);
+      ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.strokeRect(14,14,W-28,H-28);
+      ctx.fillStyle = pal.text; ctx.textAlign = "center";
+      ctx.font = "italic 700 108px 'Bodoni Moda', Didot, serif";
+      ctx.fillText("THAS HER", W/2, 138);
+      ctx.font = "italic 400 17px 'Bodoni Moda', Didot, serif";
+      ctx.fillText("The Ladies Pickleball Monthly · The Style Issue", W/2, 172);
+      var cx = W/2, top = 240;
+      if (pal.floral){
+        [[cx-170, top+90, 34, CORAL],[cx+180, top+140, 26, ACID],[cx-150, top+330, 22, PAPER],[cx+160, top+360, 30, PINK]].forEach(function(d){
+          ctx.beginPath(); ctx.fillStyle = d[3]; ctx.arc(d[0], d[1], d[2], 0, 7); ctx.fill();
+          ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+        });
+      }
+      ctx.beginPath(); ctx.fillStyle = PAPER; ctx.arc(cx, top+60, 52, 0, 7); ctx.fill();
+      ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = pal.accent;
+      ctx.beginPath(); ctx.moveTo(cx-62, top+38); ctx.quadraticCurveTo(cx, top-6, cx+62, top+38);
+      ctx.lineTo(cx+78, top+52); ctx.quadraticCurveTo(cx, top+16, cx-78, top+52); ctx.closePath();
+      ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = INK;
+      ctx.fillRect(cx-40, top+52, 32, 18); ctx.fillRect(cx+8, top+52, 32, 18); ctx.fillRect(cx-10, top+58, 20, 5);
+      ctx.fillStyle = CORAL; ctx.fillRect(cx-11, top+92, 22, 7);
+      ctx.beginPath();
+      ctx.moveTo(cx-42, top+118); ctx.lineTo(cx+42, top+118);
+      ctx.lineTo(cx+118, top+330); ctx.quadraticCurveTo(cx+40, top+356, cx-98, top+338); ctx.closePath();
+      ctx.fillStyle = pal.dress; ctx.fill();
+      ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+      if (pal.floral){
+        [[cx-20, top+180, ACID],[cx+30, top+230, CORAL],[cx-45, top+270, PAPER],[cx+65, top+300, ACID],[cx+5, top+310, CORAL]].forEach(function(f){
+          ctx.beginPath(); ctx.fillStyle = f[2]; ctx.arc(f[0], f[1], 13, 0, 7); ctx.fill();
+          ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+          ctx.beginPath(); ctx.fillStyle = INK; ctx.arc(f[0], f[1], 3.5, 0, 7); ctx.fill();
+        });
+      }
+      ctx.lineWidth = 14; ctx.strokeStyle = PAPER; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(cx+34, top+140); ctx.lineTo(cx+118, top+80); ctx.stroke();
+      ctx.lineWidth = 4; ctx.strokeStyle = INK;
+      ctx.beginPath(); ctx.moveTo(cx+34, top+140); ctx.lineTo(cx+118, top+80); ctx.stroke();
+      ctx.beginPath(); ctx.fillStyle = ACID; ctx.ellipse(cx+142, top+56, 26, 34, -0.5, 0, 7); ctx.fill();
+      ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = CORAL; ctx.fillRect(cx+96, top+88, 22, 12);
+      ctx.textAlign = "left"; ctx.fillStyle = pal.text;
+      ctx.font = "italic 400 20px 'Bodoni Moda', Didot, serif";
+      ctx.fillText("In this issue,", 48, 660);
+      ctx.font = "700 34px 'Bodoni Moda', Didot, serif";
+      ctx.fillText(word, 48, 700);
+      ctx.font = "italic 400 18px 'Bodoni Moda', Didot, serif";
+      ctx.fillText("— and she means it.", 48, 730);
+      ctx.beginPath(); ctx.fillStyle = pal.accent; ctx.arc(W-108, H-118, 62, 0, 7); ctx.fill();
+      ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.textAlign = "center"; ctx.fillStyle = pal.accent === ACID ? INK : PAPER;
+      ctx.font = "700 34px 'Bodoni Moda', Didot, serif"; ctx.fillText(level, W-108, H-110);
+      ctx.font = "italic 400 12px 'Bodoni Moda', Didot, serif"; ctx.fillText("self-rated", W-108, H-88);
+      ctx.fillStyle = pal.text; ctx.font = "italic 400 13px 'Bodoni Moda', Didot, serif";
+      ctx.fillText(pal.name + " · EL SEGUNDO", W/2, H-38);
+      ctx.globalAlpha = .05; ctx.fillStyle = INK;
+      for (var i=0;i<5000;i++){ ctx.fillRect(Math.random()*W, Math.random()*H, 1.4, 1.4); }
+      ctx.globalAlpha = 1; ctx.textAlign = "left";
+    }
+    document.getElementById("csBtn").addEventListener("click", function(){
+      var go = function(){ draw(); saveBtn.href = cv.toDataURL("image/png"); saveBtn.hidden = false; };
+      if (document.fonts && document.fonts.load){
+        document.fonts.load("italic 700 108px 'Bodoni Moda'").then(go).catch(go);
+      } else go();
+    });
+    ctx.fillStyle = TEAL; ctx.fillRect(0,0,W,H);
+    ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.strokeRect(14,14,W-28,H-28);
+    ctx.fillStyle = PAPER; ctx.textAlign = "center";
+    ctx.font = "italic 700 54px 'Bodoni Moda', Didot, serif"; ctx.fillText("The Studio", W/2, 380);
+    ctx.font = "italic 400 18px 'Bodoni Moda', Didot, serif"; ctx.fillText("awaits her.", W/2, 420);
+    ctx.textAlign = "left";
+  })();
+
+  /* ============ 73 QUESTIONS (Nº 011) ============ */
+  (function questions(){
+    var QS = [
+      { n: 1,  q: "Coffee before open play?", a: [["Decaf. Tempo is internal.","m"],["Double. Obviously.","f"],["Whatever my partner's having.","p"],["I found a tea in my bag.","x"]] },
+      { n: 7,  q: "First thing she checks on a new court?", a: [["The wind.","m"],["The competition.","f"],["The seams.","p"],["Whether I brought my paddle.","x"]] },
+      { n: 12, q: "The speed-up comes at her hip. Honest first instinct?", a: [["Let it die soft.","m"],["Send it back faster.","f"],["I'd already left to poach.","p"],["Close my eyes. It works.","x"]] },
+      { n: 19, q: "Favorite score?", a: [["0-0. Clean paper.","m"],["9-9. Finally.","f"],["Any score where I'm serving.","p"],["I lose count and thrive.","x"]] },
+      { n: 26, q: "Her partner calls 'mine' on her forehand. She…", a: [["Allows it. Once.","m"],["Takes it anyway, wins it, apologizes never.","f"],["That's MY call to make.","p"],["We both let it drop. Bonding.","x"]] },
+      { n: 33, q: "Describe her backhand in one word.", a: [["Patient.","m"],["Armed.","f"],["Bait.","p"],["Surprising. To everyone. Including me.","x"]] },
+      { n: 41, q: "The lob goes up against her. What's true?", a: [["I was never under it.","m"],["It's coming back with interest.","f"],["My partner has it. I've moved on.","p"],["The sun and I have an arrangement.","x"]] },
+      { n: 48, q: "Pre-match ritual?", a: [["Same eight minutes, every time.","m"],["Stare at Court 3 until it apologizes.","f"],["Scout the fence. Six minutes.","p"],["Find whichever paddle finds me.","x"]] },
+      { n: 55, q: "What does 9-9 feel like?", a: [["Like Tuesday.","m"],["Like the good part.","f"],["Like MY seam.","p"],["Genuinely no idea. I black out and win.","x"]] },
+      { n: 60, q: "Her relationship with the kitchen line?", a: [["Long-term. Stable. Rent-controlled.","m"],["We fight. I win.","f"],["I annex it.","p"],["It moves. I swear it moves.","x"]] },
+      { n: 67, q: "The trophy or the rally?", a: [["The rally. The 68-ball one.","m"],["Both. Mine.","f"],["The scouting report I wrote beforehand.","p"],["There was a trophy?","x"]] },
+      { n: 73, q: "Last question — who is she, at the kitchen line?", a: [["The tempo everyone else plays to.","m"],["The reason they stopped speeding up.","f"],["The border. And the customs office.","p"],["A rumor with a paddle.","x"]] }
+    ];
+    var PROFILES = {
+      m: { title: "The Metronome, Confirmed On The Record", body: "She answered twelve questions at exactly one pace, which was the answer. The profile the desk had drafted — patient, rent-controlled at the kitchen line, allergic to hurry — she simply signed, calmly, on her own tempo. Takes like hers never need edits." },
+      f: { title: "The Firefight Correspondent", body: "Every answer arrived before the question finished, several with interest. A counterpuncher who narrates — the rarest species on the record. The quote about 9-9 being 'the good part' has already been embroidered on something." },
+      p: { title: "The Poacher, In Her Own Words (All Of Them)", body: "She answered four questions before they were asked, crossed the interviewer's centerline twice, and annexed the final question entirely. The profile is technically a border dispute, filed under geography." },
+      x: { title: "The Chaos Muse, One Take, Somehow Perfect", body: "The take should not have worked. The paddle was borrowed, the answers were riddles, and the arrangement with the sun could not be disproven. And yet the profile assembled itself, the way her game does — inexplicably, and better than everyone else's." }
+    };
+    var idx = 0, tally = { m:0, f:0, p:0, x:0 }, kept = [];
+    var counter = document.getElementById("qCounter"), text = document.getElementById("qText"),
+        answers = document.getElementById("qAnswers"), bar = document.getElementById("qBar"),
+        live = document.getElementById("qLive"), profile = document.getElementById("qProfile");
+    function ask(){
+      var item = QS[idx];
+      counter.textContent = "QUESTION " + item.n + " OF 73";
+      text.textContent = item.q;
+      answers.innerHTML = "";
+      item.a.forEach(function(pair){
+        var b = document.createElement("button");
+        b.textContent = pair[0];
+        b.addEventListener("click", function(){
+          tally[pair[1]]++;
+          if (kept.length < 3 && (idx === 2 || idx === 8 || idx === 11)) kept.push("“" + pair[0] + "”");
+          idx++;
+          bar.style.width = Math.round(idx / QS.length * 100) + "%";
+          if (idx < QS.length) ask(); else finish();
+        });
+        answers.appendChild(b);
+      });
+    }
+    function finish(){
+      var order = ["m","f","p","x"].sort(function(a,b){ return tally[b] - tally[a]; });
+      var prof = PROFILES[order[0]];
+      document.getElementById("qpTitle").textContent = prof.title;
+      document.getElementById("qpBody").textContent = prof.body;
+      document.getElementById("qpQuotes").innerHTML = kept.join("<br>");
+      document.getElementById("qpFoot").textContent = "TALLY: M " + tally.m + " · F " + tally.f + " · P " + tally.p + " · X " + tally.x + " · ONE TAKE";
+      live.style.display = "none";
+      profile.classList.add("show");
+    }
+    function reset(){
+      idx = 0; tally = { m:0, f:0, p:0, x:0 }; kept = [];
+      bar.style.width = "0%";
+      profile.classList.remove("show");
+      live.style.display = "block";
+      ask();
+    }
+    document.getElementById("qBegin").addEventListener("click", reset);
+    document.getElementById("qAgain").addEventListener("click", reset);
+  })();
+
+  /* ============ THE NET GALA CRITIC (Nº 012) ============ */
+  (function carpet(){
+    var THEME = {
+      literal:    { pts: 2, line: "She read the theme the way she reads a scoreboard: exactly. Sleeves, at the seam, no notes." },
+      subversive: { pts: 3, line: "Detached sleeves, carried like opera gloves — the theme interrogated, cross-examined, and acquitted. 'A thesis,' underlined twice." },
+      became:     { pts: 4, line: "She did not wear the seam. She BECAME the seam — pinstriped, centered, unpassable. Concept dressing that holds serve." },
+      late:       { pts: 1, line: "No sleeves, arrived late, apologized to no one. The theme docked, the nerve awarded. This is called a career." }
+    };
+    var SILH = {
+      cape:      { pts: 2, line: "The detachable cape: the only garment in fashion history with a service game." },
+      gownskort: { pts: 2, line: "A floor-length skort is a contradiction wearing pockets, and the critic loves nothing more." },
+      set:       { pts: 2, line: "The matching set implies a partner, the partner implies stacking, the stacking implies they practiced." },
+      vintage:   { pts: 3, line: "The 2019 tournament tee, worn without apology. Archival. Defiant. The capes went quiet." }
+    };
+    var ACC = {
+      clutch:   { pts: 1, line: "The paddle clutch is just her paddle, held glamorously — which is to say, correctly." },
+      tiara:    { pts: 2, line: "The visor worn as a tiara honors Rule One while committing light treason against it." },
+      gloves:   { pts: 2, line: "Wristbands to the elbow: the accessory of a woman planning to sweat in formalwear, which is the entire sport." },
+      earrings: { pts: 1, line: "Pickleball earrings, regulation weight. The holes are load-bearing. The critic checked." }
+    };
+    document.getElementById("rcBtn").addEventListener("click", function(){
+      var t = THEME[document.getElementById("rcTheme").value];
+      var si = SILH[document.getElementById("rcSilh").value];
+      var a = ACC[document.getElementById("rcAcc").value];
+      var score = Math.max(3, Math.min(5, t.pts + si.pts + a.pts - 2));
+      var balls = "";
+      for (var i = 0; i < 5; i++) balls += i < score ? "🎾" : "·";
+      document.getElementById("rcSub").textContent = "FILED FROM THE ROPE LINE";
+      document.getElementById("rcBalls").textContent = balls + "  " + score + "/5";
+      var body = document.getElementById("rcBody");
+      body.style.opacity = "1";
+      body.innerHTML = t.line + "<br><br>" + si.line + "<br><br>" + a.line;
+      var foot = document.getElementById("rcFoot");
+      foot.style.display = "block";
+      foot.textContent = score === 5 ? "BEST IN THEME · THE TROPHY CIRCULATES"
+                       : score === 4 ? "SHORTLISTED · NEXT YEAR IS HERS"
+                       : "INVITED BACK · WHICH IS THE REAL PRIZE";
+    });
+  })();
+
+  /* ============ THE MIXTAPE DECK (Nº 013) ============ */
+  (function deck(){
+    var STEPS = 8, TRACKS = 3;
+    var grid = [], bpm = 110, running = false, actx = null, timer = null, step = 0, nextTime = 0;
+    var NOTES = [110, 130.81, 164.81, 196, 110, 146.83, 164.81, 220];
+    var playBtn = document.getElementById("deckPlay");
+    var chips = Array.prototype.slice.call(document.querySelectorAll("#mixtape .chip"));
+    for (var t = 0; t < TRACKS; t++){
+      grid.push([]);
+      var wrap = document.querySelector('#mixtape .seq-cells[data-track="' + t + '"]');
+      for (var st = 0; st < STEPS; st++){
+        grid[t].push(false);
+        var b = document.createElement("button");
+        b.className = "cellq"; b.setAttribute("aria-pressed", "false");
+        b.setAttribute("aria-label", "Track " + (t+1) + " step " + (st+1));
+        b.dataset.t = t; b.dataset.s = st;
+        b.addEventListener("click", function(){
+          var tt = Number(this.dataset.t), ss = Number(this.dataset.s);
+          grid[tt][ss] = !grid[tt][ss];
+          this.setAttribute("aria-pressed", grid[tt][ss] ? "true" : "false");
+        });
+        wrap.appendChild(b);
+      }
+    }
+    function setCell(t, st, on){
+      grid[t][st] = on;
+      var el = document.querySelector('#mixtape .cellq[data-t="' + t + '"][data-s="' + st + '"]');
+      if (el) el.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    function demo(){
+      for (var t = 0; t < TRACKS; t++) for (var st = 0; st < STEPS; st++) setCell(t, st, false);
+      [0,2,4,6].forEach(function(st){ setCell(0, st, true); });
+      [2,6].forEach(function(st){ setCell(1, st, true); });
+      [0,1,3,4,6,7].forEach(function(st){ setCell(2, st, true); });
+    }
+    function kick(time){
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = "sine"; o.frequency.setValueAtTime(130, time);
+      o.frequency.exponentialRampToValueAtTime(42, time + 0.12);
+      g.gain.setValueAtTime(0.6, time); g.gain.exponentialRampToValueAtTime(0.001, time + 0.22);
+      o.connect(g); g.connect(actx.destination); o.start(time); o.stop(time + 0.25);
+    }
+    function clap(time){
+      var len = Math.floor(actx.sampleRate * 0.12);
+      var buf = actx.createBuffer(1, len, actx.sampleRate), d = buf.getChannelData(0);
+      for (var i = 0; i < len; i++) d[i] = (Math.random()*2-1) * Math.pow(1 - i/len, 2);
+      var src = actx.createBufferSource(); src.buffer = buf;
+      var f = actx.createBiquadFilter(); f.type = "bandpass"; f.frequency.value = 1600; f.Q.value = 1.4;
+      var g = actx.createGain(); g.gain.setValueAtTime(0.5, time);
+      src.connect(f); f.connect(g); g.connect(actx.destination); src.start(time);
+    }
+    function synth(time, idx){
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = "sawtooth"; o.frequency.value = NOTES[idx % NOTES.length];
+      var f = actx.createBiquadFilter(); f.type = "lowpass";
+      f.frequency.setValueAtTime(2200, time); f.frequency.exponentialRampToValueAtTime(500, time + 0.16);
+      g.gain.setValueAtTime(0.0001, time);
+      g.gain.exponentialRampToValueAtTime(0.28, time + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, time + 0.2);
+      o.connect(f); f.connect(g); g.connect(actx.destination); o.start(time); o.stop(time + 0.22);
+    }
+    function scheduler(){
+      if (!running) return;
+      var spb = 60 / bpm / 2;
+      while (nextTime < actx.currentTime + 0.12){
+        if (grid[0][step]) kick(nextTime);
+        if (grid[1][step]) clap(nextTime);
+        if (grid[2][step]) synth(nextTime, step);
+        nextTime += spb; step = (step + 1) % STEPS;
+      }
+      timer = setTimeout(scheduler, 25);
+    }
+    function play(){
+      if (!actx){ actx = new (window.AudioContext || window.webkitAudioContext)(); }
+      if (actx.state === "suspended") actx.resume();
+      running = true; step = 0; nextTime = actx.currentTime + 0.06;
+      playBtn.textContent = "Stop the tape"; playBtn.classList.add("coral");
+      scheduler();
+    }
+    function stop(){
+      running = false; if (timer) clearTimeout(timer);
+      playBtn.textContent = "Press play"; playBtn.classList.remove("coral");
+    }
+    playBtn.addEventListener("click", function(){ running ? stop() : play(); });
+    document.getElementById("deckDemo").addEventListener("click", demo);
+    chips.forEach(function(c){ c.addEventListener("click", function(){
+      bpm = Number(c.dataset.bpm);
+      chips.forEach(function(x){ x.setAttribute("aria-pressed", x === c ? "true" : "false"); });
+    }); });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden && running) stop(); });
+  })();
+
+  /* ============ PADDLE QUEST (Nº 014) ============ */
+  (function quest(){
+    var W = 900, H = 520, BEST_KEY = "thasher-arcade-best";
+    var cv = document.getElementById("pq"), ctx = cv.getContext("2d");
+    var scoreEl = document.getElementById("pqScore"), bestEl = document.getElementById("pqBest"), livesEl = document.getElementById("pqLives");
+    var startBtn = document.getElementById("pqStart");
+    var state = "idle", score = 0, lives = 3, wave = 0;
+    var best = Number(localStorage.getItem(BEST_KEY) || 0);
+    var paddle = { x: W/2, w: 120 };
+    var ball = null, bricks = [], keysL = false, keysR = false, raf = null, lastT = 0;
+    var COLS = 10, ROWS = 4;
+    bestEl.textContent = best;
+    function buildWall(){
+      bricks = [];
+      var bw = (W - 80) / COLS, bh = 26, colors = [PINK, CORAL, ACID, TEAL];
+      for (var r = 0; r < ROWS; r++) for (var c = 0; c < COLS; c++)
+        bricks.push({ x: 40 + c*bw + 3, y: 64 + r*(bh+10), w: bw - 6, h: bh, alive: true, color: colors[r % 4] });
+    }
+    function serve(){
+      ball = { x: W/2, y: H - 90, vx: 210 * Math.cos(-Math.PI/3), vy: 210 * Math.sin(-Math.PI/3) };
+      var sp = 1 + wave * 0.18; ball.vx *= sp; ball.vy *= sp;
+    }
+    function start(){
+      score = 0; lives = 3; wave = 0;
+      scoreEl.textContent = "0"; livesEl.textContent = "3";
+      buildWall(); serve(); state = "running";
+      startBtn.textContent = "Game in progress…"; startBtn.disabled = true;
+      if (!raf) raf = requestAnimationFrame(loop);
+    }
+    function gameOver(){
+      state = "over";
+      if (score > best){ best = score; localStorage.setItem(BEST_KEY, String(best)); bestEl.textContent = best; }
+      startBtn.textContent = "Insert coin"; startBtn.disabled = false;
+    }
+    function loop(t){
+      raf = requestAnimationFrame(loop);
+      if (!lastT) lastT = t;
+      var dt = Math.min(50, t - lastT) / 1000; lastT = t;
+      if (state === "running"){
+        if (keysL) paddle.x -= 520 * dt;
+        if (keysR) paddle.x += 520 * dt;
+        paddle.x = Math.max(paddle.w/2 + 8, Math.min(W - paddle.w/2 - 8, paddle.x));
+        ball.x += ball.vx * dt; ball.y += ball.vy * dt;
+        if (ball.x < 18){ ball.x = 18; ball.vx = Math.abs(ball.vx); }
+        if (ball.x > W - 18){ ball.x = W - 18; ball.vx = -Math.abs(ball.vx); }
+        if (ball.y < 18){ ball.y = 18; ball.vy = Math.abs(ball.vy); }
+        var py = H - 48;
+        if (ball.vy > 0 && ball.y > py - 14 && ball.y < py + 14 && Math.abs(ball.x - paddle.x) < paddle.w/2 + 12){
+          ball.vy = -Math.abs(ball.vy);
+          ball.vx += (ball.x - paddle.x) / (paddle.w/2) * 130;
+        }
+        for (var i = 0; i < bricks.length; i++){
+          var b = bricks[i];
+          if (!b.alive) continue;
+          if (ball.x > b.x - 12 && ball.x < b.x + b.w + 12 && ball.y > b.y - 12 && ball.y < b.y + b.h + 12){
+            b.alive = false; score += 10; scoreEl.textContent = score; ball.vy = -ball.vy; break;
+          }
+        }
+        if (bricks.every(function(b){ return !b.alive; })){ wave++; score += 50; scoreEl.textContent = score; buildWall(); serve(); }
+        if (ball.y > H + 20){
+          lives--; livesEl.textContent = lives;
+          if (lives <= 0) gameOver(); else serve();
+        }
+      }
+      draw();
+    }
+    function draw(){
+      ctx.clearRect(0,0,W,H); ctx.fillStyle = INK; ctx.fillRect(0,0,W,H);
+      ctx.strokeStyle = DEEP; ctx.lineWidth = 6; ctx.strokeRect(8,8,W-16,H-16);
+      bricks.forEach(function(b){
+        if (!b.alive) return;
+        ctx.fillStyle = b.color; ctx.fillRect(b.x, b.y, b.w, b.h);
+        ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(b.x, b.y, b.w, b.h);
+      });
+      var py = H - 48;
+      ctx.beginPath(); ctx.fillStyle = ACID; ctx.ellipse(paddle.x, py, paddle.w/2, 12, 0, 0, 7); ctx.fill();
+      ctx.lineWidth = 4; ctx.strokeStyle = PAPER; ctx.stroke();
+      if (ball && state === "running"){
+        ctx.beginPath(); ctx.fillStyle = PAPER; ctx.arc(ball.x, ball.y, 10, 0, 7); ctx.fill();
+        ctx.lineWidth = 3; ctx.strokeStyle = ACID; ctx.stroke();
+      }
+      ctx.textAlign = "center";
+      if (state === "idle"){
+        ctx.fillStyle = ACID; ctx.font = "72px Anton, Impact, sans-serif";
+        ctx.fillText("PADDLE QUEST", W/2, 230);
+        ctx.fillStyle = PAPER; ctx.font = "700 15px Menlo, monospace";
+        ctx.fillText("INSERT COIN · THE WALL OF SITTERS AWAITS", W/2, 280);
+      } else if (state === "over"){
+        ctx.fillStyle = "rgba(28,27,23,.6)"; ctx.fillRect(0,0,W,H);
+        ctx.fillStyle = CORAL; ctx.font = "700 16px Menlo, monospace";
+        ctx.fillText("THIRD SIDE-OUT — GAME OVER", W/2, 200);
+        ctx.fillStyle = PAPER; ctx.font = "84px Anton, Impact, sans-serif";
+        ctx.fillText(String(score), W/2, 300);
+      }
+      ctx.textAlign = "left";
+    }
+    startBtn.addEventListener("click", start);
+    cv.addEventListener("pointerdown", function(){ if (state !== "running") start(); });
+    cv.addEventListener("pointermove", function(e){
+      if (state !== "running") return;
+      var r = cv.getBoundingClientRect();
+      paddle.x = (e.clientX - r.left) / r.width * W;
+    });
+    document.addEventListener("keydown", function(e){
+      if (e.key === "ArrowLeft"){ if (state === "running") e.preventDefault(); keysL = true; }
+      if (e.key === "ArrowRight"){ if (state === "running") e.preventDefault(); keysR = true; }
+    });
+    document.addEventListener("keyup", function(e){
+      if (e.key === "ArrowLeft") keysL = false;
+      if (e.key === "ArrowRight") keysR = false;
+    });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden){ lastT = 0; } });
+    draw();
+  })();
+
+  /* ============ THE YEARBOOK PORTRAIT (Nº 015) ============ */
+  (function yearbook(){
+    var cv = document.getElementById("ybCv"), ctx = cv.getContext("2d");
+    var W = 630, H = 790;
+    var saveBtn = document.getElementById("ybSave");
+    function lasers(){
+      var g = ctx.createLinearGradient(0, 0, 0, H);
+      g.addColorStop(0, "#101817"); g.addColorStop(0.55, DEEP); g.addColorStop(1, "#101817");
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      ctx.lineWidth = 2;
+      for (var i = 0; i < 7; i++){
+        ctx.strokeStyle = i % 2 ? PINK : ACID; ctx.globalAlpha = .5;
+        ctx.beginPath(); ctx.moveTo(-80 + i * 130, H * 0.62); ctx.lineTo(W * 0.28 + i * 60, -40); ctx.stroke();
+      }
+      ctx.globalAlpha = .8; ctx.strokeStyle = PINK; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(0, H * 0.30); ctx.lineTo(W, H * 0.22); ctx.stroke();
+      ctx.strokeStyle = ACID;
+      ctx.beginPath(); ctx.moveTo(0, H * 0.40); ctx.lineTo(W, H * 0.35); ctx.stroke();
+      ctx.globalAlpha = 1;
+    }
+    function hair(style, cx, cy){
+      ctx.fillStyle = INK; ctx.strokeStyle = PINK; ctx.lineWidth = 3;
+      function puff(x, y, r){ ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.stroke(); }
+      if (style === "big"){ puff(cx-52,cy-38,34); puff(cx+52,cy-38,34); puff(cx,cy-62,40); puff(cx-70,cy+2,26); puff(cx+70,cy+2,26); }
+      else if (style === "bigger"){ puff(cx-60,cy-46,40); puff(cx+60,cy-46,40); puff(cx,cy-78,48); puff(cx-84,cy,32); puff(cx+84,cy,32); puff(cx-40,cy-84,30); puff(cx+40,cy-84,30); }
+      else if (style === "side"){ puff(cx-46,cy-44,32); puff(cx+46,cy-44,32); puff(cx,cy-62,36); puff(cx+88,cy+30,24); puff(cx+96,cy+64,20); puff(cx+90,cy+96,16); }
+      else { puff(cx-40,cy-46,24); puff(cx+40,cy-46,24); }
+    }
+    function draw(){
+      var hs = document.getElementById("ybHair").value;
+      var sup = document.getElementById("ybSup").value;
+      var quote = document.getElementById("ybQuote").value;
+      ctx.clearRect(0,0,W,H); lasers();
+      var cx = W/2, cy = 300;
+      ctx.beginPath();
+      ctx.moveTo(cx-120, cy+190); ctx.quadraticCurveTo(cx, cy+80, cx+120, cy+190);
+      ctx.lineTo(cx+130, H*0.72); ctx.lineTo(cx-130, H*0.72); ctx.closePath();
+      ctx.fillStyle = PINK; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx-118, cy+160, 34, 0, 7); ctx.fillStyle = PINK; ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx+118, cy+160, 34, 0, 7); ctx.fill(); ctx.stroke();
+      hair(hs, cx, cy);
+      ctx.beginPath(); ctx.fillStyle = PAPER; ctx.arc(cx, cy, 62, 0, 7); ctx.fill();
+      ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+      if (hs === "visor"){
+        ctx.fillStyle = CORAL;
+        ctx.beginPath(); ctx.moveTo(cx-72, cy-26); ctx.quadraticCurveTo(cx, cy-76, cx+72, cy-26);
+        ctx.lineTo(cx+90, cy-10); ctx.quadraticCurveTo(cx, cy-52, cx-90, cy-10); ctx.closePath();
+        ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+      }
+      ctx.fillStyle = INK;
+      ctx.beginPath(); ctx.arc(cx-22, cy-6, 5, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.arc(cx+22, cy-6, 5, 0, 7); ctx.fill();
+      ctx.lineWidth = 4; ctx.strokeStyle = CORAL;
+      ctx.beginPath(); ctx.arc(cx, cy+18, 18, 0.25*Math.PI, 0.75*Math.PI); ctx.stroke();
+      ctx.beginPath(); ctx.fillStyle = CORAL; ctx.arc(cx+126, cy+206, 13, 0, 7); ctx.fill();
+      ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.beginPath(); ctx.fillStyle = ACID; ctx.ellipse(cx-150, cy+96, 28, 38, -0.4, 0, 7); ctx.fill();
+      ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = "rgba(28,27,23,.82)"; ctx.fillRect(30, H-190, W-60, 150);
+      ctx.strokeStyle = PINK; ctx.lineWidth = 3; ctx.strokeRect(30, H-190, W-60, 150);
+      ctx.textAlign = "center";
+      ctx.fillStyle = ACID; ctx.font = "34px Anton, Impact, sans-serif";
+      ctx.fillText(sup, W/2, H-142);
+      ctx.fillStyle = PAPER; ctx.font = "italic 17px Georgia, serif";
+      ctx.fillText('“' + quote + '”', W/2, H-108);
+      ctx.fillStyle = PINK; ctx.font = "700 11px Menlo, monospace";
+      ctx.fillText("CLASS OF THE KITCHEN LINE · UNDER THE NET · EL SEGUNDO", W/2, H-70);
+      ctx.textAlign = "left";
+    }
+    document.getElementById("ybBtn").addEventListener("click", function(){
+      draw(); saveBtn.href = cv.toDataURL("image/png"); saveBtn.hidden = false;
+    });
+    lasers();
+    ctx.textAlign = "center";
+    ctx.fillStyle = PAPER; ctx.font = "44px Anton, Impact, sans-serif";
+    ctx.fillText("PICTURE DAY", W/2, 380);
+    ctx.textAlign = "left";
+  })();
+
+  /* ============ THE LADDER, READ LIVE (Nº 006) ============ */
+  (function review(){
+    var reviewBody = document.getElementById("reviewBody");
+    function drawHistogram(cv, entries){
+      var ctx = cv.getContext("2d");
+      var W = cv.width, H = cv.height;
+      var buckets = [];
+      for (var v = 2.0; v <= 5.75 + 1e-9; v += 0.25) buckets.push({ lvl: v, n: 0 });
+      entries.forEach(function(e){
+        var idx = Math.round((Number(e.level) - 2.0) / 0.25);
+        if (idx >= 0 && idx < buckets.length) buckets[idx].n++;
+      });
+      var maxN = Math.max(1, buckets.reduce(function(m,b){ return Math.max(m, b.n); }, 0));
+      ctx.clearRect(0,0,W,H); ctx.fillStyle = TEAL; ctx.fillRect(0,0,W,H);
+      var padL = 40, padR = 20, padT = 22, padB = 40;
+      var plotW = W - padL - padR, plotH = H - padT - padB, bw = plotW / buckets.length;
+      ctx.strokeStyle = INK; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(padL, padT + plotH); ctx.lineTo(W - padR, padT + plotH); ctx.stroke();
+      buckets.forEach(function(b, i){
+        var h = (b.n / maxN) * plotH, x = padL + i * bw + 3, y = padT + plotH - h;
+        if (b.n > 0){
+          ctx.fillStyle = CORAL; ctx.fillRect(x, y, bw - 6, h);
+          ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.strokeRect(x, y, bw - 6, h);
+          ctx.fillStyle = PAPER; ctx.font = "700 11px Menlo, monospace"; ctx.textAlign = "center";
+          ctx.fillText(String(b.n), x + (bw-6)/2, y - 6);
+        }
+        if (i % 4 === 0){
+          ctx.fillStyle = PAPER; ctx.font = "700 11px Menlo, monospace"; ctx.textAlign = "center";
+          ctx.fillText(b.lvl.toFixed(1), padL + i * bw + bw/2, padT + plotH + 18);
+        }
+      });
+      ctx.textAlign = "left"; ctx.fillStyle = "rgba(242,232,208,.85)"; ctx.font = "700 10px Menlo, monospace";
+      ctx.fillText("SIGNATURES", padL, 14);
+      ctx.textAlign = "right"; ctx.fillText("SELF-RATED LEVEL", W - padR, 14); ctx.textAlign = "left";
+    }
+    function render(d){
+      if (!d){
+        reviewBody.innerHTML = '<p class="review-caption">The wire is quiet. Try the refresh.</p>' +
+          '<div style="text-align:center;"><button class="btn small" id="reviewRefresh">Read the ledger again</button></div>';
+        wire(); return;
+      }
+      var entries = (d.ladder || []).slice();
+      if (!entries.length){
+        reviewBody.innerHTML =
+          '<div class="review-empty">' +
+            '<div class="big">0 SIGNATURES.<br>A BLANK SHEET.</div>' +
+            '<p>The top line — Nº 1, the first signature ever filed — is unclaimed as you read this.</p>' +
+            '<div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">' +
+              '<a class="btn coral" href="/#slsaas">Be Nº 1 — sign the first level</a>' +
+              '<button class="btn small" id="reviewRefresh">Refresh the ledger</button>' +
+            '</div>' +
+          '</div>';
+        wire(); return;
+      }
+      var levels = entries.map(function(e){ return Number(e.level); });
+      var highest = Math.max.apply(null, levels).toFixed(2);
+      var avg = (levels.reduce(function(a,b){ return a+b; }, 0) / levels.length);
+      var most = entries[0];
+      var html = '<div class="review-topline">' +
+        '<div><b>' + d.count + '</b><small>Signatures filed</small></div>' +
+        '<div><b>' + highest + '</b><small>Highest self-rating</small></div>' +
+        '<div><b>' + avg.toFixed(2) + '</b><small>Average level</small></div>' +
+        '<div><b>' + esc(fmtLevel(most.level)) + '</b><small>Latest, ' + esc(String(most.date).slice(0,10)) + '</small></div>' +
+      '</div>';
+      html += '<canvas id="reviewCv" width="900" height="240" aria-label="Histogram of self-rated levels filed to the ladder."></canvas>';
+      html += '<p class="review-caption">The desk ranks no one — it just remembers.</p>';
+      html += '<div class="review-roster"><h4>Most recent signatures</h4><ol>';
+      entries.slice(0, 12).forEach(function(e, i){
+        html += '<li><span class="rk">Nº ' + (d.count - i) + ' · ' + esc(shortAddr(e.address)) + ' · ' + esc(String(e.date).slice(0,10)) + '</span><span class="lv">' + esc(fmtLevel(e.level)) + '</span></li>';
+      });
+      html += '</ol><div style="margin-top:14px;"><button class="btn small" id="reviewRefresh">Refresh the ledger</button></div></div>';
+      reviewBody.innerHTML = html;
+      drawHistogram(document.getElementById("reviewCv"), entries);
+      wire();
+    }
+    function load(){
+      fetch("/api/ladder").then(function(r){ if (!r.ok) throw 0; return r.json(); })
+        .then(render).catch(function(){ render(null); });
+    }
+    function wire(){
+      var b = document.getElementById("reviewRefresh");
+      if (b) b.addEventListener("click", function(){
+        reviewBody.innerHTML = '<p class="review-caption">Reading the ledger…</p>';
+        load();
+      });
+    }
+    load();
+  })();
+})();
+</script>
+</body>
+</html>

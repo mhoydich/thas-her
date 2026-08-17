@@ -1,0 +1,8 @@
+{
+  "name": "thasher",
+  "compatibility_date": "2026-07-01",
+  "pages_build_output_dir": "public",
+  "kv_namespaces": [
+    { "binding": "LADDER", "id": "935dfca23dba49699e45876d5d28a0a8" }
+  ]
+}

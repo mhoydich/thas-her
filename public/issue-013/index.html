@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THAS HER — Issue Nº 013 (Back Issue)</title>
+<meta name="description" content="THAS HER Issue Nº 013 — SIDE A, the 80s party trilogy begins. The warm-up mixtape doctrine, THE MIXTAPE DECK (a playable synthwave step-sequencer), and the ladder keeps filing.">
+<meta property="og:title" content="THAS HER — Issue Nº 013 (Back Issue)">
+<meta property="og:description" content="The ladies pickleball monthly plugs in. The 80s party trilogy, Vol. I: press play, hold the tempo, sign the ladder.">
+<meta property="og:url" content="https://thasher.xyz/issue-013/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/issue-013/">
+<meta name="theme-color" content="#33646F">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23DCCE52' stroke='%231C1B17' stroke-width='2'/><circle cx='11' cy='12' r='2' fill='%231C1B17'/><circle cx='20' cy='11' r='2' fill='%231C1B17'/><circle cx='16' cy='19' r='2' fill='%231C1B17'/><circle cx='23' cy='19' r='2' fill='%231C1B17'/><circle cx='9' cy='20' r='2' fill='%231C1B17'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5F9EAE; --teal-deep:#33646F; --acid:#DCCE52; --coral:#D94F38;
+    --paper:#F2E8D0; --pink:#D96A8A; --ink:#1C1B17;
+    --mono:"Departure Mono", ui-monospace, Menlo, "Courier New", monospace;
+    --serif: Georgia, "Times New Roman", serif;
+    --display:"Anton", "Arial Narrow", Impact, sans-serif;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ background:var(--ink); }
+  body{ background:var(--teal-deep); color:var(--paper); font-family:var(--serif); font-size:17px; line-height:1.55; overflow-x:hidden; position:relative; }
+  ::selection{ background:var(--pink); color:var(--ink); }
+
+  /* riso grain, tiled */
+  body::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.11 0 0 0 0 0.105 0 0 0 0 0.09 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:280px 280px;
+  }
+  /* the trilogy chrome: VHS scanlines — the zine plugged in */
+  body::after{
+    content:""; position:fixed; inset:0; z-index:61; pointer-events:none; opacity:.5;
+    background:repeating-linear-gradient(0deg, rgba(28,27,23,.16) 0 2px, transparent 2px 4px);
+  }
+
+  .sheet{ max-width:1080px; margin:0 auto; padding:0 20px 0; }
+
+  header{ position:relative; overflow:hidden; border-bottom:4px solid var(--ink); background:var(--teal); }
+  .mast-eyebrow{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--paper);
+    padding:14px 0 0; flex-wrap:wrap;
+  }
+  .mast-eyebrow b{ color:var(--acid); font-weight:400; }
+  .masthead{
+    font-family:var(--display); font-size:clamp(88px, 21.5vw, 250px);
+    line-height:.82; letter-spacing:-.005em; color:var(--acid);
+    text-shadow:0 0 10px color-mix(in srgb, var(--pink) 80%, transparent), 0 0 30px color-mix(in srgb, var(--pink) 55%, transparent), 5px 4px 0 var(--teal-deep);
+    margin:2px 0 -0.115em -0.03em; user-select:none; white-space:nowrap;
+  }
+  .masthead .crop{ display:inline-block; transform:translateY(.06em); }
+  .mast-sub{
+    position:absolute; right:20px; bottom:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--acid);
+    background:var(--ink); padding:5px 9px;
+  }
+
+  .net{
+    height:56px; border-top:3px solid var(--ink); border-bottom:3px solid var(--ink);
+    background:
+      repeating-linear-gradient(63deg, transparent 0 9px, color-mix(in srgb, var(--pink) 70%, transparent) 9px 10.5px),
+      repeating-linear-gradient(-63deg, transparent 0 9px, color-mix(in srgb, var(--pink) 70%, transparent) 9px 10.5px),
+      var(--teal-deep);
+  }
+  .net.thin{ height:30px; }
+
+  .coverlines{ display:flex; flex-wrap:wrap; gap:0; border-bottom:4px solid var(--ink); background:var(--ink); }
+  .coverlines a{
+    flex:1 1 190px; padding:14px 18px;
+    font-family:var(--display); font-size:clamp(15px, 1.8vw, 20px); text-transform:uppercase; letter-spacing:.03em;
+    color:var(--paper); text-decoration:none; border-right:3px solid var(--teal-deep);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  .coverlines a:last-child{ border-right:none; }
+  .coverlines a:hover{ background:var(--teal-deep); color:var(--acid); }
+  .coverlines .pg{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--pink); }
+
+  section{ padding:56px 0; position:relative; }
+  .kicker{
+    font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--pink); display:inline-block; background:var(--ink); padding:5px 10px; margin-bottom:14px;
+  }
+  h2{
+    font-family:var(--display); font-size:clamp(44px, 7.5vw, 84px); line-height:.9; text-transform:uppercase;
+    color:var(--paper);
+    text-shadow:0 0 8px color-mix(in srgb, var(--pink) 85%, transparent), 0 0 24px color-mix(in srgb, var(--pink) 60%, transparent), 4px 3px 0 var(--ink); /* the neon plate */
+    text-wrap:balance; margin-bottom:18px;
+  }
+  h2 em{ font-style:normal; color:var(--acid); text-shadow:0 0 8px color-mix(in srgb, var(--acid) 85%, transparent), 0 0 24px color-mix(in srgb, var(--acid) 55%, transparent), 4px 3px 0 var(--ink); }
+  h3{ font-family:var(--display); font-size:22px; text-transform:uppercase; letter-spacing:.02em; margin-bottom:8px; }
+  .standfirst{ font-style:italic; font-size:clamp(19px, 2.4vw, 24px); line-height:1.4; color:var(--paper); max-width:34em; margin-bottom:26px; }
+  .byline{ font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); margin-bottom:26px; }
+
+  .box{ background:var(--paper); color:var(--ink); border:3px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:24px; }
+  .box.pinkglow{ box-shadow:8px 8px 0 var(--pink); }
+  .box.acidglow{ box-shadow:8px 8px 0 var(--acid); }
+
+  .stamp{
+    position:absolute;
+    font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--pink); border:2px solid var(--pink); border-radius:50%;
+    width:100px; height:100px; display:flex; align-items:center; justify-content:center; text-align:center;
+    padding:10px; line-height:1.5; transform:rotate(-12deg); opacity:.95; pointer-events:none;
+    text-shadow:0 0 8px color-mix(in srgb, var(--pink) 70%, transparent);
+    box-shadow:0 0 14px color-mix(in srgb, var(--pink) 35%, transparent);
+  }
+
+  .feature-cols{ columns:2; column-gap:36px; column-rule:1px solid var(--teal); max-width:64em; }
+  .feature-cols p{ margin-bottom:1em; break-inside:avoid-column; }
+  .feature-cols p:first-child::first-letter{ font-family:var(--display); float:left; font-size:74px; line-height:.78; padding:6px 10px 0 0; color:var(--pink); }
+  .pull{
+    font-family:var(--display); font-size:clamp(24px, 3.2vw, 34px); line-height:1.05; text-transform:uppercase; color:var(--acid);
+    border-top:3px solid var(--pink); border-bottom:3px solid var(--pink); padding:14px 0; margin:10px 0 18px; break-inside:avoid-column;
+    text-shadow:0 0 10px color-mix(in srgb, var(--acid) 55%, transparent);
+  }
+  .pull em{ font-style:normal; color:var(--pink); text-shadow:0 0 10px color-mix(in srgb, var(--pink) 60%, transparent); }
+
+  .hotm{ display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--pink); }
+  .hotm-art{
+    background:
+      radial-gradient(circle at 30% 32%, var(--pink) 0 20%, transparent 20.5%),
+      radial-gradient(circle at 70% 26%, var(--acid) 0 15%, transparent 15.5%),
+      radial-gradient(circle at 60% 74%, var(--coral) 0 18%, transparent 18.5%),
+      repeating-linear-gradient(0deg, color-mix(in srgb, var(--pink) 30%, transparent) 0 2px, transparent 2px 9px),
+      var(--ink);
+    border-right:3px solid var(--ink); min-height:230px; position:relative;
+  }
+  .hotm-art span{
+    position:absolute; left:12px; bottom:10px;
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+    background:var(--ink); color:var(--pink); padding:4px 7px;
+  }
+  .hotm-copy{ background:var(--paper); color:var(--ink); padding:22px; }
+  .statline{ display:flex; gap:0; border:2px solid var(--ink); margin-top:14px; font-variant-numeric:tabular-nums; }
+  .statline div{ flex:1; padding:8px 6px; text-align:center; border-right:2px solid var(--ink); }
+  .statline div:last-child{ border-right:none; }
+  .statline b{ font-family:var(--display); font-size:26px; display:block; color:var(--pink); }
+  .statline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+
+  /* ================= MIXTAPE DECK ================= */
+  .deck-shell{ background:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--pink), 0 0 30px color-mix(in srgb, var(--pink) 30%, transparent); }
+  .deck-head{
+    background:var(--pink); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .deck-head h3{ color:var(--ink); font-size:clamp(24px,3.2vw,34px); margin:0; }
+  .deck-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--ink); text-transform:uppercase; }
+  .deck-body{ padding:26px; }
+  .seq{ display:flex; flex-direction:column; gap:10px; margin-bottom:20px; }
+  .seq-row{ display:flex; align-items:center; gap:10px; }
+  .seq-label{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--acid); width:64px; flex:0 0 64px; }
+  .seq-cells{ display:grid; grid-template-columns:repeat(8, 1fr); gap:8px; flex:1; }
+  .cell{
+    aspect-ratio:1; min-width:0; border:3px solid var(--teal-deep); background:transparent; cursor:pointer;
+    transition:background .05s ease;
+  }
+  .cell[aria-pressed="true"]{ background:var(--pink); border-color:var(--pink); box-shadow:0 0 10px color-mix(in srgb, var(--pink) 70%, transparent); }
+  .seq-row.r-clap .cell[aria-pressed="true"]{ background:var(--acid); border-color:var(--acid); box-shadow:0 0 10px color-mix(in srgb, var(--acid) 70%, transparent); }
+  .seq-row.r-syn .cell[aria-pressed="true"]{ background:var(--coral); border-color:var(--coral); box-shadow:0 0 10px color-mix(in srgb, var(--coral) 70%, transparent); }
+  .cell.playing{ outline:3px solid var(--paper); outline-offset:2px; }
+  .deck-bar{ display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; }
+  .deck-note{ font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--teal); line-height:1.9; margin-top:14px; }
+  .chips{ display:flex; gap:10px; flex-wrap:wrap; }
+  .chip{
+    font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    background:var(--ink); color:var(--paper); border:2px solid var(--teal-deep); padding:7px 11px; cursor:pointer;
+  }
+  .chip[aria-pressed="true"]{ background:var(--pink); color:var(--ink); border-color:var(--pink); }
+
+  .btn{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:.03em; font-size:18px;
+    background:var(--acid); color:var(--ink); border:3px solid var(--ink); box-shadow:5px 5px 0 var(--ink);
+    padding:12px 22px; cursor:pointer; transition:transform .06s ease, box-shadow .06s ease;
+    text-decoration:none; display:inline-block;
+  }
+  .btn:hover{ transform:translate(2px,2px); box-shadow:3px 3px 0 var(--ink); }
+  .btn:active{ transform:translate(5px,5px); box-shadow:0 0 0 var(--ink); }
+  .btn.coral{ background:var(--coral); color:var(--paper); }
+  .btn.pink{ background:var(--pink); color:var(--ink); }
+  .btn[disabled]{ opacity:.45; cursor:not-allowed; }
+  .btn-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:20px; }
+
+  .gear-grid{ display:grid; grid-template-columns:1.4fr 1fr; gap:28px; align-items:start; }
+  table{ width:100%; border-collapse:collapse; font-size:14px; }
+  th, td{ border:2px solid var(--ink); padding:8px 10px; text-align:left; }
+  th{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; background:var(--pink); color:var(--ink); }
+  td{ background:var(--paper); color:var(--ink); }
+  .verdict{ font-family:var(--display); text-transform:uppercase; font-size:19px; margin-top:14px; }
+  .verdict em{ font-style:normal; color:var(--coral); }
+  .ritual{ list-style:none; }
+  .ritual li{ padding:10px 0; border-bottom:2px dashed var(--teal-deep); font-size:15px; }
+  .ritual b{ font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:16px; letter-spacing:.02em; display:block; }
+
+  .horo{ display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; }
+  .horo-card{ border:3px solid var(--ink); background:var(--paper); color:var(--ink); box-shadow:6px 6px 0 var(--pink); padding:20px; }
+  .horo-card .sign{
+    font-family:var(--display); text-transform:uppercase; font-size:20px;
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    border-bottom:3px solid var(--ink); padding-bottom:8px; margin-bottom:10px;
+  }
+  .horo-card .sign small{ font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--teal-deep); }
+  .horo-card p{ font-size:15px; }
+  .horo-card p em{ color:var(--coral); font-style:normal; font-family:var(--mono); font-size:12px; }
+
+  .windbar{
+    margin-top:26px; border:3px solid var(--pink); background:var(--ink); color:var(--paper);
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap; padding:12px 16px;
+    box-shadow:0 0 18px color-mix(in srgb, var(--pink) 40%, transparent);
+  }
+  .windbar-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--pink); }
+  .windbar-reading{ font-family:var(--display); font-size:26px; text-transform:uppercase; font-variant-numeric:tabular-nums; }
+  .windbar-verdict{ font-family:var(--display); font-size:18px; text-transform:uppercase; color:var(--acid); }
+
+  .letters{ display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+  .letter{ font-style:italic; font-size:16px; margin-bottom:14px; }
+  .letter .signed{ display:block; font-style:normal; font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--teal-deep); margin-top:8px; }
+  .reply{ font-size:15px; border-top:2px dashed var(--teal-deep); padding-top:12px; }
+  .reply b{ font-family:var(--display); font-weight:400; color:var(--pink); letter-spacing:.03em; }
+
+  #slsaas{ padding-bottom:72px; }
+  .service-shell{ background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); padding:0; position:relative; }
+  .service-head{
+    background:var(--coral); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .service-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .service-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .service-body{ padding:26px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; }
+
+  .step{ display:flex; gap:12px; align-items:baseline; margin-bottom:8px; }
+  .step .n{ font-family:var(--display); color:var(--paper); background:var(--teal-deep); width:26px; height:26px; flex:0 0 26px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+
+  .lvl-row{ margin:22px 0 6px; }
+  .lvl-readout{ font-family:var(--display); font-size:64px; line-height:1; color:var(--teal-deep); text-shadow:3px 2px 0 var(--acid); font-variant-numeric:tabular-nums; }
+  .lvl-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--teal-deep); }
+  input[type=range]{ width:100%; margin:18px 0 4px; appearance:none; background:transparent; cursor:pointer; }
+  input[type=range]::-webkit-slider-runnable-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-webkit-slider-thumb{
+    appearance:none; width:30px; height:30px; margin-top:-11px;
+    background:radial-gradient(circle at 35% 30%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 65% 35%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 50% 65%, var(--ink) 0 3px, transparent 3.5px),
+               var(--acid);
+    border:3px solid var(--ink); border-radius:50%;
+  }
+  input[type=range]::-moz-range-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-moz-range-thumb{ width:24px; height:24px; background:var(--acid); border:3px solid var(--ink); border-radius:50%; }
+  .lvl-scale{ display:flex; justify-content:space-between; font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:var(--teal-deep); }
+
+  .wallet-line{ font-family:var(--mono); font-size:11px; letter-spacing:.06em; background:var(--ink); color:var(--acid); padding:8px 10px; margin-top:16px; word-break:break-all; }
+  .wallet-line .dot{ color:var(--coral); }
+
+  .rating-card{
+    border:3px solid var(--ink);
+    background:
+      radial-gradient(circle at 85% 12%, var(--pink) 0 34px, transparent 35px),
+      radial-gradient(circle at 92% 26%, var(--acid) 0 20px, transparent 21px),
+      var(--teal);
+    box-shadow:8px 8px 0 var(--coral); padding:22px; color:var(--paper);
+    min-height:240px; display:flex; flex-direction:column; justify-content:space-between; gap:14px;
+  }
+  .rating-card .rc-mast{ font-family:var(--display); font-size:26px; color:var(--acid); text-shadow:2px 2px 0 var(--teal-deep); text-transform:uppercase; }
+  .rating-card .rc-lvl{ font-family:var(--display); font-size:88px; line-height:.9; text-shadow:4px 3px 0 var(--teal-deep); font-variant-numeric:tabular-nums; }
+  .rating-card .rc-meta{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; line-height:1.9; text-transform:uppercase; word-break:break-all; }
+  .rating-card .rc-sig{ color:var(--acid); }
+  .rc-empty{ display:flex; align-items:center; justify-content:center; text-align:center; font-style:italic; color:var(--paper); opacity:.85; }
+
+  .ladder{ margin-top:22px; }
+  .ladder h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:8px; color:var(--teal-deep); }
+  .ladder ol{ list-style:none; font-family:var(--mono); font-size:11px; }
+  .ladder li{ display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed var(--teal-deep); }
+  .ladder .lv{ color:var(--coral); font-weight:bold; }
+
+  .fineprint{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--teal-deep); margin-top:18px; line-height:1.8; }
+
+  footer{ border-top:4px solid var(--pink); background:var(--ink); color:var(--paper); padding:40px 0 90px; }
+  footer .sheet{ display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; }
+  footer .fmast{ font-family:var(--display); font-size:40px; color:var(--acid); text-shadow:0 0 12px color-mix(in srgb, var(--pink) 60%, transparent), 3px 2px 0 var(--teal-deep); line-height:1; }
+  footer p{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; line-height:2; max-width:46em; }
+  footer a{ color:var(--acid); }
+
+  .ball{
+    position:absolute; width:34px; height:34px; border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 66% 34%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 48% 64%, var(--ink) 0 3.5px, transparent 4px),
+               var(--acid);
+    border:3px solid var(--ink); box-shadow:0 0 12px color-mix(in srgb, var(--acid) 60%, transparent);
+    animation:bounce 3.2s ease-in-out infinite; pointer-events:none;
+  }
+  @keyframes bounce{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-26px);} }
+  @media (prefers-reduced-motion: reduce){ .ball{ animation:none; } }
+
+  @media (max-width: 820px){
+    .feature-cols{ columns:1; }
+    .gear-grid, .service-body{ grid-template-columns:1fr; }
+    .horo{ grid-template-columns:1fr; }
+    .hotm{ grid-template-columns:1fr; }
+    .hotm-art{ border-right:none; border-bottom:3px solid var(--ink); }
+    .stamp{ display:none; }
+    .letters{ grid-template-columns:1fr; }
+    .seq-label{ width:44px; flex:0 0 44px; font-size:8px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sheet">
+    <div class="mast-eyebrow">
+      <span>THE LADIES PICKLEBALL MONTHLY</span>
+      <span><b>ISSUE Nº 013</b> — JULY 2027 · SIDE A</span>
+      <span>EL SEGUNDO, CALIF. — <b>PRICE: SELF-RATED, ON CASSETTE</b></span>
+    </div>
+    <h1 class="masthead"><span class="crop">THAS&nbsp;HER</span></h1>
+    <div class="mast-sub">THE ZINE PLUGGED IN. 80s PARTY TRILOGY, VOL. I.</div>
+  </div>
+</header>
+
+
+<div style="background:#1C1B17; border-bottom:4px solid #1C1B17; padding:10px 20px; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#F2E8D0;">
+  BACK ISSUE Nº 013 — <a href="/" style="color:#DCCE52;">THE CURRENT ISSUE IS AT THE FRONT DESK →</a>
+</div>
+
+<div class="net" role="presentation"></div>
+
+<nav class="coverlines" aria-label="Cover lines">
+  <a href="#sidea"><span class="pg">P.03</span> Side A: the warm-up doctrine</a>
+  <a href="#deck"><span class="pg">P.07</span> The mixtape deck — playable</a>
+  <a href="#aerobics"><span class="pg">P.13</span> The aerobics clinic</a>
+  <a href="#horo"><span class="pg">P.19</span> Kitchen horoscopes, FM</a>
+  <a href="#slsaas"><span class="pg">P.23</span> The ladder continues</a>
+</nav>
+
+<!-- ================= FEATURE ================= -->
+<section id="sidea">
+  <div class="sheet">
+    <div class="stamp" style="top:40px; right:30px;">REWIND · BE KIND · Nº 013</div>
+    <span class="kicker">Cover story · The party begins</span>
+    <h2>Side A:<br>The Warm-Up<br><em>Is A Mixtape</em></h2>
+    <p class="standfirst">The ode wore Bodoni; the party wears leg warmers. For three issues the magazine goes full 1985 — and it opens with the oldest truth in both cassettes and pickleball: the order of the songs is the whole art.</p>
+    <p class="byline">Words: The Squeeze Press Desk · Recorded off the radio, finger on pause</p>
+
+    <div class="feature-cols">
+      <p>Nobody who ever made a real mixtape put the best song first. You opened with the invitation — something warm, mid-tempo, impossible to refuse — and you built. Track two asked a question. Track three answered it louder. By the time Side A flipped, the listener believed the whole thing had been inevitable, which is exactly the feeling a proper warm-up leaves in an opponent scouting you from the fence.</p>
+      <p>The ladies of the 90245 have always known this. Watch the good ones warm up: they do not open with speed-ups. They open with dinks — the invitation — then a few thirds with arc, then resets off fed pace, and only at the end, almost as an afterthought, two casual firefight exchanges that the fence was absolutely meant to see. That's not practice. That's sequencing. That's a mixtape with a message, and the message is: <em>side out, sweetheart.</em></p>
+      <div class="pull">NOBODY PUTS THE BEST SONG FIRST. <em>NOBODY OPENS WITH THE SPEED-UP.</em></div>
+      <p>The deck on the next page is real — three tracks, eight steps, synthesized live in her browser like it's a garage in the Valley. Program the warm-up: kicks are footwork, claps are resets, the synth line is the firefight she's saving for track four. Aerobics pace is 120 and the desk does not apologize for it.</p>
+      <p>Press record and play at the same time. Hold them down. The tape is rolling for three whole issues, and Side A always sets up the drop.</p>
+    </div>
+
+    <div style="margin-top:44px;">
+      <div class="hotm">
+        <div class="hotm-art" role="img" aria-label="Neon riso illustration in hot pink, acid and coral on scanlined ink.">
+          <span>ILLO: 2-COLOR RISO, NEON PLATE</span>
+        </div>
+        <div class="hotm-copy">
+          <span class="kicker" style="background:var(--pink); color:var(--ink);">HER OF THE MONTH</span>
+          <h3>The DJ</h3>
+          <p style="font-size:15px;">Runs warm-up like a set list and match play like a double album. Calls the tempo out loud — "dinks, thirds, resets, GO" — and the whole court obeys, including the opponents, who realize too late they warmed up to her tape. Owns a boombox older than the league. It has never once run out of batteries. Nobody asks how.</p>
+          <div class="statline">
+            <div><b>8</b><small>Steps per bar</small></div>
+            <div><b>120</b><small>BPM, aerobics</small></div>
+            <div><b>0</b><small>Best songs wasted early</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= MIXTAPE DECK ================= -->
+<section id="deck">
+  <div class="sheet">
+    <span class="kicker">The party insert · Playable · Live WebAudio</span>
+    <h2>The Mixtape<br>Deck</h2>
+    <p class="standfirst">Three tracks, eight steps, synthesized live — no files, no samples, just her browser doing 1985. Program the warm-up. Press play. Hold the tempo like it's 9-9.</p>
+
+    <div class="deck-shell">
+      <div class="deck-head">
+        <h3>Side A · 4-Track Recorder</h3>
+        <span class="tm">ISSUE Nº 013 INSERT · KICK = FOOTWORK · CLAP = RESET · SYNTH = THE FIREFIGHT</span>
+      </div>
+      <div class="deck-body">
+        <div class="seq" id="seq">
+          <div class="seq-row r-kick">
+            <span class="seq-label">KICK</span>
+            <div class="seq-cells" data-track="0"></div>
+          </div>
+          <div class="seq-row r-clap">
+            <span class="seq-label">CLAP</span>
+            <div class="seq-cells" data-track="1"></div>
+          </div>
+          <div class="seq-row r-syn">
+            <span class="seq-label">SYNTH</span>
+            <div class="seq-cells" data-track="2"></div>
+          </div>
+        </div>
+        <div class="deck-bar">
+          <div class="chips" role="group" aria-label="Tempo">
+            <button class="chip" data-bpm="96" aria-pressed="false">96 · DINK TEMPO</button>
+            <button class="chip" data-bpm="110" aria-pressed="true">110 · DRILL NIGHT</button>
+            <button class="chip" data-bpm="120" aria-pressed="false">120 · AEROBICS</button>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn pink" id="deckDemo">Load the demo tape</button>
+            <button class="btn" id="deckPlay">Press play</button>
+          </div>
+        </div>
+        <p class="deck-note" id="deckNote">SOUND SYNTHESIZED LIVE · IF SILENT, PRESS PLAY AGAIN — BROWSERS WAKE THE AUDIO ON A CLICK · THE TAPE FORGIVES NOTHING AND LOOPS FOREVER</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= AEROBICS CLINIC ================= -->
+<section id="aerobics">
+  <div class="sheet">
+    <div class="ball" style="top:30px; right:8%;" aria-hidden="true"></div>
+    <span class="kicker">The clinic · Feel the burn, legally</span>
+    <h2>The Aerobics<br>Clinic</h2>
+    <p class="standfirst">Before there were dynamic warm-ups there was a woman in a leotard telling the whole gym to feel the burn — and she was right about pickleball before pickleball knew it needed her.</p>
+
+    <div class="gear-grid">
+      <div class="box">
+        <h3>The routine, on the beat</h3>
+        <table>
+          <tr><th>Count</th><th>Move</th><th>Court translation</th></tr>
+          <tr><td>1-8</td><td>grapevine, both directions</td><td>the lateral shuffle behind the baseline, beautified</td></tr>
+          <tr><td>1-8</td><td>high knees, low impact</td><td>split-step timing — land ON the beat or repeat the count</td></tr>
+          <tr><td>1-8</td><td>side reach and hold</td><td>the stretch block, rehearsed to synth</td></tr>
+          <tr><td>1-8</td><td>squat pulse</td><td>the ready position, held until it means something</td></tr>
+        </table>
+        <p class="verdict">Verdict: put the deck at 120 and the warm-up runs itself. <em>The leotard is optional. The beat is not.</em></p>
+      </div>
+      <div class="box pinkglow">
+        <h3>Party rules, taped to the boombox</h3>
+        <ul class="ritual">
+          <li><b>The tape sets the tempo</b>Not her nerves, not the score, not the fence. Whatever's playing, that's the speed she is.</li>
+          <li><b>Rewind is a right</b>Blow the drill? Rewind, run it back, no commentary. The cassette invented the growth mindset.</li>
+          <li><b>Side B is earned</b>The bangers live on Side B. She doesn't flip the tape until the dinks are boring, which is the technical term for perfect.</li>
+          <li><b>Batteries before ego</b>The boombox dies mid-rally exactly once per summer. The lady with spare double-As runs the party.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= HOROSCOPES ================= -->
+<section id="horo">
+  <div class="sheet">
+    <span class="kicker">The stars · By paddle sign · July, on FM</span>
+    <h2>Kitchen<br>Horoscopes</h2>
+    <p class="standfirst">The stars called into the request line and dedicated a song to every sign. Find hers. Accept the dedication.</p>
+    <div class="horo">
+      <div class="horo-card">
+        <div class="sign">The 13mm <small>FIRE SIGN</small></div>
+        <p>Her song arrives fast, loud, and two minutes early, like she does. A firefight at drill night syncs accidentally with the deck at 120 and becomes, briefly, choreography. The fence applauds. <em>DEDICATION: ANYTHING WITH A SYNTH SOLO.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The 16mm <small>EARTH SIGN</small></div>
+        <p>She is Side A, track one: warm, inevitable, impossible to refuse. The stars note she has been the same tempo since 1985 and that this is why she wins. <em>DEDICATION: THE SLOW ONE EVERYONE SECRETLY LOVES.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Elongated <small>AIR SIGN</small></div>
+        <p>Her reach is the guitar solo of the month — theatrical, extended, technically unnecessary and completely correct. A poach on the 22nd deserves its own music video. <em>DEDICATION: THE KEY CHANGE.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Loaner <small>CHAOS SIGN</small></div>
+        <p>Found a cassette in the bin next to the paddle. Nobody knows what's on it. She plays it at the party and it is, of course, perfect. The bin provides. The bin always provides. <em>DEDICATION: SIDE B, UNLABELED.</em></p>
+      </div>
+    </div>
+
+    <div class="windbar" id="windBar" hidden>
+      <span class="windbar-label">THE WIND REPORT · HOLLYGLEN · LIVE</span>
+      <span class="windbar-reading" id="windReading">—</span>
+      <span class="windbar-verdict" id="windVerdict">—</span>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= ADVICE DESK ================= -->
+<section id="advice">
+  <div class="sheet">
+    <span class="kicker">The advice desk · Request line</span>
+    <h2>Dear<br>Thas Her</h2>
+    <div class="letters">
+      <div class="box">
+        <p class="letter">“My partner made us a warm-up mixtape and track one is a nine-minute power ballad. We were still stretching when our match got called. Intervention?”<span class="signed">— BALLAD-LOGGED IN EL SEGUNDO</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> The power ballad is a Side B closer and your partner knows it — this is sabotage by sentiment. Take custody of the deck on page seven, program eight steps at 110, and inform them the ballad plays at the post-match hang, where it belongs, where someone can hold up a lighter. Order of songs is the whole art. So is the order of partners who get to touch the boombox.</p>
+      </div>
+      <div class="box pinkglow">
+        <p class="letter">“I beat a woman 11-3 and she said 'good game' in the exact tone of someone taping over my song. Am I paranoid?”<span class="signed">— TAPED OVER IN TORRANCE</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> Not paranoid — literate. That tone is the sound of a woman pressing record on your whole playbook, and by Thursday she'll have your serve sequenced like a bootleg. The counter is the mixtape rule: never play your best song in a game you've already won. Keep track four unreleased. Some material is for 9-9 only.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net" role="presentation"></div>
+
+<!-- ================= SLSAAS ================= -->
+<section id="slsaas">
+  <div class="sheet">
+    <span class="kicker">The service desk</span>
+    <h2>Self Level Setting<br>As A Service</h2>
+    <p class="standfirst">The reader service continues, now with reverb. DUPR is a number somebody's algorithm gives you; this is a number she gives herself — signed with her own key, filed to the global ladder. Like a mixtape: personal, dated, and impossible to fake.</p>
+
+    <div class="service-shell">
+      <div class="service-head">
+        <h3>SLSaaS™ · Rate Herself</h3>
+        <span class="tm">A THAS HER READER SERVICE · MAINNET · STILL FREE · THE LADDER REMEMBERS</span>
+      </div>
+      <div class="service-body">
+        <div>
+          <div class="step"><span class="n">1</span><span>Connect her Tezos wallet (Kukai, Temple, Umami — pick her poison).</span></div>
+          <div class="step"><span class="n">2</span><span>Slide to the level she is <em>this week</em>. Quarter points are a right, not a privilege.</span></div>
+          <div class="step"><span class="n">3</span><span>Sign the attestation. It files to THE LADDER — the global roster. No tez leaves the building.</span></div>
+
+          <div class="lvl-row">
+            <span class="lvl-label">Her declared level</span>
+            <div class="lvl-readout" id="lvlReadout">4.25</div>
+            <input type="range" id="lvlSlider" min="2" max="5.75" step="0.25" value="4.25" aria-label="Self-declared pickleball level">
+            <div class="lvl-scale"><span>2.0 JUST HAPPY TO BE HERE</span><span>3.5 KITCHEN CURIOUS</span><span>5.75 TOUR BUS</span></div>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" id="btnConnect">Connect wallet</button>
+            <button class="btn coral" id="btnSign" disabled>Sign her level</button>
+            <button class="btn" id="btnDisconnect" hidden>Disconnect</button>
+          </div>
+          <div class="wallet-line" id="walletLine"><span class="dot">●</span> NOT CONNECTED — THE DESK AWAITS HER KEY</div>
+        </div>
+
+        <div>
+          <div class="rating-card" id="ratingCard">
+            <div class="rc-empty" style="flex:1;">Her rating card prints here after the signature dries.</div>
+          </div>
+          <div class="ladder" id="ladder" hidden>
+            <h4 id="ladderTitle">The ladder</h4>
+            <ol id="ladderList"></ol>
+          </div>
+          <p class="fineprint">
+            SLSaaS v0.2: signed attestations file to THE LADDER — the global roster at this newsstand's wire desk (/api/ladder). Signatures are real, portable, and verifiable against her public key. On-chain is the next rung. Not affiliated with DUPR, USA Pickleball, the FM dial, or reality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THAS HER</div>
+      <p style="margin-top:10px;">ISSUE Nº 013 · SIDE A · THE NEON PLATE · PRINTED IN 5 INKS AND ONE GLOW · EL SEGUNDO, CA</p>
+    </div>
+    <p>
+      <a href="/tools/">THE PRO SHOP — EVERY TOOL FROM EVERY ISSUE →</a><br>
+      THE ODE, ARCHIVED: <a href="/issue-010/">010</a> · <a href="/issue-011/">011</a> · <a href="/issue-012/">012</a> — BACK ISSUES: <a href="/issue-009/">009</a> · <a href="/issue-008/">008</a> · <a href="/issue-007/">007</a> · <a href="/issue-006/">006</a> · <a href="/issue-005/">005</a> · <a href="/issue-004/">004</a> · <a href="/issue-003/">003</a> · <a href="/issue-002/">002</a> · <a href="/issue-001/">001</a><br>
+      SUBSCRIPTIONS: SHOW UP AT THE KITCHEN LINE WITH BATTERIES.<br>
+      COMPLAINTS: LEAVE THEM AFTER THE BEEP.<br>
+      MASTHEAD IN ANTON, NOW WITH NEON · SCANLINES COURTESY OF THE VHS · RECEIPTS IN MONO.<br>
+      NOBODY PUTS THE BEST SONG FIRST. THAS HER.
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@airgap/beacon-sdk@4.5.1/dist/walletbeacon.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var slider = document.getElementById("lvlSlider");
+  var readout = document.getElementById("lvlReadout");
+  var btnConnect = document.getElementById("btnConnect");
+  var btnSign = document.getElementById("btnSign");
+  var btnDisconnect = document.getElementById("btnDisconnect");
+  var walletLine = document.getElementById("walletLine");
+  var ratingCard = document.getElementById("ratingCard");
+  var ladder = document.getElementById("ladder");
+  var ladderList = document.getElementById("ladderList");
+
+  var STORE_KEY = "thasher-slsaas-v1";
+  var client = null, account = null, publicKey = null;
+  var ladderTitle = document.getElementById("ladderTitle");
+
+  function fmtLevel(v){ return Number(v).toFixed(2); }
+  slider.addEventListener("input", function(){ readout.textContent = fmtLevel(slider.value); });
+  readout.textContent = fmtLevel(slider.value);
+
+  function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
+  function setWalletLine(html){ walletLine.innerHTML = html; }
+
+  function loadLog(){ try { return JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); } catch(e){ return []; } }
+  function saveLog(log){ localStorage.setItem(STORE_KEY, JSON.stringify(log)); }
+
+  function renderLadderList(entries, title){
+    if (!entries.length){ ladder.hidden = true; return; }
+    ladder.hidden = false; ladderTitle.textContent = title; ladderList.innerHTML = "";
+    entries.slice(0, 10).forEach(function(e){
+      var li = document.createElement("li");
+      var left = document.createElement("span"); left.textContent = shortAddr(e.address) + " · " + String(e.date).slice(0,10);
+      var right = document.createElement("span"); right.className = "lv"; right.textContent = fmtLevel(e.level);
+      li.appendChild(left); li.appendChild(right); ladderList.appendChild(li);
+    });
+  }
+  function renderLadder(){ renderLadderList(loadLog().slice().reverse(), "The ladder — this newsstand (local)"); }
+  function loadGlobalLadder(){
+    fetch("/api/ladder").then(function(r){ if (!r.ok) throw new Error("wire down"); return r.json(); })
+      .then(function(d){ if (d.ladder && d.ladder.length){ renderLadderList(d.ladder, "The ladder — global, signed (" + d.count + " filed)"); } else { renderLadder(); } })
+      .catch(renderLadder);
+  }
+  function fileToGlobalLadder(entry){ return fetch("/api/ladder", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(entry) }).then(function(r){ return r.json(); }); }
+
+  function renderCard(e){
+    ratingCard.innerHTML = "";
+    var mast = document.createElement("div"); mast.className = "rc-mast"; mast.textContent = "THAS HER · RATING CARD";
+    var lvl = document.createElement("div"); lvl.className = "rc-lvl"; lvl.textContent = fmtLevel(e.level);
+    var meta = document.createElement("div"); meta.className = "rc-meta";
+    meta.innerHTML = "SELF-RATED &amp; SIGNED<br>" + e.address + "<br>" + e.date + "<br><span class='rc-sig'>SIG " + e.signature.slice(0, 24) + "…</span>";
+    ratingCard.appendChild(mast); ratingCard.appendChild(lvl); ratingCard.appendChild(meta);
+  }
+
+  function setConnectedUI(){ btnConnect.hidden = true; btnDisconnect.hidden = false; btnSign.disabled = false; walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> CONNECTED — " + account; }
+  function setDisconnectedUI(){ btnConnect.hidden = false; btnDisconnect.hidden = true; btnSign.disabled = true; setWalletLine("<span class='dot'>●</span> NOT CONNECTED — THE DESK AWAITS HER KEY"); }
+
+  function hexEncode(s){ var b = new TextEncoder().encode(s), o = ""; for (var i=0;i<b.length;i++) o += b[i].toString(16).padStart(2,"0"); return o; }
+  function michelinePayload(msg){ var b = hexEncode(msg); var len = (b.length/2).toString(16).padStart(8,"0"); return "05" + "01" + len + b; }
+
+  function getClient(){
+    if (!window.beacon){ setWalletLine("<span class='dot'>●</span> BEACON SDK DIDN'T LOAD — CHECK THE WIRE (CDN) AND REFRESH"); return null; }
+    if (!client){ client = new beacon.DAppClient({ name: "THAS HER", network: { type: beacon.NetworkType.MAINNET }, featuredWallets: ["kukai","temple","umami"] }); }
+    return client;
+  }
+
+  btnConnect.addEventListener("click", function(){
+    var c = getClient(); if (!c) return;
+    setWalletLine("<span class='dot'>●</span> OPENING THE WALLET MODAL…");
+    c.requestPermissions().then(function(perm){
+      account = perm.address || (perm.accountInfo && perm.accountInfo.address);
+      publicKey = perm.publicKey || (perm.accountInfo && perm.accountInfo.publicKey) || null;
+      setConnectedUI();
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SHE DECLINED. RESPECT.")); });
+  });
+
+  btnDisconnect.addEventListener("click", function(){ var c = getClient(); if (!c) return; c.clearActiveAccount().then(function(){ account = null; setDisconnectedUI(); }); });
+
+  btnSign.addEventListener("click", function(){
+    var c = getClient(); if (!c || !account) return;
+    var level = fmtLevel(slider.value);
+    var now = new Date().toISOString();
+    var msg = "Tezos Signed Message: thasher.press " + now + " I set her level: " + level + ". THAS HER.";
+    setWalletLine("<span class='dot'>●</span> SIGNATURE PENDING — CHECK HER WALLET…");
+    c.requestSignPayload({ signingType: beacon.SigningType.MICHELINE, payload: michelinePayload(msg) }).then(function(res){
+      var entry = { address: account, level: level, date: now, message: msg, signature: res.signature, publicKey: publicKey };
+      var log = loadLog(); log.push(entry); saveLog(log);
+      renderCard(entry);
+      walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED — " + shortAddr(account) + " IS A " + level + ". THAS HER.";
+      fileToGlobalLadder(entry).then(function(d){
+        if (d && d.ok){ walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED TO THE GLOBAL LADDER (Nº " + d.count + ") — " + shortAddr(account) + " IS A " + level + ". THAS HER."; }
+        loadGlobalLadder();
+      }).catch(loadGlobalLadder);
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SIGNATURE DECLINED — HER PREROGATIVE.")); });
+  });
+
+  (function init(){
+    var log = loadLog(); if (log.length) renderCard(log[log.length - 1]);
+    loadGlobalLadder();
+    var c = getClient(); if (!c) return;
+    c.getActiveAccount().then(function(active){ if (active && active.address){ account = active.address; publicKey = active.publicKey || null; setConnectedUI(); } }).catch(function(){});
+  })();
+
+  // THE WIND REPORT — Hollyglen, live off the open-meteo wire
+  (function wind(){
+    var bar = document.getElementById("windBar"), reading = document.getElementById("windReading"), verdict = document.getElementById("windVerdict");
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=33.9164&longitude=-118.3526&current=wind_speed_10m,wind_gusts_10m&wind_speed_unit=mph&timezone=America%2FLos_Angeles")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var w = d && d.current && d.current.wind_speed_10m, g = d && d.current && d.current.wind_gusts_10m;
+        if (typeof w !== "number") return;
+        reading.textContent = Math.round(w) + " MPH" + (typeof g === "number" ? " · GUSTS " + Math.round(g) : "");
+        verdict.textContent = w < 8 ? "LOB FREELY" : w < 14 ? "LOB AT HER OWN RISK" : "THE WIND IS A BANGER — RESET AND LIVE";
+        bar.hidden = false;
+      }).catch(function(){});
+  })();
+
+  /* ============ THE MIXTAPE DECK ============ */
+  (function deck(){
+    var STEPS = 8, TRACKS = 3;
+    var grid = [];       // grid[track][step] = bool
+    var bpm = 110, running = false, actx = null, timer = null, step = 0, nextTime = 0;
+    var SYNTH_NOTES = [110, 130.81, 164.81, 196, 110, 146.83, 164.81, 220]; // A minor-ish arp per step
+    var playBtn = document.getElementById("deckPlay");
+    var chips = Array.prototype.slice.call(document.querySelectorAll(".chips .chip"));
+
+    // build the grid
+    for (var t = 0; t < TRACKS; t++){
+      grid.push([]);
+      var wrap = document.querySelector('.seq-cells[data-track="' + t + '"]');
+      for (var s = 0; s < STEPS; s++){
+        grid[t].push(false);
+        var b = document.createElement("button");
+        b.className = "cell";
+        b.setAttribute("aria-pressed", "false");
+        b.setAttribute("aria-label", "Track " + (t+1) + " step " + (s+1));
+        b.dataset.t = t; b.dataset.s = s;
+        b.addEventListener("click", function(){
+          var tt = Number(this.dataset.t), ss = Number(this.dataset.s);
+          grid[tt][ss] = !grid[tt][ss];
+          this.setAttribute("aria-pressed", grid[tt][ss] ? "true" : "false");
+        });
+        wrap.appendChild(b);
+      }
+    }
+
+    function setCell(t, s, on){
+      grid[t][s] = on;
+      var el = document.querySelector('.cell[data-t="' + t + '"][data-s="' + s + '"]');
+      if (el) el.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+
+    function demo(){
+      for (var t = 0; t < TRACKS; t++) for (var s = 0; s < STEPS; s++) setCell(t, s, false);
+      [0,2,4,6].forEach(function(s){ setCell(0, s, true); });          // kick on the floor
+      [2,6].forEach(function(s){ setCell(1, s, true); });              // claps on the backbeat
+      [0,1,3,4,6,7].forEach(function(s){ setCell(2, s, true); });      // the arp
+    }
+
+    function kick(time){
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = "sine"; o.frequency.setValueAtTime(130, time);
+      o.frequency.exponentialRampToValueAtTime(42, time + 0.12);
+      g.gain.setValueAtTime(0.6, time);
+      g.gain.exponentialRampToValueAtTime(0.001, time + 0.22);
+      o.connect(g); g.connect(actx.destination);
+      o.start(time); o.stop(time + 0.25);
+    }
+    function clap(time){
+      var len = Math.floor(actx.sampleRate * 0.12);
+      var buf = actx.createBuffer(1, len, actx.sampleRate);
+      var d = buf.getChannelData(0);
+      for (var i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i/len, 2);
+      var src = actx.createBufferSource(); src.buffer = buf;
+      var f = actx.createBiquadFilter(); f.type = "bandpass"; f.frequency.value = 1600; f.Q.value = 1.4;
+      var g = actx.createGain(); g.gain.setValueAtTime(0.5, time);
+      src.connect(f); f.connect(g); g.connect(actx.destination);
+      src.start(time);
+    }
+    function synth(time, stepIdx){
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = "sawtooth"; o.frequency.value = SYNTH_NOTES[stepIdx % SYNTH_NOTES.length];
+      var f = actx.createBiquadFilter(); f.type = "lowpass";
+      f.frequency.setValueAtTime(2200, time);
+      f.frequency.exponentialRampToValueAtTime(500, time + 0.16);
+      g.gain.setValueAtTime(0.0001, time);
+      g.gain.exponentialRampToValueAtTime(0.28, time + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, time + 0.2);
+      o.connect(f); f.connect(g); g.connect(actx.destination);
+      o.start(time); o.stop(time + 0.22);
+    }
+
+    function setBpm(v){
+      bpm = v;
+      chips.forEach(function(c){ c.setAttribute("aria-pressed", Number(c.dataset.bpm) === bpm ? "true" : "false"); });
+    }
+
+    function scheduler(){
+      if (!running) return;
+      var spb = 60 / bpm / 2;   // eighth notes
+      while (nextTime < actx.currentTime + 0.12){
+        if (grid[0][step]) kick(nextTime);
+        if (grid[1][step]) clap(nextTime);
+        if (grid[2][step]) synth(nextTime, step);
+        (function(sIdx, when){
+          var delay = (when - actx.currentTime) * 1000;
+          setTimeout(function(){
+            if (!running) return;
+            document.querySelectorAll(".cell.playing").forEach(function(el){ el.classList.remove("playing"); });
+            document.querySelectorAll('.cell[data-s="' + sIdx + '"]').forEach(function(el){ el.classList.add("playing"); });
+          }, Math.max(0, delay));
+        })(step, nextTime);
+        nextTime += spb;
+        step = (step + 1) % STEPS;
+      }
+      timer = setTimeout(scheduler, 25);
+    }
+
+    function play(){
+      if (!actx){ actx = new (window.AudioContext || window.webkitAudioContext)(); }
+      if (actx.state === "suspended") actx.resume();
+      running = true; step = 0; nextTime = actx.currentTime + 0.06;
+      playBtn.textContent = "Stop the tape"; playBtn.classList.add("coral");
+      scheduler();
+    }
+    function stop(){
+      running = false; if (timer) clearTimeout(timer);
+      playBtn.textContent = "Press play"; playBtn.classList.remove("coral");
+      document.querySelectorAll(".cell.playing").forEach(function(el){ el.classList.remove("playing"); });
+    }
+
+    playBtn.addEventListener("click", function(){ running ? stop() : play(); });
+    document.getElementById("deckDemo").addEventListener("click", demo);
+    chips.forEach(function(c){ c.addEventListener("click", function(){ setBpm(Number(c.dataset.bpm)); }); });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden && running) stop(); });
+  })();
+})();
+</script>
+</body>
+</html>

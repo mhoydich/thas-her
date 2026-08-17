@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>og generator</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#222}canvas{display:block}</style>
+</head>
+<body>
+<canvas id="c" width="1200" height="630"></canvas>
+<script>
+const TEAL="#5F9EAE", DEEP="#33646F", ACID="#DCCE52", CORAL="#D94F38", PAPER="#F2E8D0", INK="#1C1B17", PINK="#D96A8A";
+const c = document.getElementById("c"), x = c.getContext("2d");
+
+async function draw(){
+  await document.fonts.load('100px Anton');
+  await document.fonts.ready;
+
+  // ground
+  x.fillStyle = TEAL; x.fillRect(0,0,1200,630);
+
+  // net crosshatch band
+  x.save();
+  x.beginPath(); x.rect(0,440,1200,80); x.clip();
+  x.fillStyle = TEAL; x.fillRect(0,440,1200,80);
+  x.strokeStyle = "rgba(220,206,82,.75)"; x.lineWidth = 1.6;
+  for(let i=-40;i<1240;i+=11){
+    x.beginPath(); x.moveTo(i,440); x.lineTo(i+42,520); x.stroke();
+    x.beginPath(); x.moveTo(i,520); x.lineTo(i+42,440); x.stroke();
+  }
+  x.restore();
+  x.fillStyle = INK; x.fillRect(0,436,1200,4); x.fillRect(0,520,1200,4);
+
+  // floral riso dots upper right
+  const dots=[[1050,110,64,PINK],[1140,190,42,ACID],[1105,60,26,CORAL],[990,205,30,PAPER]];
+  for(const [dx,dy,r,col] of dots){ x.fillStyle=col; x.beginPath(); x.arc(dx,dy,r,0,7); x.fill(); }
+
+  // masthead — cropped, bleeding off both edges like the cover
+  x.font = "300px Anton";
+  x.textBaseline = "alphabetic";
+  x.fillStyle = DEEP;
+  x.fillText("THAS HER", -30+9, 320+7);
+  x.fillStyle = ACID;
+  x.fillText("THAS HER", -30, 320);
+
+  // eyebrow
+  x.font = "700 22px Menlo, monospace";
+  x.fillStyle = PAPER;
+  x.fillText("THE LADIES PICKLEBALL MONTHLY", 36, 396);
+  x.fillStyle = ACID;
+  x.fillText("ISSUE Nº 015 — THE PROM ISSUE, THE PARTY FINALE — EL SEGUNDO, CALIF.", 36, 428);
+
+  // tag chip
+  const tag = "LASERS ON. HAIR UP. DINK TO THE SLOW ONE.";
+  x.font = "700 21px Menlo, monospace";
+  const tw = x.measureText(tag).width;
+  x.fillStyle = INK; x.fillRect(1200-tw-56, 545, tw+36, 44);
+  x.fillStyle = PAPER; x.fillText(tag, 1200-tw-38, 574);
+
+  // pickleball
+  x.fillStyle = ACID; x.beginPath(); x.arc(120,560,44,0,7); x.fill();
+  x.lineWidth = 6; x.strokeStyle = INK; x.stroke();
+  x.fillStyle = INK;
+  for(const [hx,hy] of [[104,546],[136,542],[118,572],[142,570],[100,570]]){
+    x.beginPath(); x.arc(hx,hy,5.5,0,7); x.fill();
+  }
+
+  // riso grain
+  x.globalAlpha = .05; x.fillStyle = INK;
+  for(let i=0;i<9000;i++){ x.fillRect(Math.random()*1200, Math.random()*630, 1.4, 1.4); }
+  x.globalAlpha = .04; x.fillStyle = PAPER;
+  for(let i=0;i<5000;i++){ x.fillRect(Math.random()*1200, Math.random()*630, 1.4, 1.4); }
+  x.globalAlpha = 1;
+
+  window.OG_READY = true;
+}
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,1146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THAS HER — Issue Nº 003 (Back Issue)</title>
+<meta name="description" content="THAS HER Issue Nº 003. HANDS: the two-choice religion of the firefight — plus THE FIREFIGHT TRAINER, a playable hands-battle that rates her, the swingweight lab, kitchen horoscopes, and the ladder.">
+<meta property="og:title" content="THAS HER — Issue Nº 003 (Back Issue)">
+<meta property="og:description" content="The ladies pickleball monthly. The firefight trainer is live — survive the rally, earn her rating, file it on the ladder.">
+<meta property="og:url" content="https://thasher.xyz/issue-003/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/issue-003/">
+<meta name="theme-color" content="#5F9EAE">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23DCCE52' stroke='%231C1B17' stroke-width='2'/><circle cx='11' cy='12' r='2' fill='%231C1B17'/><circle cx='20' cy='11' r='2' fill='%231C1B17'/><circle cx='16' cy='19' r='2' fill='%231C1B17'/><circle cx='23' cy='19' r='2' fill='%231C1B17'/><circle cx='9' cy='20' r='2' fill='%231C1B17'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5F9EAE;        /* court ground */
+    --teal-deep:#33646F;   /* second ink — Nº 003 runs the deep plate */
+    --acid:#DCCE52;        /* masthead / ball yellow */
+    --coral:#D94F38;       /* wristband red */
+    --paper:#F2E8D0;       /* cream stock */
+    --pink:#D96A8A;        /* floral pop */
+    --ink:#1C1B17;         /* key black */
+    --mono:"Departure Mono", ui-monospace, Menlo, "Courier New", monospace;
+    --serif: Georgia, "Times New Roman", serif;
+    --display:"Anton", "Arial Narrow", Impact, sans-serif;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ background:var(--teal-deep); }
+  body{
+    background:var(--teal);
+    color:var(--ink);
+    font-family:var(--serif);
+    font-size:17px;
+    line-height:1.55;
+    overflow-x:hidden;
+    position:relative;
+  }
+  ::selection{ background:var(--acid); color:var(--ink); }
+
+  body::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none;
+    opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.11 0 0 0 0 0.105 0 0 0 0 0.09 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:280px 280px;
+  }
+
+  .sheet{ max-width:1080px; margin:0 auto; padding:0 20px 0; }
+
+  header{
+    position:relative;
+    overflow:hidden;
+    border-bottom:4px solid var(--ink);
+  }
+  .mast-eyebrow{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--paper);
+    padding:14px 0 0; flex-wrap:wrap;
+  }
+  .mast-eyebrow b{ color:var(--acid); font-weight:400; }
+  .masthead{
+    font-family:var(--display);
+    font-size:clamp(88px, 21.5vw, 250px);
+    line-height:.82;
+    letter-spacing:-.005em;
+    color:var(--acid);
+    text-shadow:5px 4px 0 var(--teal-deep);
+    margin:2px 0 -0.115em -0.03em;
+    user-select:none;
+    white-space:nowrap;
+  }
+  .masthead .crop{ display:inline-block; transform:translateY(.06em); }
+  .mast-sub{
+    position:absolute; right:20px; bottom:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--paper);
+    background:var(--ink); padding:5px 9px;
+  }
+
+  .net{
+    height:56px;
+    border-top:3px solid var(--ink);
+    border-bottom:3px solid var(--ink);
+    background:
+      repeating-linear-gradient(63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      repeating-linear-gradient(-63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      var(--teal);
+  }
+  .net.thin{ height:30px; }
+
+  .coverlines{
+    display:flex; flex-wrap:wrap; gap:0;
+    border-bottom:4px solid var(--ink);
+    background:var(--paper);
+  }
+  .coverlines a{
+    flex:1 1 190px;
+    padding:14px 18px;
+    font-family:var(--display);
+    font-size:clamp(15px, 1.8vw, 20px);
+    text-transform:uppercase;
+    letter-spacing:.02em;
+    color:var(--ink);
+    text-decoration:none;
+    border-right:3px solid var(--ink);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  .coverlines a:last-child{ border-right:none; }
+  .coverlines a:hover{ background:var(--acid); }
+  .coverlines a:focus-visible{ outline:3px solid var(--coral); outline-offset:-3px; }
+  .coverlines .pg{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--teal-deep); }
+
+  section{ padding:56px 0; position:relative; }
+  .kicker{
+    font-family:var(--mono); font-size:11px; letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--paper);
+    display:inline-block;
+    background:var(--teal-deep);
+    padding:5px 10px;
+    margin-bottom:14px;
+  }
+  h2{
+    font-family:var(--display);
+    font-size:clamp(44px, 7.5vw, 84px);
+    line-height:.9;
+    text-transform:uppercase;
+    color:var(--paper);
+    text-shadow:4px 3px 0 var(--teal-deep); /* the deep plate */
+    text-wrap:balance;
+    margin-bottom:18px;
+  }
+  h3{
+    font-family:var(--display);
+    font-size:22px;
+    text-transform:uppercase;
+    letter-spacing:.02em;
+    margin-bottom:8px;
+  }
+  .standfirst{
+    font-style:italic;
+    font-size:clamp(19px, 2.4vw, 24px);
+    line-height:1.4;
+    color:var(--ink);
+    max-width:34em;
+    margin-bottom:26px;
+  }
+  .byline{ font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:26px; }
+
+  .box{
+    background:var(--paper);
+    border:3px solid var(--ink);
+    box-shadow:8px 8px 0 var(--ink);
+    padding:24px;
+  }
+  .box.coral{ box-shadow:8px 8px 0 var(--coral); }
+  .box.deep{ box-shadow:8px 8px 0 var(--teal-deep); }
+
+  .stamp{
+    position:absolute;
+    font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--acid);
+    border:2px solid var(--acid);
+    border-radius:50%;
+    width:96px; height:96px;
+    display:flex; align-items:center; justify-content:center; text-align:center;
+    padding:10px; line-height:1.5;
+    transform:rotate(-12deg);
+    opacity:.9;
+    pointer-events:none;
+  }
+
+  .feature-cols{
+    columns:2; column-gap:36px; column-rule:1px solid var(--teal-deep);
+    max-width:64em;
+  }
+  .feature-cols p{ margin-bottom:1em; break-inside:avoid-column; }
+  .feature-cols p:first-child::first-letter{
+    font-family:var(--display);
+    float:left;
+    font-size:74px; line-height:.78;
+    padding:6px 10px 0 0;
+    color:var(--teal-deep);
+  }
+  .pull{
+    font-family:var(--display);
+    font-size:clamp(24px, 3.2vw, 34px);
+    line-height:1.05;
+    text-transform:uppercase;
+    color:var(--teal-deep);
+    border-top:3px solid var(--ink);
+    border-bottom:3px solid var(--ink);
+    padding:14px 0;
+    margin:10px 0 18px;
+    break-inside:avoid-column;
+  }
+  .pull em{ font-style:normal; color:var(--coral); }
+
+  .hotm{ display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--teal-deep); }
+  .hotm-art{
+    background:
+      radial-gradient(circle at 30% 34%, var(--acid) 0 20%, transparent 20.5%),
+      radial-gradient(circle at 74% 26%, var(--teal-deep) 0 16%, transparent 16.5%),
+      radial-gradient(circle at 62% 74%, var(--pink) 0 21%, transparent 21.5%),
+      radial-gradient(circle at 22% 76%, var(--coral) 0 12%, transparent 12.5%),
+      repeating-linear-gradient(-30deg, color-mix(in srgb, var(--paper) 35%, transparent) 0 2px, transparent 2px 10px),
+      var(--teal);
+    border-right:3px solid var(--ink);
+    min-height:230px;
+    position:relative;
+  }
+  .hotm-art span{
+    position:absolute; left:12px; bottom:10px;
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+    background:var(--ink); color:var(--paper); padding:4px 7px;
+  }
+  .hotm-copy{ background:var(--paper); padding:22px; }
+  .statline{ display:flex; gap:0; border:2px solid var(--ink); margin-top:14px; font-variant-numeric:tabular-nums; }
+  .statline div{ flex:1; padding:8px 6px; text-align:center; border-right:2px solid var(--ink); }
+  .statline div:last-child{ border-right:none; }
+  .statline b{ font-family:var(--display); font-size:26px; display:block; color:var(--teal-deep); }
+  .statline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+
+  /* ================= FIREFIGHT TRAINER ================= */
+  .trainer-shell{
+    background:var(--paper);
+    border:4px solid var(--ink);
+    box-shadow:12px 12px 0 var(--ink);
+  }
+  .trainer-head{
+    background:var(--teal-deep);
+    border-bottom:4px solid var(--ink);
+    padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .trainer-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .trainer-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--acid); text-transform:uppercase; }
+  #ffWrap{ position:relative; }
+  #ff{ display:block; width:100%; height:auto; background:var(--teal); border-bottom:4px solid var(--ink); cursor:pointer; touch-action:manipulation; }
+  .trainer-bar{
+    display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap;
+    padding:16px 22px;
+  }
+  .hud{ display:flex; gap:10px; flex-wrap:wrap; font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
+  .hud span{ background:var(--ink); color:var(--acid); padding:6px 10px; font-variant-numeric:tabular-nums; }
+  .hud span.rec{ color:var(--pink); }
+  .keys{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--teal-deep); line-height:2.2; }
+  .keycap{ border:2px solid var(--ink); background:var(--paper); box-shadow:2px 2px 0 var(--ink); padding:1px 7px; font-weight:bold; color:var(--ink); }
+  .trainer-result{
+    display:none;
+    border-top:3px dashed var(--teal-deep);
+    padding:16px 22px;
+    align-items:center; gap:16px; flex-wrap:wrap;
+  }
+  .trainer-result.show{ display:flex; }
+  .trainer-result .verdict-line{ font-family:var(--display); text-transform:uppercase; font-size:20px; }
+  .trainer-result .verdict-line em{ font-style:normal; color:var(--coral); }
+
+  /* ================= GEAR ================= */
+  .gear-grid{ display:grid; grid-template-columns:1.4fr 1fr; gap:28px; align-items:start; }
+  table{ width:100%; border-collapse:collapse; font-size:14px; }
+  th, td{ border:2px solid var(--ink); padding:8px 10px; text-align:left; }
+  th{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; background:var(--acid); }
+  td{ background:var(--paper); }
+  .verdict{ font-family:var(--display); text-transform:uppercase; font-size:19px; margin-top:14px; }
+  .verdict em{ font-style:normal; color:var(--coral); }
+  .ritual{ list-style:none; }
+  .ritual li{ padding:10px 0; border-bottom:2px dashed var(--teal-deep); font-size:15px; }
+  .ritual b{ font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:16px; letter-spacing:.02em; display:block; }
+
+  /* ================= HOROSCOPES ================= */
+  .horo{ display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; }
+  .horo-card{ border:3px solid var(--ink); background:var(--paper); box-shadow:6px 6px 0 var(--teal-deep); padding:20px; }
+  .horo-card .sign{
+    font-family:var(--display); text-transform:uppercase; font-size:20px;
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    border-bottom:3px solid var(--ink); padding-bottom:8px; margin-bottom:10px;
+  }
+  .horo-card .sign small{ font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--teal-deep); }
+  .horo-card p{ font-size:15px; }
+  .horo-card p em{ color:var(--coral); font-style:normal; font-family:var(--mono); font-size:12px; }
+
+  .windbar{
+    margin-top:26px;
+    border:3px solid var(--ink);
+    background:var(--ink);
+    color:var(--paper);
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap;
+    padding:12px 16px;
+    box-shadow:6px 6px 0 var(--acid);
+  }
+  .windbar-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--acid); }
+  .windbar-reading{ font-family:var(--display); font-size:26px; text-transform:uppercase; font-variant-numeric:tabular-nums; }
+  .windbar-verdict{ font-family:var(--display); font-size:18px; text-transform:uppercase; color:var(--coral); }
+
+  .letters{ display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+  .letter{ font-style:italic; font-size:16px; margin-bottom:14px; }
+  .letter .signed{ display:block; font-style:normal; font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--teal-deep); margin-top:8px; }
+  .reply{ font-size:15px; border-top:2px dashed var(--teal-deep); padding-top:12px; }
+  .reply b{ font-family:var(--display); font-weight:400; color:var(--teal-deep); letter-spacing:.03em; }
+
+  /* ================= SLSAAS ================= */
+  #slsaas{ padding-bottom:72px; }
+  .service-shell{
+    background:var(--paper);
+    border:4px solid var(--ink);
+    box-shadow:12px 12px 0 var(--ink);
+    padding:0;
+    position:relative;
+  }
+  .service-head{
+    background:var(--coral);
+    border-bottom:4px solid var(--ink);
+    padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .service-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .service-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .service-body{ padding:26px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; }
+
+  .step{ display:flex; gap:12px; align-items:baseline; margin-bottom:8px; }
+  .step .n{
+    font-family:var(--display); color:var(--paper); background:var(--teal-deep);
+    width:26px; height:26px; flex:0 0 26px; display:inline-flex; align-items:center; justify-content:center;
+    font-size:15px;
+  }
+
+  .lvl-row{ margin:22px 0 6px; }
+  .lvl-readout{
+    font-family:var(--display);
+    font-size:64px; line-height:1;
+    color:var(--teal-deep);
+    text-shadow:3px 2px 0 var(--acid);
+    font-variant-numeric:tabular-nums;
+  }
+  .lvl-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--teal-deep); }
+  input[type=range]{
+    width:100%; margin:18px 0 4px; appearance:none; background:transparent; cursor:pointer;
+  }
+  input[type=range]::-webkit-slider-runnable-track{
+    height:12px; background:var(--teal); border:2px solid var(--ink);
+  }
+  input[type=range]::-webkit-slider-thumb{
+    appearance:none; width:30px; height:30px; margin-top:-11px;
+    background:radial-gradient(circle at 35% 30%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 65% 35%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 50% 65%, var(--ink) 0 3px, transparent 3.5px),
+               var(--acid);
+    border:3px solid var(--ink); border-radius:50%;
+  }
+  input[type=range]::-moz-range-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-moz-range-thumb{ width:24px; height:24px; background:var(--acid); border:3px solid var(--ink); border-radius:50%; }
+  input[type=range]:focus-visible{ outline:3px solid var(--coral); outline-offset:4px; }
+  .lvl-scale{ display:flex; justify-content:space-between; font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:var(--teal-deep); }
+
+  .btn{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:.03em;
+    font-size:18px;
+    background:var(--acid); color:var(--ink);
+    border:3px solid var(--ink);
+    box-shadow:5px 5px 0 var(--ink);
+    padding:12px 22px;
+    cursor:pointer;
+    transition:transform .06s ease, box-shadow .06s ease;
+  }
+  .btn:hover{ transform:translate(2px,2px); box-shadow:3px 3px 0 var(--ink); }
+  .btn:active{ transform:translate(5px,5px); box-shadow:0 0 0 var(--ink); }
+  .btn:focus-visible{ outline:3px solid var(--coral); outline-offset:3px; }
+  .btn.coral{ background:var(--coral); color:var(--paper); }
+  .btn[disabled]{ opacity:.45; cursor:not-allowed; }
+  .btn-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:20px; }
+
+  .wallet-line{
+    font-family:var(--mono); font-size:11px; letter-spacing:.06em;
+    background:var(--ink); color:var(--acid);
+    padding:8px 10px; margin-top:16px;
+    word-break:break-all;
+  }
+  .wallet-line .dot{ color:var(--coral); }
+
+  .rating-card{
+    border:3px solid var(--ink);
+    background:
+      radial-gradient(circle at 85% 12%, var(--pink) 0 34px, transparent 35px),
+      radial-gradient(circle at 92% 26%, var(--acid) 0 20px, transparent 21px),
+      var(--teal);
+    box-shadow:8px 8px 0 var(--coral);
+    padding:22px;
+    color:var(--paper);
+    min-height:240px;
+    display:flex; flex-direction:column; justify-content:space-between; gap:14px;
+  }
+  .rating-card .rc-mast{ font-family:var(--display); font-size:26px; color:var(--acid); text-shadow:2px 2px 0 var(--teal-deep); text-transform:uppercase; }
+  .rating-card .rc-lvl{ font-family:var(--display); font-size:88px; line-height:.9; text-shadow:4px 3px 0 var(--teal-deep); font-variant-numeric:tabular-nums; }
+  .rating-card .rc-meta{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; line-height:1.9; text-transform:uppercase; word-break:break-all; }
+  .rating-card .rc-sig{ color:var(--acid); }
+  .rc-empty{ display:flex; align-items:center; justify-content:center; text-align:center; font-style:italic; color:var(--paper); opacity:.85; }
+
+  .ladder{ margin-top:22px; }
+  .ladder h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:8px; color:var(--teal-deep); }
+  .ladder ol{ list-style:none; font-family:var(--mono); font-size:11px; }
+  .ladder li{ display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed var(--teal-deep); }
+  .ladder .lv{ color:var(--coral); font-weight:bold; }
+
+  .fineprint{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--teal-deep); margin-top:18px; line-height:1.8; }
+
+  footer{
+    border-top:4px solid var(--ink);
+    background:var(--teal-deep);
+    color:var(--paper);
+    padding:40px 0 90px;
+  }
+  footer .sheet{ display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; }
+  footer .fmast{ font-family:var(--display); font-size:40px; color:var(--acid); text-shadow:3px 2px 0 var(--ink); line-height:1; }
+  footer p{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; line-height:2; max-width:46em; }
+  footer a{ color:var(--acid); }
+
+  .ball{
+    position:absolute; width:34px; height:34px; border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 66% 34%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 48% 64%, var(--ink) 0 3.5px, transparent 4px),
+               var(--acid);
+    border:3px solid var(--ink);
+    animation:bounce 3.2s ease-in-out infinite;
+    pointer-events:none;
+  }
+  @keyframes bounce{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-26px);} }
+  @media (prefers-reduced-motion: reduce){ .ball{ animation:none; } }
+
+  @media (max-width: 820px){
+    .feature-cols{ columns:1; }
+    .gear-grid, .service-body{ grid-template-columns:1fr; }
+    .horo{ grid-template-columns:1fr; }
+    .hotm{ grid-template-columns:1fr; }
+    .hotm-art{ border-right:none; border-bottom:3px solid var(--ink); }
+    .stamp{ display:none; }
+    .letters{ grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sheet">
+    <div class="mast-eyebrow">
+      <span>THE LADIES PICKLEBALL MONTHLY</span>
+      <span><b>ISSUE Nº 003</b> — SEPTEMBER 2026</span>
+      <span>EL SEGUNDO, CALIF. — <b>PRICE: SELF-RATED, OBVIOUSLY</b></span>
+    </div>
+    <h1 class="masthead"><span class="crop">THAS&nbsp;HER</span></h1>
+    <div class="mast-sub">SHE RESETS. SHE FIRES. SHE KNOWS WHICH.</div>
+  </div>
+</header>
+
+
+<div style="background:#1C1B17; border-bottom:4px solid #1C1B17; padding:10px 20px; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#F2E8D0;">
+  BACK ISSUE Nº 003 — <a href="/" style="color:#DCCE52;">THE CURRENT ISSUE IS AT THE FRONT DESK →</a>
+</div>
+
+<div class="net" role="presentation"></div>
+
+<nav class="coverlines" aria-label="Cover lines">
+  <a href="#hands"><span class="pg">P.03</span> Hands: the two-choice religion</a>
+  <a href="#trainer"><span class="pg">P.07</span> The firefight trainer — playable</a>
+  <a href="#gear"><span class="pg">P.13</span> The hands lab: swingweight</a>
+  <a href="#horo"><span class="pg">P.19</span> Kitchen horoscopes</a>
+  <a href="#slsaas"><span class="pg">P.23</span> The ladder continues</a>
+</nav>
+
+<!-- ================= FEATURE ================= -->
+<section id="hands">
+  <div class="sheet">
+    <div class="stamp" style="top:40px; right:30px;">THE DEEP PLATE ISSUE · Nº 003</div>
+    <span class="kicker">Cover story · Doctrine</span>
+    <h2>Hands</h2>
+    <p class="standfirst">A firefight at the kitchen line lasts about as long as a sneeze and settles like a verdict. There is no time to decide anything in it — which is why the deciding happens before.</p>
+    <p class="byline">Words: The Squeeze Press Desk · Filed at paddle-speed</p>
+
+    <div class="feature-cols">
+      <p>Watch a hands battle in slow motion and the myth dies immediately: nobody is reacting. There isn't time. The ball crosses the kitchen in a fifth of a second — the swing you see was chosen seconds ago, back when the point was still polite. Every lady with real hands is running the same tiny religion, and it has exactly two commandments. <strong>Low ball: reset. High ball: fire.</strong></p>
+      <p>That's the whole scripture. The devil is that your ego preaches a third option — firing the low one — and the scoreboard collects the tithe every single time. A low ball fired travels up. Up is where their paddles live. The net has seen this sermon a thousand times and it still laughs.</p>
+      <div class="pull">THE SWING YOU SEE WAS CHOSEN SECONDS AGO. <em>THE FIREFIGHT IS JUST THE RECEIPT.</em></div>
+      <p>So the training is not speed. The training is <em>obedience</em> — teaching the hand to honor the decision the eyes already made. Loose grip, a two out of ten. Paddle in front, eleven o'clock. And the discipline to let a dead ball die soft, over and over, until the sitter finally floats up begging, and the answer arrives with no thought at all.</p>
+      <p>This issue we built you a chapel for the practice. It's on the next page. It keeps score, it speeds up, and it does not care about your feelings — which makes it the most honest training partner in the South Bay. When it cracks you, and it will, it files a number. You'll recognize her.</p>
+    </div>
+
+    <div style="margin-top:44px;">
+      <div class="hotm">
+        <div class="hotm-art" role="img" aria-label="Riso-style illustration in acid, deep teal and rose on hatched court teal.">
+          <span>ILLO: 2-COLOR RISO, DEEP PLATE</span>
+        </div>
+        <div class="hotm-copy">
+          <span class="kicker" style="background:var(--teal-deep);">HER OF THE MONTH</span>
+          <h3>The Counterpuncher</h3>
+          <p style="font-size:15px;">Never speeds up first. Doesn't need to. She waits at eleven o'clock with a two-out-of-ten grip and lets the aggressor donate the pace, then returns it with interest to the exact armpit it came from. Starting fights is a hobby; ending them is a craft.</p>
+          <div class="statline">
+            <div><b>0</b><small>First strikes</small></div>
+            <div><b>23</b><small>Last strikes</small></div>
+            <div><b>2/10</b><small>Grip pressure</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= FIREFIGHT TRAINER ================= -->
+<section id="trainer">
+  <div class="sheet">
+    <span class="kicker">The training insert · Playable</span>
+    <h2>The Firefight<br>Trainer</h2>
+    <p class="standfirst">Balls come in low or high, faster and faster. Reset the low ones. Fire the sitters. When she finally cracks, the trainer files a suggested rating — take it straight to the ladder.</p>
+
+    <div class="trainer-shell">
+      <div class="trainer-head">
+        <h3>Hands Battle Simulator</h3>
+        <span class="tm">ISSUE Nº 003 INSERT · SPEED INCREASES · NO REFUNDS ON DIGNITY</span>
+      </div>
+      <div id="ffWrap">
+        <canvas id="ff" width="900" height="420" aria-label="The firefight trainer: a reflex game. Low balls are reset with the S key or left arrow, high balls are fired with the F key or right arrow. On touch screens, tap the left half to reset and the right half to fire."></canvas>
+      </div>
+      <div class="trainer-bar">
+        <div class="hud">
+          <span>RALLY <b id="ffScore">0</b></span>
+          <span class="rec">HOUSE RECORD <b id="ffBest">0</b></span>
+        </div>
+        <div class="keys">
+          LOW BALL → <span class="keycap">S</span> / <span class="keycap">←</span> RESET &nbsp;·&nbsp;
+          SITTER → <span class="keycap">F</span> / <span class="keycap">→</span> FIRE &nbsp;·&nbsp;
+          TOUCH: LEFT HALF RESETS, RIGHT HALF FIRES
+        </div>
+        <button class="btn" id="ffStart">Step to the line</button>
+      </div>
+      <div class="trainer-result" id="ffResult">
+        <span class="verdict-line" id="ffVerdict"></span>
+        <button class="btn coral" id="ffFile">File it on the ladder</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= GEAR ================= -->
+<section id="gear">
+  <div class="sheet">
+    <div class="ball" style="top:30px; right:8%;" aria-hidden="true"></div>
+    <span class="kicker">Gear check · Paid for, never comped</span>
+    <h2>The Hands Lab</h2>
+    <p class="standfirst">Fast hands are mostly born in the specs sheet. This month the lab weighs the number nobody prints on the cover: swingweight.</p>
+
+    <div class="gear-grid">
+      <div class="box">
+        <h3>Bench sheet: what makes hands fast</h3>
+        <table>
+          <tr><th>Number</th><th>What it is</th><th>Desk read</th></tr>
+          <tr><td>Swingweight</td><td>effort to whip it</td><td>lower = faster firefights; under ~112 feels like a knife</td></tr>
+          <tr><td>Twistweight</td><td>stability off-center</td><td>higher forgives the stretch block at 9-9</td></tr>
+          <tr><td>Static weight</td><td>the scale number</td><td>the least honest spec on the sheet — ignore it alone</td></tr>
+          <tr><td>Balance point</td><td>where the mass sits</td><td>head-light = hands; head-heavy = third-shot heat</td></tr>
+        </table>
+        <p class="verdict">Verdict: she can buy hands. She just has to read <em>the right line of the sheet</em>.</p>
+      </div>
+      <div class="box deep">
+        <h3>The 2-out-of-10 gospel</h3>
+        <ul class="ritual">
+          <li><b>Grip pressure: two</b>Ten is for opening jars. A death grip returns pace to sender at legal speed — soft hands keep the ball, and the point, alive.</li>
+          <li><b>Paddle at eleven o'clock</b>In front, slightly backhand. The forehand flip is a lie your ego tells you at speed.</li>
+          <li><b>Elbow off the ribs</b>Trapped elbows punch late. Give the block room to breathe.</li>
+          <li><b>Lead tape is legal</b>Two grams at 3 and 9 buys twistweight without killing the whip. The lab approves. Her elbow will send a card.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= HOROSCOPES ================= -->
+<section id="horo">
+  <div class="sheet">
+    <span class="kicker">The stars · By paddle sign · September</span>
+    <h2>Kitchen<br>Horoscopes</h2>
+    <p class="standfirst">Indoor season opens and the stars move with the marine layer. Find her sign. Accept her fate.</p>
+    <div class="horo">
+      <div class="horo-card">
+        <div class="sign">The 13mm <small>FIRE SIGN</small></div>
+        <p>The trainer on page seven was built as a personal attack on her patience. She will fire a low one this month and the whole court will hear the net snicker. Forgiveness arrives by the 15th. <em>LUCKY SHOT: THE SECOND SPEED-UP, NOT THE FIRST.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The 16mm <small>EARTH SIGN</small></div>
+        <p>Indoor season suits her like still air suits a lob. A banger enters her orbit near the 20th and leaves it softer. The stars log it as community service. <em>LUCKY SHOT: THE RESET NOBODY CLAPS FOR.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Elongated <small>AIR SIGN</small></div>
+        <p>Mercury is in her overhead. Every lob thrown at her this month was thrown by someone who hasn't read her wingspan. By October they will have read it. <em>LUCKY SHOT: THE ONE SHE DOESN'T CHASE.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Loaner <small>CHAOS SIGN</small></div>
+        <p>Pulled from the bin again, still sticky in a way nobody investigates. Her rating on the trainer will be inexplicably excellent and completely unrepeatable. File it anyway — the ladder honors chaos. <em>LUCKY SHOT: YES.</em></p>
+      </div>
+    </div>
+
+    <div class="windbar" id="windBar" hidden>
+      <span class="windbar-label">THE WIND REPORT · HOLLYGLEN · LIVE</span>
+      <span class="windbar-reading" id="windReading">—</span>
+      <span class="windbar-verdict" id="windVerdict">—</span>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= ADVICE DESK ================= -->
+<section id="advice">
+  <div class="sheet">
+    <span class="kicker">The advice desk</span>
+    <h2>Dear<br>Thas Her</h2>
+    <div class="letters">
+      <div class="box">
+        <p class="letter">“I beat the firefight trainer's house record at 1 a.m. and woke up my husband celebrating. He asked if everything was okay. How do I explain the rally?”<span class="signed">— NOCTURNAL IN THE NOHO ARTS DISTRICT</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> There is nothing to explain and no apology owed. A house record is a household matter; he lives in the house, he shares in the honor. Print the rating card, put it on the refrigerator, and let the institution speak for itself.</p>
+      </div>
+      <div class="box coral">
+        <p class="letter">“My partner says my grip pressure is 'at least a seven.' I say it's a four. We've stopped speaking. Mediate?”<span class="signed">— CLENCHED IN CULVER CITY</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> The desk's ruling: anyone defending their grip pressure out loud is holding at least a six. The test is the net cord — a soft hand's mishits dribble over, a tight hand's mishits reach the fence. Check the fence. Apologize accordingly. Then both of you go run the trainer; it doesn't take sides, which is why it's the only mediator this column trusts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net" role="presentation"></div>
+
+<!-- ================= SLSAAS ================= -->
+<section id="slsaas">
+  <div class="sheet">
+    <span class="kicker">The service desk</span>
+    <h2>Self Level Setting<br>As A Service</h2>
+    <p class="standfirst">The reader service continues. DUPR is a number somebody's algorithm gives you; this is a number she gives herself — signed with her own key, filed to the global ladder. The trainer's suggestion is admissible. So is her gut.</p>
+
+    <div class="service-shell">
+      <div class="service-head">
+        <h3>SLSaaS™ · Rate Herself</h3>
+        <span class="tm">A THAS HER READER SERVICE · MAINNET · STILL FREE · THE LADDER REMEMBERS</span>
+      </div>
+      <div class="service-body">
+        <div>
+          <div class="step"><span class="n">1</span><span>Connect her Tezos wallet (Kukai, Temple, Umami — pick her poison).</span></div>
+          <div class="step"><span class="n">2</span><span>Slide to the level she is <em>this week</em> — or accept the trainer's verdict from page seven.</span></div>
+          <div class="step"><span class="n">3</span><span>Sign the attestation. It files to THE LADDER — the global roster. No tez leaves the building.</span></div>
+
+          <div class="lvl-row">
+            <span class="lvl-label">Her declared level</span>
+            <div class="lvl-readout" id="lvlReadout">4.25</div>
+            <input type="range" id="lvlSlider" min="2" max="5.75" step="0.25" value="4.25" aria-label="Self-declared pickleball level">
+            <div class="lvl-scale"><span>2.0 JUST HAPPY TO BE HERE</span><span>3.5 KITCHEN CURIOUS</span><span>5.75 TOUR BUS</span></div>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" id="btnConnect">Connect wallet</button>
+            <button class="btn coral" id="btnSign" disabled>Sign her level</button>
+            <button class="btn" id="btnDisconnect" hidden>Disconnect</button>
+          </div>
+          <div class="wallet-line" id="walletLine"><span class="dot">●</span> NOT CONNECTED — THE DESK AWAITS HER KEY</div>
+        </div>
+
+        <div>
+          <div class="rating-card" id="ratingCard">
+            <div class="rc-empty" style="flex:1;">Her rating card prints here after the signature dries.</div>
+          </div>
+          <div class="ladder" id="ladder" hidden>
+            <h4 id="ladderTitle">The ladder</h4>
+            <ol id="ladderList"></ol>
+          </div>
+          <p class="fineprint">
+            SLSaaS v0.2: signed attestations file to THE LADDER — the global roster at this newsstand's wire desk (/api/ladder). Signatures are real, portable, and verifiable against her public key; the desk prints what she signs. On-chain is the next rung. Not affiliated with DUPR, USA Pickleball, or reality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THAS HER</div>
+      <p style="margin-top:10px;">ISSUE Nº 003 · THE DEEP PLATE ISSUE · PRINTED IN 5 INKS AND ONE REFLEX · EL SEGUNDO, CA</p>
+    </div>
+    <p>
+      BACK ISSUES: <a href="/issue-002/">Nº 002 — THE THIRD SHOT IS A LOVE LETTER</a> · <a href="/issue-001/">Nº 001 — THE KITCHEN IS HERS</a><br>
+      SUBSCRIPTIONS: SHOW UP AT THE KITCHEN LINE.<br>
+      COMPLAINTS: ADDRESS THEM TO HER FOREHAND.<br>
+      MASTHEAD SET IN ANTON · BODY IN GEORGIA · RECEIPTS IN MONO.<br>
+      THE HOUSE RECORD BELONGS TO WHOEVER'S BROWSER IT LIVES IN. THAS HER.
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@airgap/beacon-sdk@4.5.1/dist/walletbeacon.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var slider = document.getElementById("lvlSlider");
+  var readout = document.getElementById("lvlReadout");
+  var btnConnect = document.getElementById("btnConnect");
+  var btnSign = document.getElementById("btnSign");
+  var btnDisconnect = document.getElementById("btnDisconnect");
+  var walletLine = document.getElementById("walletLine");
+  var ratingCard = document.getElementById("ratingCard");
+  var ladder = document.getElementById("ladder");
+  var ladderList = document.getElementById("ladderList");
+
+  var STORE_KEY = "thasher-slsaas-v1";
+  var client = null;
+  var account = null;
+  var publicKey = null;
+  var ladderTitle = document.getElementById("ladderTitle");
+
+  function fmtLevel(v){ return Number(v).toFixed(2); }
+  slider.addEventListener("input", function(){ readout.textContent = fmtLevel(slider.value); });
+  readout.textContent = fmtLevel(slider.value);
+
+  function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
+  function setWalletLine(html){ walletLine.innerHTML = html; }
+
+  function loadLog(){
+    try { return JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); }
+    catch(e){ return []; }
+  }
+  function saveLog(log){ localStorage.setItem(STORE_KEY, JSON.stringify(log)); }
+
+  function renderLadderList(entries, title){
+    if (!entries.length){ ladder.hidden = true; return; }
+    ladder.hidden = false;
+    ladderTitle.textContent = title;
+    ladderList.innerHTML = "";
+    entries.slice(0, 10).forEach(function(e){
+      var li = document.createElement("li");
+      var left = document.createElement("span");
+      left.textContent = shortAddr(e.address) + " · " + String(e.date).slice(0,10);
+      var right = document.createElement("span");
+      right.className = "lv";
+      right.textContent = fmtLevel(e.level);
+      li.appendChild(left); li.appendChild(right);
+      ladderList.appendChild(li);
+    });
+  }
+
+  function renderLadder(){
+    renderLadderList(loadLog().slice().reverse(), "The ladder — this newsstand (local)");
+  }
+
+  function loadGlobalLadder(){
+    fetch("/api/ladder").then(function(r){
+      if (!r.ok) throw new Error("wire down");
+      return r.json();
+    }).then(function(d){
+      if (d.ladder && d.ladder.length){
+        renderLadderList(d.ladder, "The ladder — global, signed (" + d.count + " filed)");
+      } else {
+        renderLadder();
+      }
+    }).catch(renderLadder);
+  }
+
+  function fileToGlobalLadder(entry){
+    return fetch("/api/ladder", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(entry)
+    }).then(function(r){ return r.json(); });
+  }
+
+  function renderCard(e){
+    ratingCard.innerHTML = "";
+    var mast = document.createElement("div");
+    mast.className = "rc-mast";
+    mast.textContent = "THAS HER · RATING CARD";
+    var lvl = document.createElement("div");
+    lvl.className = "rc-lvl";
+    lvl.textContent = fmtLevel(e.level);
+    var meta = document.createElement("div");
+    meta.className = "rc-meta";
+    meta.innerHTML = "SELF-RATED &amp; SIGNED<br>" + e.address + "<br>" + e.date +
+      "<br><span class='rc-sig'>SIG " + e.signature.slice(0, 24) + "…</span>";
+    ratingCard.appendChild(mast);
+    ratingCard.appendChild(lvl);
+    ratingCard.appendChild(meta);
+  }
+
+  function setConnectedUI(){
+    btnConnect.hidden = true;
+    btnDisconnect.hidden = false;
+    btnSign.disabled = false;
+    walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> CONNECTED — " + account;
+  }
+  function setDisconnectedUI(){
+    btnConnect.hidden = false;
+    btnDisconnect.hidden = true;
+    btnSign.disabled = true;
+    setWalletLine("<span class='dot'>●</span> NOT CONNECTED — THE DESK AWAITS HER KEY");
+  }
+
+  function hexEncode(s){
+    var bytes = new TextEncoder().encode(s);
+    var out = "";
+    for (var i = 0; i < bytes.length; i++) out += bytes[i].toString(16).padStart(2, "0");
+    return out;
+  }
+
+  function michelinePayload(msg){
+    var b = hexEncode(msg);
+    var len = (b.length / 2).toString(16).padStart(8, "0");
+    return "05" + "01" + len + b;
+  }
+
+  function getClient(){
+    if (!window.beacon){
+      setWalletLine("<span class='dot'>●</span> BEACON SDK DIDN'T LOAD — CHECK THE WIRE (CDN) AND REFRESH");
+      return null;
+    }
+    if (!client){
+      client = new beacon.DAppClient({
+        name: "THAS HER",
+        network: { type: beacon.NetworkType.MAINNET },
+        featuredWallets: ["kukai", "temple", "umami"]
+      });
+    }
+    return client;
+  }
+
+  btnConnect.addEventListener("click", function(){
+    var c = getClient();
+    if (!c) return;
+    setWalletLine("<span class='dot'>●</span> OPENING THE WALLET MODAL…");
+    c.requestPermissions().then(function(perm){
+      account = perm.address || (perm.accountInfo && perm.accountInfo.address);
+      publicKey = perm.publicKey || (perm.accountInfo && perm.accountInfo.publicKey) || null;
+      setConnectedUI();
+    }).catch(function(err){
+      setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SHE DECLINED. RESPECT."));
+    });
+  });
+
+  btnDisconnect.addEventListener("click", function(){
+    var c = getClient();
+    if (!c) return;
+    c.clearActiveAccount().then(function(){
+      account = null;
+      setDisconnectedUI();
+    });
+  });
+
+  btnSign.addEventListener("click", function(){
+    var c = getClient();
+    if (!c || !account) return;
+    var level = fmtLevel(slider.value);
+    var now = new Date().toISOString();
+    var msg = "Tezos Signed Message: thasher.press " + now + " I set her level: " + level + ". THAS HER.";
+    setWalletLine("<span class='dot'>●</span> SIGNATURE PENDING — CHECK HER WALLET…");
+    c.requestSignPayload({
+      signingType: beacon.SigningType.MICHELINE,
+      payload: michelinePayload(msg)
+    }).then(function(res){
+      var entry = { address: account, level: level, date: now, message: msg, signature: res.signature, publicKey: publicKey };
+      var log = loadLog();
+      log.push(entry);
+      saveLog(log);
+      renderCard(entry);
+      walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED — " + shortAddr(account) + " IS A " + level + ". THAS HER.";
+      fileToGlobalLadder(entry).then(function(d){
+        if (d && d.ok){
+          walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED TO THE GLOBAL LADDER (Nº " + d.count + ") — " + shortAddr(account) + " IS A " + level + ". THAS HER.";
+        }
+        loadGlobalLadder();
+      }).catch(loadGlobalLadder);
+    }).catch(function(err){
+      setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SIGNATURE DECLINED — HER PREROGATIVE."));
+    });
+  });
+
+  (function init(){
+    var log = loadLog();
+    if (log.length) renderCard(log[log.length - 1]);
+    loadGlobalLadder();
+    var c = getClient();
+    if (!c) return;
+    c.getActiveAccount().then(function(active){
+      if (active && active.address){
+        account = active.address;
+        publicKey = active.publicKey || null;
+        setConnectedUI();
+      }
+    }).catch(function(){ /* fresh newsstand */ });
+  })();
+
+  // THE WIND REPORT — Hollyglen, live off the open-meteo wire
+  (function wind(){
+    var bar = document.getElementById("windBar");
+    var reading = document.getElementById("windReading");
+    var verdict = document.getElementById("windVerdict");
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=33.9164&longitude=-118.3526&current=wind_speed_10m,wind_gusts_10m&wind_speed_unit=mph&timezone=America%2FLos_Angeles")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var w = d && d.current && d.current.wind_speed_10m;
+        var g = d && d.current && d.current.wind_gusts_10m;
+        if (typeof w !== "number") return;
+        reading.textContent = Math.round(w) + " MPH" + (typeof g === "number" ? " · GUSTS " + Math.round(g) : "");
+        verdict.textContent = w < 8 ? "LOB FREELY" : w < 14 ? "LOB AT HER OWN RISK" : "THE WIND IS A BANGER — RESET AND LIVE";
+        bar.hidden = false;
+      })
+      .catch(function(){ /* the wire is quiet; the bar stays dark */ });
+  })();
+
+  /* ============ THE FIREFIGHT TRAINER ============ */
+  (function trainer(){
+    var TEAL = "#5F9EAE", DEEP = "#33646F", ACID = "#DCCE52", CORAL = "#D94F38",
+        PAPER = "#F2E8D0", INK = "#1C1B17", PINK = "#D96A8A";
+    var W = 900, H = 420;
+    var NET_Y = 210;            // net height line: above = sitter (FIRE), below = low (RESET)
+    var PADDLE_X = 118;
+    var ZONE_IN = 195, ZONE_OUT = 72;   // press while ball center is inside [ZONE_OUT, ZONE_IN]
+    var EARLY = 235;                    // beyond this, a swing is punishably premature; between = free whiff
+    var BEST_KEY = "thasher-firefight-best";
+
+    var cv = document.getElementById("ff");
+    var ctx = cv.getContext("2d");
+    var scoreEl = document.getElementById("ffScore");
+    var bestEl = document.getElementById("ffBest");
+    var startBtn = document.getElementById("ffStart");
+    var resultRow = document.getElementById("ffResult");
+    var verdictEl = document.getElementById("ffVerdict");
+    var fileBtn = document.getElementById("ffFile");
+
+    var state = "idle";         // idle | running | over
+    var score = 0;
+    var best = Number(localStorage.getItem(BEST_KEY) || 0);
+    var ball = null;            // {x, y, type: 'low'|'high'}
+    var gapT = 0;               // ms until next ball serves
+    var lastT = 0;
+    var overReason = "";
+    var suggested = "2.50";
+    var flash = 0;              // paddle swing flash timer
+    var raf = null;
+
+    bestEl.textContent = best;
+
+    function speed(){ return 300 + score * 24; }   // px per second
+
+    function toLevel(s){
+      var lvl = Math.min(5.75, Math.round((2.5 + s * 0.08) / 0.25) * 0.25);
+      return lvl.toFixed(2);
+    }
+
+    function serveBall(){
+      var high = Math.random() < 0.45;
+      ball = {
+        x: W + 30,
+        y: high ? 118 + Math.random() * 40 : 280 + Math.random() * 46,
+        type: high ? "high" : "low"
+      };
+    }
+
+    function start(){
+      score = 0;
+      scoreEl.textContent = "0";
+      state = "running";
+      overReason = "";
+      resultRow.classList.remove("show");
+      startBtn.textContent = "Rally in progress…";
+      startBtn.disabled = true;
+      ball = null;
+      gapT = 600;
+      lastT = 0;
+      if (!raf) raf = requestAnimationFrame(loop);
+    }
+
+    function over(reason){
+      state = "over";
+      overReason = reason;
+      suggested = toLevel(score);
+      if (score > best){
+        best = score;
+        localStorage.setItem(BEST_KEY, String(best));
+        bestEl.textContent = best;
+      }
+      startBtn.textContent = "Run it back";
+      startBtn.disabled = false;
+      verdictEl.innerHTML = "RALLY OF " + score + " — THE TRAINER MAKES HER A <em>" + suggested + "</em>";
+      resultRow.classList.add("show");
+    }
+
+    function act(action){        // action: 'reset' | 'fire'
+      if (state !== "running" || !ball) return;
+      flash = 120;
+      if (ball.x > EARLY){ over("SHE SWUNG EARLY"); return; }
+      if (ball.x > ZONE_IN){ return; }  // whiff grace — the ball wasn't there yet
+      if (ball.x < ZONE_OUT){ return; } // too late is handled by the miss check
+      var want = ball.type === "low" ? "reset" : "fire";
+      if (action === want){
+        score++;
+        scoreEl.textContent = score;
+        ball = null;
+        gapT = Math.max(160, 420 - score * 6);
+      } else {
+        over(ball.type === "low" ? "SHE FIRED A LOW BALL — INTO THE NET" : "SHE RESET A SITTER — PUNISHED");
+      }
+    }
+
+    function loop(t){
+      raf = requestAnimationFrame(loop);
+      if (!lastT) lastT = t;
+      var dt = Math.min(50, t - lastT);
+      lastT = t;
+
+      if (state === "running"){
+        if (ball){
+          ball.x -= speed() * dt / 1000;
+          if (ball.x < ZONE_OUT) over("TOO SLOW — IT'S PAST HER");
+        } else {
+          gapT -= dt;
+          if (gapT <= 0) serveBall();
+        }
+      }
+      if (flash > 0) flash -= dt;
+      draw();
+    }
+
+    function draw(){
+      ctx.clearRect(0, 0, W, H);
+      // ground
+      ctx.fillStyle = TEAL; ctx.fillRect(0, 0, W, H);
+      // kitchen band behind the paddle
+      ctx.fillStyle = DEEP; ctx.globalAlpha = .25;
+      ctx.fillRect(0, 0, 88, H);
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = INK; ctx.fillRect(88, 0, 4, H);
+      // net-height line
+      ctx.strokeStyle = PAPER; ctx.setLineDash([10, 8]); ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(92, NET_Y); ctx.lineTo(W, NET_Y); ctx.stroke();
+      ctx.setLineDash([]);
+      // zone markers
+      ctx.strokeStyle = "rgba(28,27,23,.35)"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(ZONE_IN, 0); ctx.lineTo(ZONE_IN, H); ctx.stroke();
+      // labels
+      ctx.fillStyle = "rgba(242,232,208,.75)";
+      ctx.font = "700 13px Menlo, monospace";
+      ctx.fillText("FIRE ZONE — SITTERS LIVE UP HERE", 210, 34);
+      ctx.fillText("RESET ZONE — LET IT DIE SOFT", 210, H - 22);
+
+      // paddle
+      var py = ball ? Math.max(60, Math.min(H - 60, ball.y)) : NET_Y;
+      ctx.save();
+      ctx.translate(PADDLE_X, py);
+      ctx.rotate(flash > 0 ? -0.28 : -0.08);
+      ctx.fillStyle = ACID; ctx.strokeStyle = INK; ctx.lineWidth = 5;
+      ctx.beginPath(); ctx.ellipse(0, -14, 26, 34, 0, 0, 7); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = INK; ctx.fillRect(-7, 18, 14, 36);
+      ctx.restore();
+
+      // ball
+      if (ball){
+        ctx.beginPath();
+        ctx.fillStyle = ball.type === "high" ? CORAL : ACID;
+        ctx.arc(ball.x, ball.y, 15, 0, 7);
+        ctx.fill();
+        ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+        ctx.fillStyle = INK;
+        [[-5,-4],[5,-5],[0,5]].forEach(function(h){
+          ctx.beginPath(); ctx.arc(ball.x + h[0], ball.y + h[1], 2.2, 0, 7); ctx.fill();
+        });
+      }
+
+      // headline text
+      ctx.textAlign = "center";
+      if (state === "idle"){
+        ctx.fillStyle = PAPER;
+        ctx.font = "64px Anton, Impact, sans-serif";
+        ctx.fillText("THE FIREFIGHT", W/2, 180);
+        ctx.fillStyle = ACID;
+        ctx.fillText("TRAINER", W/2, 250);
+        ctx.fillStyle = PAPER;
+        ctx.font = "700 14px Menlo, monospace";
+        ctx.fillText("STEP TO THE LINE WHEN SHE'S READY", W/2, 300);
+      } else if (state === "over"){
+        ctx.fillStyle = "rgba(28,27,23,.55)";
+        ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = CORAL;
+        ctx.font = "700 16px Menlo, monospace";
+        ctx.fillText(overReason, W/2, 140);
+        ctx.fillStyle = PAPER;
+        ctx.font = "84px Anton, Impact, sans-serif";
+        ctx.fillText("RALLY " + score, W/2, 235);
+        ctx.fillStyle = ACID;
+        ctx.font = "34px Anton, Impact, sans-serif";
+        ctx.fillText("THE TRAINER MAKES HER A " + suggested, W/2, 296);
+        ctx.fillStyle = PAPER;
+        ctx.font = "700 13px Menlo, monospace";
+        ctx.fillText(score > 0 && score >= best ? "HOUSE RECORD. THE REFRIGERATOR AWAITS." : "RUN IT BACK — THE NET IS STILL LAUGHING", W/2, 340);
+      }
+      ctx.textAlign = "left";
+    }
+
+    startBtn.addEventListener("click", start);
+
+    fileBtn.addEventListener("click", function(){
+      slider.value = suggested;
+      slider.dispatchEvent(new Event("input", { bubbles: true }));
+      document.getElementById("slsaas").scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.addEventListener("keydown", function(e){
+      if (state !== "running") return;
+      if (e.key === "s" || e.key === "S" || e.key === "ArrowLeft"){ e.preventDefault(); act("reset"); }
+      else if (e.key === "f" || e.key === "F" || e.key === "ArrowRight"){ e.preventDefault(); act("fire"); }
+    });
+
+    cv.addEventListener("pointerdown", function(e){
+      if (state === "idle" || state === "over"){ start(); return; }
+      var rect = cv.getBoundingClientRect();
+      var x = (e.clientX - rect.left) / rect.width;
+      act(x < 0.5 ? "reset" : "fire");
+    });
+
+    document.addEventListener("visibilitychange", function(){
+      if (document.hidden){ lastT = 0; }  // clamp dt on return; rally survives the tab switch
+    });
+
+    draw();
+  })();
+})();
+</script>
+</body>
+</html>

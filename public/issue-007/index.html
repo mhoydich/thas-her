@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THAS HER — Issue Nº 007 (Back Issue)</title>
+<meta name="description" content="THAS HER Issue Nº 007. The serve: the only ball nobody can touch first — plus THE SERVE JUDGE, a playable timing meter that scores her hold. And the ladder keeps filing on Tezos.">
+<meta property="og:title" content="THAS HER — Issue Nº 007 (Back Issue)">
+<meta property="og:description" content="The ladies pickleball monthly. New year, first ball. Judge her serve, hold the hold, sign the ladder.">
+<meta property="og:url" content="https://thasher.xyz/issue-007/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/issue-007/">
+<meta name="theme-color" content="#5F9EAE">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23DCCE52' stroke='%231C1B17' stroke-width='2'/><circle cx='11' cy='12' r='2' fill='%231C1B17'/><circle cx='20' cy='11' r='2' fill='%231C1B17'/><circle cx='16' cy='19' r='2' fill='%231C1B17'/><circle cx='23' cy='19' r='2' fill='%231C1B17'/><circle cx='9' cy='20' r='2' fill='%231C1B17'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5F9EAE;        /* court ground */
+    --teal-deep:#33646F;   /* second ink */
+    --acid:#DCCE52;        /* masthead / ball yellow */
+    --coral:#D94F38;       /* wristband red */
+    --paper:#F2E8D0;       /* cream stock */
+    --pink:#D96A8A;        /* floral pop */
+    --ink:#1C1B17;         /* key black */
+    --mono:"Departure Mono", ui-monospace, Menlo, "Courier New", monospace;
+    --serif: Georgia, "Times New Roman", serif;
+    --display:"Anton", "Arial Narrow", Impact, sans-serif;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ background:var(--teal-deep); }
+  body{ background:var(--teal); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; overflow-x:hidden; position:relative; }
+  ::selection{ background:var(--acid); color:var(--ink); }
+
+  body::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.11 0 0 0 0 0.105 0 0 0 0 0.09 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:280px 280px;
+  }
+
+  .sheet{ max-width:1080px; margin:0 auto; padding:0 20px 0; }
+
+  header{ position:relative; overflow:hidden; border-bottom:4px solid var(--ink); }
+  .mast-eyebrow{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--paper);
+    padding:14px 0 0; flex-wrap:wrap;
+  }
+  .mast-eyebrow b{ color:var(--acid); font-weight:400; }
+  .masthead{
+    font-family:var(--display); font-size:clamp(88px, 21.5vw, 250px);
+    line-height:.82; letter-spacing:-.005em; color:var(--acid);
+    text-shadow:5px 4px 0 var(--teal-deep);
+    margin:2px 0 -0.115em -0.03em; user-select:none; white-space:nowrap;
+  }
+  .masthead .crop{ display:inline-block; transform:translateY(.06em); }
+  .mast-sub{
+    position:absolute; right:20px; bottom:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--paper);
+    background:var(--ink); padding:5px 9px;
+  }
+
+  .net{
+    height:56px; border-top:3px solid var(--ink); border-bottom:3px solid var(--ink);
+    background:
+      repeating-linear-gradient(63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      repeating-linear-gradient(-63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      var(--teal);
+  }
+  .net.thin{ height:30px; }
+
+  .coverlines{ display:flex; flex-wrap:wrap; gap:0; border-bottom:4px solid var(--ink); background:var(--paper); }
+  .coverlines a{
+    flex:1 1 190px; padding:14px 18px;
+    font-family:var(--display); font-size:clamp(15px, 1.8vw, 20px); text-transform:uppercase; letter-spacing:.02em;
+    color:var(--ink); text-decoration:none; border-right:3px solid var(--ink);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  .coverlines a:last-child{ border-right:none; }
+  .coverlines a:hover{ background:var(--acid); }
+  .coverlines a:focus-visible{ outline:3px solid var(--coral); outline-offset:-3px; }
+  .coverlines .pg{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--coral); }
+
+  section{ padding:56px 0; position:relative; }
+  .kicker{
+    font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--ink); display:inline-block; background:var(--acid); padding:5px 10px; margin-bottom:14px;
+  }
+  h2{
+    font-family:var(--display); font-size:clamp(44px, 7.5vw, 84px); line-height:.9; text-transform:uppercase;
+    color:var(--acid);
+    text-shadow:4px 3px 0 var(--coral); /* the sunrise plate — acid over coral */
+    text-wrap:balance; margin-bottom:18px;
+  }
+  h3{ font-family:var(--display); font-size:22px; text-transform:uppercase; letter-spacing:.02em; margin-bottom:8px; }
+  .standfirst{ font-style:italic; font-size:clamp(19px, 2.4vw, 24px); line-height:1.4; color:var(--ink); max-width:34em; margin-bottom:26px; }
+  .byline{ font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:26px; }
+
+  .box{ background:var(--paper); border:3px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:24px; }
+  .box.coral{ box-shadow:8px 8px 0 var(--coral); }
+  .box.deep{ box-shadow:8px 8px 0 var(--teal-deep); }
+
+  .stamp{
+    position:absolute;
+    font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--coral); border:2px solid var(--coral); border-radius:50%;
+    width:100px; height:100px; display:flex; align-items:center; justify-content:center; text-align:center;
+    padding:10px; line-height:1.5; transform:rotate(-12deg); opacity:.9; pointer-events:none;
+  }
+
+  .feature-cols{ columns:2; column-gap:36px; column-rule:1px solid var(--teal-deep); max-width:64em; }
+  .feature-cols p{ margin-bottom:1em; break-inside:avoid-column; }
+  .feature-cols p:first-child::first-letter{ font-family:var(--display); float:left; font-size:74px; line-height:.78; padding:6px 10px 0 0; color:var(--coral); }
+  .pull{
+    font-family:var(--display); font-size:clamp(24px, 3.2vw, 34px); line-height:1.05; text-transform:uppercase; color:var(--teal-deep);
+    border-top:3px solid var(--ink); border-bottom:3px solid var(--ink); padding:14px 0; margin:10px 0 18px; break-inside:avoid-column;
+  }
+  .pull em{ font-style:normal; color:var(--coral); }
+
+  .hotm{ display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--coral); }
+  .hotm-art{
+    background:
+      radial-gradient(circle at 30% 66%, var(--acid) 0 26%, transparent 26.5%),
+      radial-gradient(circle at 68% 30%, var(--coral) 0 17%, transparent 17.5%),
+      radial-gradient(circle at 76% 72%, var(--pink) 0 14%, transparent 14.5%),
+      linear-gradient(0deg, color-mix(in srgb, var(--teal-deep) 50%, transparent) 0 30%, transparent 30%),
+      var(--teal);
+    border-right:3px solid var(--ink); min-height:230px; position:relative;
+  }
+  .hotm-art span{
+    position:absolute; left:12px; bottom:10px;
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+    background:var(--ink); color:var(--paper); padding:4px 7px;
+  }
+  .hotm-copy{ background:var(--paper); padding:22px; }
+  .statline{ display:flex; gap:0; border:2px solid var(--ink); margin-top:14px; font-variant-numeric:tabular-nums; }
+  .statline div{ flex:1; padding:8px 6px; text-align:center; border-right:2px solid var(--ink); }
+  .statline div:last-child{ border-right:none; }
+  .statline b{ font-family:var(--display); font-size:26px; display:block; color:var(--coral); }
+  .statline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+
+  /* ================= SERVE JUDGE ================= */
+  .judge-shell{ background:var(--paper); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); }
+  .judge-head{
+    background:var(--acid); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .judge-head h3{ color:var(--ink); font-size:clamp(24px,3.4vw,36px); margin:0; }
+  .judge-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--teal-deep); text-transform:uppercase; }
+  #sjCv{ display:block; width:100%; height:auto; background:var(--teal); border-bottom:4px solid var(--ink); cursor:pointer; touch-action:manipulation; }
+  .judge-bar{ display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; padding:16px 22px; }
+  .hud{ display:flex; gap:10px; flex-wrap:wrap; font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
+  .hud span{ background:var(--ink); color:var(--acid); padding:6px 10px; font-variant-numeric:tabular-nums; }
+  .hud span.rec{ color:var(--pink); }
+  .keys{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:var(--teal-deep); line-height:2.2; }
+  .keycap{ border:2px solid var(--ink); background:var(--paper); box-shadow:2px 2px 0 var(--ink); padding:1px 7px; font-weight:bold; color:var(--ink); }
+
+  /* ================= GEAR ================= */
+  .gear-grid{ display:grid; grid-template-columns:1.4fr 1fr; gap:28px; align-items:start; }
+  table{ width:100%; border-collapse:collapse; font-size:14px; }
+  th, td{ border:2px solid var(--ink); padding:8px 10px; text-align:left; }
+  th{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; background:var(--acid); }
+  td{ background:var(--paper); }
+  .verdict{ font-family:var(--display); text-transform:uppercase; font-size:19px; margin-top:14px; }
+  .verdict em{ font-style:normal; color:var(--coral); }
+  .ritual{ list-style:none; }
+  .ritual li{ padding:10px 0; border-bottom:2px dashed var(--teal-deep); font-size:15px; }
+  .ritual b{ font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:16px; letter-spacing:.02em; display:block; }
+
+  .horo{ display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; }
+  .horo-card{ border:3px solid var(--ink); background:var(--paper); box-shadow:6px 6px 0 var(--coral); padding:20px; }
+  .horo-card .sign{
+    font-family:var(--display); text-transform:uppercase; font-size:20px;
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    border-bottom:3px solid var(--ink); padding-bottom:8px; margin-bottom:10px;
+  }
+  .horo-card .sign small{ font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--teal-deep); }
+  .horo-card p{ font-size:15px; }
+  .horo-card p em{ color:var(--coral); font-style:normal; font-family:var(--mono); font-size:12px; }
+
+  .windbar{
+    margin-top:26px; border:3px solid var(--ink); background:var(--ink); color:var(--paper);
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap; padding:12px 16px; box-shadow:6px 6px 0 var(--acid);
+  }
+  .windbar-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--acid); }
+  .windbar-reading{ font-family:var(--display); font-size:26px; text-transform:uppercase; font-variant-numeric:tabular-nums; }
+  .windbar-verdict{ font-family:var(--display); font-size:18px; text-transform:uppercase; color:var(--coral); }
+
+  .letters{ display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+  .letter{ font-style:italic; font-size:16px; margin-bottom:14px; }
+  .letter .signed{ display:block; font-style:normal; font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--teal-deep); margin-top:8px; }
+  .reply{ font-size:15px; border-top:2px dashed var(--teal-deep); padding-top:12px; }
+  .reply b{ font-family:var(--display); font-weight:400; color:var(--coral); letter-spacing:.03em; }
+
+  #slsaas{ padding-bottom:72px; }
+  .service-shell{ background:var(--paper); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); padding:0; position:relative; }
+  .service-head{
+    background:var(--coral); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .service-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .service-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .service-body{ padding:26px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; }
+
+  .step{ display:flex; gap:12px; align-items:baseline; margin-bottom:8px; }
+  .step .n{ font-family:var(--display); color:var(--paper); background:var(--teal-deep); width:26px; height:26px; flex:0 0 26px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+
+  .lvl-row{ margin:22px 0 6px; }
+  .lvl-readout{ font-family:var(--display); font-size:64px; line-height:1; color:var(--teal-deep); text-shadow:3px 2px 0 var(--acid); font-variant-numeric:tabular-nums; }
+  .lvl-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--teal-deep); }
+  input[type=range]{ width:100%; margin:18px 0 4px; appearance:none; background:transparent; cursor:pointer; }
+  input[type=range]::-webkit-slider-runnable-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-webkit-slider-thumb{
+    appearance:none; width:30px; height:30px; margin-top:-11px;
+    background:radial-gradient(circle at 35% 30%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 65% 35%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 50% 65%, var(--ink) 0 3px, transparent 3.5px),
+               var(--acid);
+    border:3px solid var(--ink); border-radius:50%;
+  }
+  input[type=range]::-moz-range-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-moz-range-thumb{ width:24px; height:24px; background:var(--acid); border:3px solid var(--ink); border-radius:50%; }
+  input[type=range]:focus-visible{ outline:3px solid var(--coral); outline-offset:4px; }
+  .lvl-scale{ display:flex; justify-content:space-between; font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:var(--teal-deep); }
+
+  .btn{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:.03em; font-size:18px;
+    background:var(--acid); color:var(--ink); border:3px solid var(--ink); box-shadow:5px 5px 0 var(--ink);
+    padding:12px 22px; cursor:pointer; transition:transform .06s ease, box-shadow .06s ease;
+  }
+  .btn:hover{ transform:translate(2px,2px); box-shadow:3px 3px 0 var(--ink); }
+  .btn:active{ transform:translate(5px,5px); box-shadow:0 0 0 var(--ink); }
+  .btn:focus-visible{ outline:3px solid var(--coral); outline-offset:3px; }
+  .btn.coral{ background:var(--coral); color:var(--paper); }
+  .btn[disabled]{ opacity:.45; cursor:not-allowed; }
+  .btn-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:20px; }
+
+  .wallet-line{ font-family:var(--mono); font-size:11px; letter-spacing:.06em; background:var(--ink); color:var(--acid); padding:8px 10px; margin-top:16px; word-break:break-all; }
+  .wallet-line .dot{ color:var(--coral); }
+
+  .rating-card{
+    border:3px solid var(--ink);
+    background:
+      radial-gradient(circle at 85% 12%, var(--pink) 0 34px, transparent 35px),
+      radial-gradient(circle at 92% 26%, var(--acid) 0 20px, transparent 21px),
+      var(--teal);
+    box-shadow:8px 8px 0 var(--coral); padding:22px; color:var(--paper);
+    min-height:240px; display:flex; flex-direction:column; justify-content:space-between; gap:14px;
+  }
+  .rating-card .rc-mast{ font-family:var(--display); font-size:26px; color:var(--acid); text-shadow:2px 2px 0 var(--teal-deep); text-transform:uppercase; }
+  .rating-card .rc-lvl{ font-family:var(--display); font-size:88px; line-height:.9; text-shadow:4px 3px 0 var(--teal-deep); font-variant-numeric:tabular-nums; }
+  .rating-card .rc-meta{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; line-height:1.9; text-transform:uppercase; word-break:break-all; }
+  .rating-card .rc-sig{ color:var(--acid); }
+  .rc-empty{ display:flex; align-items:center; justify-content:center; text-align:center; font-style:italic; color:var(--paper); opacity:.85; }
+
+  .ladder{ margin-top:22px; }
+  .ladder h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:8px; color:var(--teal-deep); }
+  .ladder ol{ list-style:none; font-family:var(--mono); font-size:11px; }
+  .ladder li{ display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed var(--teal-deep); }
+  .ladder .lv{ color:var(--coral); font-weight:bold; }
+
+  .fineprint{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--teal-deep); margin-top:18px; line-height:1.8; }
+
+  footer{ border-top:4px solid var(--ink); background:var(--teal-deep); color:var(--paper); padding:40px 0 90px; }
+  footer .sheet{ display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; }
+  footer .fmast{ font-family:var(--display); font-size:40px; color:var(--acid); text-shadow:3px 2px 0 var(--ink); line-height:1; }
+  footer p{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; line-height:2; max-width:46em; }
+  footer a{ color:var(--acid); }
+
+  .ball{
+    position:absolute; width:34px; height:34px; border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 66% 34%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 48% 64%, var(--ink) 0 3.5px, transparent 4px),
+               var(--acid);
+    border:3px solid var(--ink); animation:bounce 3.2s ease-in-out infinite; pointer-events:none;
+  }
+  @keyframes bounce{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-26px);} }
+  @media (prefers-reduced-motion: reduce){ .ball{ animation:none; } }
+
+  @media (max-width: 820px){
+    .feature-cols{ columns:1; }
+    .gear-grid, .service-body{ grid-template-columns:1fr; }
+    .horo{ grid-template-columns:1fr; }
+    .hotm{ grid-template-columns:1fr; }
+    .hotm-art{ border-right:none; border-bottom:3px solid var(--ink); }
+    .stamp{ display:none; }
+    .letters{ grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sheet">
+    <div class="mast-eyebrow">
+      <span>THE LADIES PICKLEBALL MONTHLY</span>
+      <span><b>ISSUE Nº 007</b> — JANUARY 2027</span>
+      <span>EL SEGUNDO, CALIF. — <b>PRICE: SELF-RATED, FRESH START</b></span>
+    </div>
+    <h1 class="masthead"><span class="crop">THAS&nbsp;HER</span></h1>
+    <div class="mast-sub">NEW YEAR. FIRST BALL. HER TOSS.</div>
+  </div>
+</header>
+
+
+<div style="background:#1C1B17; border-bottom:4px solid #1C1B17; padding:10px 20px; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#F2E8D0;">
+  BACK ISSUE Nº 007 — <a href="/" style="color:#DCCE52;">THE CURRENT ISSUE IS AT THE FRONT DESK →</a>
+</div>
+
+<div class="net" role="presentation"></div>
+
+<nav class="coverlines" aria-label="Cover lines">
+  <a href="#serve"><span class="pg">P.03</span> The only ball nobody touches first</a>
+  <a href="#judge"><span class="pg">P.07</span> The serve judge — playable</a>
+  <a href="#gear"><span class="pg">P.13</span> The deep-serve lab</a>
+  <a href="#horo"><span class="pg">P.19</span> Kitchen horoscopes</a>
+  <a href="#slsaas"><span class="pg">P.23</span> The ladder continues</a>
+</nav>
+
+<!-- ================= FEATURE ================= -->
+<section id="serve">
+  <div class="sheet">
+    <div class="stamp" style="top:40px; right:30px;">THE SUNRISE PLATE · Nº 007</div>
+    <span class="kicker">Cover story · The serve</span>
+    <h2>The Only Ball<br>Nobody<br>Touches First</h2>
+    <p class="standfirst">Every other shot in pickleball is a reply. The serve is the one sentence she gets to start — no wind-up interrupted, no opponent's pace to absorb, just her, the toss, and a whole new year of first words.</p>
+    <p class="byline">Words: The Squeeze Press Desk · Filed from behind the baseline, on time for once</p>
+
+    <div class="feature-cols">
+      <p>January is the serve's month by birthright. Everything else in this sport happens to you — the speed-up arrives, the lob goes up, the middle asks its rude little question — but twice a game, minimum, the whole court goes quiet and waits for her to begin. Nobody can poach a serve. Nobody can reset it. It is the only shot in pickleball with no defense except the future.</p>
+      <p>And yet it's the shot the ladies' game most consistently donates. The polite lollipop serve — the one that says <em>I didn't want to be any trouble</em> — hands the return team a free walk to the kitchen. The stats desk has watched a season of it: the deep serve, landing in the back third, buys her team two extra steps and the returner one long, honest sigh.</p>
+      <div class="pull">A SERVE ISN'T AN APOLOGY FOR STARTING THE POINT. <em>IT'S THE THESIS STATEMENT.</em></div>
+      <p>Depth beats pace, every time it's offered. A hard serve at mid-court is a gift with ribbon; a medium serve that dies eighteen inches from the baseline is a small tax the returner pays all afternoon. The drill is boring, which by now this magazine has taught you to read as a compliment: same toss, same contact, back third, again, until the deep serve is not a decision but a habit with her name on it.</p>
+      <p>The judge is on the next page. It keeps a meter, it keeps a hold, and it has never once accepted an apology. Start the year the way she means to continue it: first ball, deep, hers.</p>
+    </div>
+
+    <div style="margin-top:44px;">
+      <div class="hotm">
+        <div class="hotm-art" role="img" aria-label="Riso-style sunrise illustration in acid and coral over deep teal court.">
+          <span>ILLO: 2-COLOR RISO, SUNRISE PLATE</span>
+        </div>
+        <div class="hotm-copy">
+          <span class="kicker" style="background:var(--coral); color:var(--paper);">HER OF THE MONTH</span>
+          <h3>The Opener</h3>
+          <p style="font-size:15px;">Serves deep to the backhand like it's a standing appointment. Has not hit a lollipop since the spring equinox and does not remember them fondly. Opponents describe her service games as "a long walk conducted from far away." She calls it starting the conversation on her terms.</p>
+          <div class="statline">
+            <div><b>91%</b><small>Back-third serves</small></div>
+            <div><b>0</b><small>Apologies for aces</small></div>
+            <div><b>1st</b><small>Word, always hers</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= SERVE JUDGE ================= -->
+<section id="judge">
+  <div class="sheet">
+    <span class="kicker">The training insert · Playable</span>
+    <h2>The Serve<br>Judge</h2>
+    <p class="standfirst">Tap to toss, tap to strike. The meter sweeps; catch it in the deep zone and the hold grows. The judge scores depth, not vibes — one fault ends the hold.</p>
+
+    <div class="judge-shell">
+      <div class="judge-head">
+        <h3>Depth Meter · Service Court</h3>
+        <span class="tm">ISSUE Nº 007 INSERT · THE JUDGE ACCEPTS NO APOLOGIES</span>
+      </div>
+      <canvas id="sjCv" width="900" height="330" aria-label="The serve judge: a timing game. Tap or press space to start the meter, tap again to strike. Landing in the deep zone scores; net or long ends the hold."></canvas>
+      <div class="judge-bar">
+        <div class="hud">
+          <span>THE HOLD <b id="sjHold">0</b></span>
+          <span class="rec">HOUSE RECORD <b id="sjBest">0</b></span>
+        </div>
+        <div class="keys">
+          <span class="keycap">TAP</span> / <span class="keycap">SPACE</span> — TOSS, THEN STRIKE · DEEP = +2 · SHORT-BUT-IN = +1 · NET OR LONG = HOLD OVER
+        </div>
+        <button class="btn" id="sjStart">Step to the baseline</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= GEAR ================= -->
+<section id="gear">
+  <div class="sheet">
+    <div class="ball" style="top:30px; right:8%;" aria-hidden="true"></div>
+    <span class="kicker">Gear check · Paid for, never comped</span>
+    <h2>The Deep-<br>Serve Lab</h2>
+    <p class="standfirst">Depth is technique plus two purchasable advantages. The lab weighs in on both, and files the toss under technique where it belongs.</p>
+
+    <div class="gear-grid">
+      <div class="box">
+        <h3>Bench sheet: what buys depth</h3>
+        <table>
+          <tr><th>Factor</th><th>What it does</th><th>Desk read</th></tr>
+          <tr><td>Head-heavy balance</td><td>plow through contact</td><td>the serve is the one shot where head-heavy earns its rent</td></tr>
+          <tr><td>Topspin grit</td><td>margin over the net</td><td>spin lets her aim three feet past "safe" and still land it</td></tr>
+          <tr><td>The toss</td><td>consistency engine</td><td>not for sale; same height, same spot, ten thousand times</td></tr>
+          <tr><td>A quiet ritual</td><td>tempo control</td><td>bounce twice, breathe once — the returner can wait, that's the point</td></tr>
+        </table>
+        <p class="verdict">Verdict: buy the balance, drill the toss, and serve like she's <em>starting something</em>.</p>
+      </div>
+      <div class="box deep">
+        <h3>The first-word ritual</h3>
+        <ul class="ritual">
+          <li><b>Back third or bust</b>Aim eighteen inches inside the baseline. "In" is not the goal; "deep" is the goal that includes it.</li>
+          <li><b>Backhand's address</b>Most returners' backhands live weakly at their hip. Send the mail there until they forward it.</li>
+          <li><b>Never rush the quiet</b>The serve is the only shot with no clock. Take the full breath. Rushed first words get retracted.</li>
+          <li><b>One target per game</b>Pick deep-backhand and commit for a whole game. Variety is for players who haven't found what works.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= HOROSCOPES ================= -->
+<section id="horo">
+  <div class="sheet">
+    <span class="kicker">The stars · By paddle sign · January</span>
+    <h2>Kitchen<br>Horoscopes</h2>
+    <p class="standfirst">The year opens with her toss in the air. Find her sign. Accept her resolution.</p>
+    <div class="horo">
+      <div class="horo-card">
+        <div class="sign">The 13mm <small>FIRE SIGN</small></div>
+        <p>Her resolution to "serve smarter, not harder" survives eleven days, which the stars note is a personal best. The ace on the twelfth day forgives everything. <em>LUCKY SHOT: THE DEEP SERVE SHE MEANT.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The 16mm <small>EARTH SIGN</small></div>
+        <p>She does not make resolutions; she makes schedules. The back third of the service court will see her at the same hour every Tuesday, like a standing reservation. <em>LUCKY SHOT: THE SAME ONE AS LAST TUESDAY.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Elongated <small>AIR SIGN</small></div>
+        <p>The extra inches add serve speed nobody warned the league about. A returner will call her serve "unfair" this month. The stars have reviewed the rulebook and found only jealousy. <em>LUCKY SHOT: THE FIRST BALL OF THE YEAR.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Loaner <small>CHAOS SIGN</small></div>
+        <p>The bin paddle serves like a rumor — nobody, including her, knows where it's going. Three aces result. The judge on page seven refuses to score it on principle. <em>LUCKY SHOT: UNKNOWABLE, AS ALWAYS.</em></p>
+      </div>
+    </div>
+
+    <div class="windbar" id="windBar" hidden>
+      <span class="windbar-label">THE WIND REPORT · HOLLYGLEN · LIVE</span>
+      <span class="windbar-reading" id="windReading">—</span>
+      <span class="windbar-verdict" id="windVerdict">—</span>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= ADVICE DESK ================= -->
+<section id="advice">
+  <div class="sheet">
+    <span class="kicker">The advice desk</span>
+    <h2>Dear<br>Thas Her</h2>
+    <div class="letters">
+      <div class="box">
+        <p class="letter">“My New Year's resolution was a deeper serve. My partner's resolution was that I 'stop experimenting during league night.' Whose resolution wins?”<span class="signed">— RESOLVED IN REDONDO</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> Both, with scheduling. Drill nights are for experiments; league nights are for habits. Take the judge on page seven home, put up a hold of 20, and by February the deep serve won't be an experiment — it'll be the thing your partner brags about at the fence.</p>
+      </div>
+      <div class="box coral">
+        <p class="letter">“I aced the club president twice in one game and she said 'nice serve' in a tone. Do I ease up?”<span class="signed">— DIPLOMATIC IN EL PORTO</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> You heard a tone; the desk hears a citation being drafted for the season awards. The serve is the one shot etiquette has no jurisdiction over — she stood behind the line like everyone else. Serve the third one deep to the backhand, and this time say "thank you" first.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net" role="presentation"></div>
+
+<!-- ================= SLSAAS ================= -->
+<section id="slsaas">
+  <div class="sheet">
+    <span class="kicker">The service desk</span>
+    <h2>Self Level Setting<br>As A Service</h2>
+    <p class="standfirst">The reader service continues into year two. DUPR is a number somebody's algorithm gives you; this is a number she gives herself — signed with her own key, filed to the global ladder. New year, first signature.</p>
+
+    <div class="service-shell">
+      <div class="service-head">
+        <h3>SLSaaS™ · Rate Herself</h3>
+        <span class="tm">A THAS HER READER SERVICE · MAINNET · STILL FREE · THE LADDER REMEMBERS</span>
+      </div>
+      <div class="service-body">
+        <div>
+          <div class="step"><span class="n">1</span><span>Connect her Tezos wallet (Kukai, Temple, Umami — pick her poison).</span></div>
+          <div class="step"><span class="n">2</span><span>Slide to the level she is <em>this week</em>. Quarter points are a right, not a privilege.</span></div>
+          <div class="step"><span class="n">3</span><span>Sign the attestation. It files to THE LADDER — the global roster. No tez leaves the building.</span></div>
+
+          <div class="lvl-row">
+            <span class="lvl-label">Her declared level</span>
+            <div class="lvl-readout" id="lvlReadout">4.25</div>
+            <input type="range" id="lvlSlider" min="2" max="5.75" step="0.25" value="4.25" aria-label="Self-declared pickleball level">
+            <div class="lvl-scale"><span>2.0 JUST HAPPY TO BE HERE</span><span>3.5 KITCHEN CURIOUS</span><span>5.75 TOUR BUS</span></div>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" id="btnConnect">Connect wallet</button>
+            <button class="btn coral" id="btnSign" disabled>Sign her level</button>
+            <button class="btn" id="btnDisconnect" hidden>Disconnect</button>
+          </div>
+          <div class="wallet-line" id="walletLine"><span class="dot">●</span> NOT CONNECTED — THE DESK AWAITS HER KEY</div>
+        </div>
+
+        <div>
+          <div class="rating-card" id="ratingCard">
+            <div class="rc-empty" style="flex:1;">Her rating card prints here after the signature dries.</div>
+          </div>
+          <div class="ladder" id="ladder" hidden>
+            <h4 id="ladderTitle">The ladder</h4>
+            <ol id="ladderList"></ol>
+          </div>
+          <p class="fineprint">
+            SLSaaS v0.2: signed attestations file to THE LADDER — the global roster at this newsstand's wire desk (/api/ladder). Signatures are real, portable, and verifiable against her public key; the desk prints what she signs. On-chain is the next rung. Not affiliated with DUPR, USA Pickleball, or reality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THAS HER</div>
+      <p style="margin-top:10px;">ISSUE Nº 007 · THE SUNRISE PLATE · PRINTED IN 5 INKS BEFORE THE MARINE LAYER LIFTED · EL SEGUNDO, CA</p>
+    </div>
+    <p>
+      BACK ISSUES: <a href="/issue-006/">006 YEAR-END</a> · <a href="/issue-005/">005 SOFT</a> · <a href="/issue-004/">004 MIDDLE</a> · <a href="/issue-003/">003 HANDS</a> · <a href="/issue-002/">002 THIRD SHOT</a> · <a href="/issue-001/">001 KITCHEN</a><br>
+      SUBSCRIPTIONS: SHOW UP AT THE KITCHEN LINE.<br>
+      COMPLAINTS: RETURN THEM, IF YOU CAN REACH THEM.<br>
+      MASTHEAD SET IN ANTON · BODY IN GEORGIA · RECEIPTS IN MONO.<br>
+      THE FIRST WORD OF THE YEAR WAS HERS. THAS HER.
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@airgap/beacon-sdk@4.5.1/dist/walletbeacon.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var slider = document.getElementById("lvlSlider");
+  var readout = document.getElementById("lvlReadout");
+  var btnConnect = document.getElementById("btnConnect");
+  var btnSign = document.getElementById("btnSign");
+  var btnDisconnect = document.getElementById("btnDisconnect");
+  var walletLine = document.getElementById("walletLine");
+  var ratingCard = document.getElementById("ratingCard");
+  var ladder = document.getElementById("ladder");
+  var ladderList = document.getElementById("ladderList");
+
+  var STORE_KEY = "thasher-slsaas-v1";
+  var client = null, account = null, publicKey = null;
+  var ladderTitle = document.getElementById("ladderTitle");
+
+  function fmtLevel(v){ return Number(v).toFixed(2); }
+  slider.addEventListener("input", function(){ readout.textContent = fmtLevel(slider.value); });
+  readout.textContent = fmtLevel(slider.value);
+
+  function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
+  function setWalletLine(html){ walletLine.innerHTML = html; }
+
+  function loadLog(){ try { return JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); } catch(e){ return []; } }
+  function saveLog(log){ localStorage.setItem(STORE_KEY, JSON.stringify(log)); }
+
+  function renderLadderList(entries, title){
+    if (!entries.length){ ladder.hidden = true; return; }
+    ladder.hidden = false; ladderTitle.textContent = title; ladderList.innerHTML = "";
+    entries.slice(0, 10).forEach(function(e){
+      var li = document.createElement("li");
+      var left = document.createElement("span"); left.textContent = shortAddr(e.address) + " · " + String(e.date).slice(0,10);
+      var right = document.createElement("span"); right.className = "lv"; right.textContent = fmtLevel(e.level);
+      li.appendChild(left); li.appendChild(right); ladderList.appendChild(li);
+    });
+  }
+  function renderLadder(){ renderLadderList(loadLog().slice().reverse(), "The ladder — this newsstand (local)"); }
+  function loadGlobalLadder(){
+    fetch("/api/ladder").then(function(r){ if (!r.ok) throw new Error("wire down"); return r.json(); })
+      .then(function(d){ if (d.ladder && d.ladder.length){ renderLadderList(d.ladder, "The ladder — global, signed (" + d.count + " filed)"); } else { renderLadder(); } })
+      .catch(renderLadder);
+  }
+  function fileToGlobalLadder(entry){ return fetch("/api/ladder", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(entry) }).then(function(r){ return r.json(); }); }
+
+  function renderCard(e){
+    ratingCard.innerHTML = "";
+    var mast = document.createElement("div"); mast.className = "rc-mast"; mast.textContent = "THAS HER · RATING CARD";
+    var lvl = document.createElement("div"); lvl.className = "rc-lvl"; lvl.textContent = fmtLevel(e.level);
+    var meta = document.createElement("div"); meta.className = "rc-meta";
+    meta.innerHTML = "SELF-RATED &amp; SIGNED<br>" + e.address + "<br>" + e.date + "<br><span class='rc-sig'>SIG " + e.signature.slice(0, 24) + "…</span>";
+    ratingCard.appendChild(mast); ratingCard.appendChild(lvl); ratingCard.appendChild(meta);
+  }
+
+  function setConnectedUI(){ btnConnect.hidden = true; btnDisconnect.hidden = false; btnSign.disabled = false; walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> CONNECTED — " + account; }
+  function setDisconnectedUI(){ btnConnect.hidden = false; btnDisconnect.hidden = true; btnSign.disabled = true; setWalletLine("<span class='dot'>●</span> NOT CONNECTED — THE DESK AWAITS HER KEY"); }
+
+  function hexEncode(s){ var b = new TextEncoder().encode(s), o = ""; for (var i=0;i<b.length;i++) o += b[i].toString(16).padStart(2,"0"); return o; }
+  function michelinePayload(msg){ var b = hexEncode(msg); var len = (b.length/2).toString(16).padStart(8,"0"); return "05" + "01" + len + b; }
+
+  function getClient(){
+    if (!window.beacon){ setWalletLine("<span class='dot'>●</span> BEACON SDK DIDN'T LOAD — CHECK THE WIRE (CDN) AND REFRESH"); return null; }
+    if (!client){ client = new beacon.DAppClient({ name: "THAS HER", network: { type: beacon.NetworkType.MAINNET }, featuredWallets: ["kukai","temple","umami"] }); }
+    return client;
+  }
+
+  btnConnect.addEventListener("click", function(){
+    var c = getClient(); if (!c) return;
+    setWalletLine("<span class='dot'>●</span> OPENING THE WALLET MODAL…");
+    c.requestPermissions().then(function(perm){
+      account = perm.address || (perm.accountInfo && perm.accountInfo.address);
+      publicKey = perm.publicKey || (perm.accountInfo && perm.accountInfo.publicKey) || null;
+      setConnectedUI();
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SHE DECLINED. RESPECT.")); });
+  });
+
+  btnDisconnect.addEventListener("click", function(){ var c = getClient(); if (!c) return; c.clearActiveAccount().then(function(){ account = null; setDisconnectedUI(); }); });
+
+  btnSign.addEventListener("click", function(){
+    var c = getClient(); if (!c || !account) return;
+    var level = fmtLevel(slider.value);
+    var now = new Date().toISOString();
+    var msg = "Tezos Signed Message: thasher.press " + now + " I set her level: " + level + ". THAS HER.";
+    setWalletLine("<span class='dot'>●</span> SIGNATURE PENDING — CHECK HER WALLET…");
+    c.requestSignPayload({ signingType: beacon.SigningType.MICHELINE, payload: michelinePayload(msg) }).then(function(res){
+      var entry = { address: account, level: level, date: now, message: msg, signature: res.signature, publicKey: publicKey };
+      var log = loadLog(); log.push(entry); saveLog(log);
+      renderCard(entry);
+      walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED — " + shortAddr(account) + " IS A " + level + ". THAS HER.";
+      fileToGlobalLadder(entry).then(function(d){
+        if (d && d.ok){ walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED TO THE GLOBAL LADDER (Nº " + d.count + ") — " + shortAddr(account) + " IS A " + level + ". THAS HER."; }
+        loadGlobalLadder();
+      }).catch(loadGlobalLadder);
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SIGNATURE DECLINED — HER PREROGATIVE.")); });
+  });
+
+  (function init(){
+    var log = loadLog(); if (log.length) renderCard(log[log.length - 1]);
+    loadGlobalLadder();
+    var c = getClient(); if (!c) return;
+    c.getActiveAccount().then(function(active){ if (active && active.address){ account = active.address; publicKey = active.publicKey || null; setConnectedUI(); } }).catch(function(){});
+  })();
+
+  // THE WIND REPORT — Hollyglen, live off the open-meteo wire
+  (function wind(){
+    var bar = document.getElementById("windBar"), reading = document.getElementById("windReading"), verdict = document.getElementById("windVerdict");
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=33.9164&longitude=-118.3526&current=wind_speed_10m,wind_gusts_10m&wind_speed_unit=mph&timezone=America%2FLos_Angeles")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var w = d && d.current && d.current.wind_speed_10m, g = d && d.current && d.current.wind_gusts_10m;
+        if (typeof w !== "number") return;
+        reading.textContent = Math.round(w) + " MPH" + (typeof g === "number" ? " · GUSTS " + Math.round(g) : "");
+        verdict.textContent = w < 8 ? "LOB FREELY" : w < 14 ? "LOB AT HER OWN RISK" : "THE WIND IS A BANGER — RESET AND LIVE";
+        bar.hidden = false;
+      }).catch(function(){});
+  })();
+
+  /* ============ THE SERVE JUDGE ============ */
+  (function judge(){
+    var TEAL="#5F9EAE", DEEP="#33646F", ACID="#DCCE52", CORAL="#D94F38", PAPER="#F2E8D0", INK="#1C1B17", PINK="#D96A8A";
+    var W = 900, H = 330;
+    var BEST_KEY = "thasher-serve-best";
+    // meter zones as % of sweep: <40 NET · 40-64 SHORT BUT IN (+1) · 64-88 DEEP (+2) · >88 LONG
+    var Z_NET = 40, Z_DEEP_LO = 64, Z_DEEP_HI = 88;
+
+    var cv = document.getElementById("sjCv"), ctx = cv.getContext("2d");
+    var holdEl = document.getElementById("sjHold");
+    var bestEl = document.getElementById("sjBest");
+    var startBtn = document.getElementById("sjStart");
+
+    var state = "idle";        // idle | armed | locked | over
+    var hold = 0;
+    var best = Number(localStorage.getItem(BEST_KEY) || 0);
+    var t0 = 0;                // sweep start (perf time)
+    var pos = 0;               // 0..100
+    var lastResult = "";       // text of last serve
+    var lockTimer = 0;
+    var raf = null;
+    var lastT = 0;
+
+    bestEl.textContent = best;
+
+    function sweepMs(){ return Math.max(560, 1300 - hold * 28); }
+
+    function startHold(){
+      hold = 0; holdEl.textContent = "0";
+      state = "armed"; t0 = 0; lastResult = "";
+      startBtn.textContent = "Serving…"; startBtn.disabled = true;
+      if (!raf) raf = requestAnimationFrame(loop);
+    }
+
+    function nextServe(){ state = "armed"; t0 = 0; }
+
+    function strike(){
+      var p = pos;
+      if (p < Z_NET){ endHold("INTO THE NET AT " + Math.round(p) + "%"); }
+      else if (p >= Z_DEEP_LO && p <= Z_DEEP_HI){
+        hold += 2; holdEl.textContent = hold;
+        lastResult = "DEEP — +2. THE RETURNER SIGHS.";
+        state = "locked"; lockTimer = 620;
+      }
+      else if (p > Z_DEEP_HI){ endHold("LONG — OUT AT " + Math.round(p) + "%"); }
+      else {
+        hold += 1; holdEl.textContent = hold;
+        lastResult = "SHORT BUT IN — +1. SHE'S BEEN WARNED.";
+        state = "locked"; lockTimer = 620;
+      }
+    }
+
+    function endHold(reason){
+      state = "over"; lastResult = reason;
+      if (hold > best){ best = hold; localStorage.setItem(BEST_KEY, String(best)); bestEl.textContent = best; }
+      startBtn.textContent = "Serve again"; startBtn.disabled = false;
+    }
+
+    function act(){
+      if (state === "idle" || state === "over"){ startHold(); return; }
+      if (state === "armed"){ strike(); }
+    }
+
+    function loop(t){
+      raf = requestAnimationFrame(loop);
+      if (!lastT) lastT = t;
+      var dt = Math.min(50, t - lastT); lastT = t;
+      if (state === "armed"){
+        if (!t0) t0 = t;
+        var cycle = (t - t0) % (2 * sweepMs());
+        pos = cycle < sweepMs() ? (cycle / sweepMs()) * 100 : (2 - cycle / sweepMs()) * 100;
+      } else if (state === "locked"){
+        lockTimer -= dt;
+        if (lockTimer <= 0) nextServe();
+      }
+      draw();
+    }
+
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      ctx.fillStyle = TEAL; ctx.fillRect(0,0,W,H);
+
+      // service court, top-down strip at top: net at left, baseline at right
+      var cy = 66, ch = 64;
+      ctx.fillStyle = DEEP; ctx.globalAlpha = .25; ctx.fillRect(60, cy - ch/2, W - 120, ch); ctx.globalAlpha = 1;
+      ctx.strokeStyle = PAPER; ctx.lineWidth = 3; ctx.strokeRect(60, cy - ch/2, W - 120, ch);
+      ctx.fillStyle = INK; ctx.fillRect(56, cy - ch/2 - 6, 6, ch + 12); // net post line
+      ctx.fillStyle = PAPER; ctx.font = "700 11px Menlo, monospace"; ctx.textAlign = "left";
+      ctx.fillText("NET", 60, cy - ch/2 - 12);
+      ctx.textAlign = "right"; ctx.fillText("BASELINE", W - 60, cy - ch/2 - 12); ctx.textAlign = "left";
+      // deep zone marker on the court strip
+      var deepX0 = 60 + (W - 120) * (Z_DEEP_LO / 100), deepX1 = 60 + (W - 120) * (Z_DEEP_HI / 100);
+      ctx.fillStyle = "rgba(220,206,82,.35)"; ctx.fillRect(deepX0, cy - ch/2, deepX1 - deepX0, ch);
+      // ball landing marker (during lock/over)
+      if (state === "locked" || state === "over"){
+        var bx = 60 + (W - 120) * (Math.min(100, pos) / 100);
+        ctx.beginPath(); ctx.fillStyle = pos >= Z_DEEP_LO && pos <= Z_DEEP_HI ? ACID : CORAL;
+        ctx.arc(bx, cy, 11, 0, 7); ctx.fill();
+        ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+      }
+
+      // the meter
+      var my = 190, mh = 46, mx = 60, mw = W - 120;
+      // zone bands
+      ctx.fillStyle = DEEP;  ctx.fillRect(mx, my, mw * (Z_NET/100), mh);                                        // net
+      ctx.fillStyle = PAPER; ctx.fillRect(mx + mw * (Z_NET/100), my, mw * ((Z_DEEP_LO - Z_NET)/100), mh);       // short but in
+      ctx.fillStyle = ACID;  ctx.fillRect(mx + mw * (Z_DEEP_LO/100), my, mw * ((Z_DEEP_HI - Z_DEEP_LO)/100), mh); // deep
+      ctx.fillStyle = CORAL; ctx.fillRect(mx + mw * (Z_DEEP_HI/100), my, mw * ((100 - Z_DEEP_HI)/100), mh);     // long
+      ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.strokeRect(mx, my, mw, mh);
+      ctx.fillStyle = INK; ctx.font = "700 10px Menlo, monospace"; ctx.textAlign = "center";
+      ctx.fillStyle = PAPER; ctx.fillText("NET", mx + mw*(Z_NET/200), my + mh + 16);
+      ctx.fillStyle = INK;   ctx.fillText("SHORT BUT IN", mx + mw*((Z_NET + Z_DEEP_LO)/200), my + mh + 16);
+      ctx.fillStyle = PAPER; ctx.fillText("DEEP", mx + mw*((Z_DEEP_LO + Z_DEEP_HI)/200), my + mh + 16);
+      ctx.fillText("LONG", mx + mw*((Z_DEEP_HI + 100)/200), my + mh + 16);
+
+      // marker ball on meter
+      if (state === "armed" || state === "locked" || state === "over"){
+        var px = mx + mw * (pos / 100);
+        ctx.beginPath(); ctx.fillStyle = ACID; ctx.arc(px, my + mh/2, 17, 0, 7); ctx.fill();
+        ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+        ctx.fillStyle = INK;
+        [[-5,-4],[5,-5],[0,5]].forEach(function(h){ ctx.beginPath(); ctx.arc(px + h[0], my + mh/2 + h[1], 2.4, 0, 7); ctx.fill(); });
+      }
+
+      // headline / result text
+      ctx.textAlign = "center";
+      if (state === "idle"){
+        ctx.fillStyle = PAPER; ctx.font = "56px Anton, Impact, sans-serif";
+        ctx.fillText("THE SERVE JUDGE", W/2, 292);
+      } else if (state === "over"){
+        ctx.fillStyle = CORAL; ctx.font = "700 15px Menlo, monospace";
+        ctx.fillText(lastResult, W/2, 268);
+        ctx.fillStyle = PAPER; ctx.font = "42px Anton, Impact, sans-serif";
+        ctx.fillText("THE HOLD ENDS AT " + hold, W/2, 308);
+      } else if (lastResult){
+        ctx.fillStyle = INK; ctx.font = "700 14px Menlo, monospace";
+        ctx.fillStyle = PAPER; ctx.fillText(lastResult, W/2, 292);
+      } else {
+        ctx.fillStyle = PAPER; ctx.font = "700 13px Menlo, monospace";
+        ctx.fillText("STRIKE IN THE ACID ZONE. DEPTH IS THE WHOLE SERMON.", W/2, 292);
+      }
+      ctx.textAlign = "left";
+    }
+
+    startBtn.addEventListener("click", act);
+    cv.addEventListener("pointerdown", act);
+    document.addEventListener("keydown", function(e){
+      if (e.key === " " || e.key === "Enter"){
+        var tag = document.activeElement && document.activeElement.tagName;
+        if (tag === "BUTTON" || tag === "INPUT" || tag === "A") return;
+        e.preventDefault(); act();
+      }
+    });
+    document.addEventListener("visibilitychange", function(){ if (document.hidden){ lastT = 0; t0 = 0; } });
+
+    draw();
+  })();
+})();
+</script>
+</body>
+</html>

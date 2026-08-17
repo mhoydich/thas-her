@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THAS HER — Issue Nº 006 (Back Issue)</title>
+<meta name="description" content="THAS HER Issue Nº 006, the Year-End Double Issue. The year she rated herself, the ladder read live, and every plate of a full season — plus THE LADDER: YEAR IN REVIEW, drawn from the real roster on Tezos.">
+<meta property="og:title" content="THAS HER — Issue Nº 006 (Back Issue)">
+<meta property="og:description" content="The ladies pickleball monthly. A year of self-rating, read live off the ladder. Full circle to the coral plate.">
+<meta property="og:url" content="https://thasher.xyz/issue-006/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/issue-006/">
+<meta name="theme-color" content="#5F9EAE">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23DCCE52' stroke='%231C1B17' stroke-width='2'/><circle cx='11' cy='12' r='2' fill='%231C1B17'/><circle cx='20' cy='11' r='2' fill='%231C1B17'/><circle cx='16' cy='19' r='2' fill='%231C1B17'/><circle cx='23' cy='19' r='2' fill='%231C1B17'/><circle cx='9' cy='20' r='2' fill='%231C1B17'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5F9EAE;        /* court ground */
+    --teal-deep:#33646F;   /* second ink */
+    --acid:#DCCE52;        /* masthead / ball yellow */
+    --coral:#D94F38;       /* wristband red — Nº 006 returns to the coral plate, full circle to Nº 001 */
+    --paper:#F2E8D0;       /* cream stock */
+    --pink:#D96A8A;        /* floral pop */
+    --ink:#1C1B17;         /* key black */
+    --mono:"Departure Mono", ui-monospace, Menlo, "Courier New", monospace;
+    --serif: Georgia, "Times New Roman", serif;
+    --display:"Anton", "Arial Narrow", Impact, sans-serif;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ background:var(--teal-deep); }
+  body{
+    background:var(--teal); color:var(--ink);
+    font-family:var(--serif); font-size:17px; line-height:1.55;
+    overflow-x:hidden; position:relative;
+  }
+  ::selection{ background:var(--acid); color:var(--ink); }
+
+  body::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.11 0 0 0 0 0.105 0 0 0 0 0.09 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:280px 280px;
+  }
+
+  .sheet{ max-width:1080px; margin:0 auto; padding:0 20px 0; }
+
+  header{ position:relative; overflow:hidden; border-bottom:4px solid var(--ink); }
+  .mast-eyebrow{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--paper);
+    padding:14px 0 0; flex-wrap:wrap;
+  }
+  .mast-eyebrow b{ color:var(--acid); font-weight:400; }
+  .masthead{
+    font-family:var(--display); font-size:clamp(88px, 21.5vw, 250px);
+    line-height:.82; letter-spacing:-.005em; color:var(--acid);
+    text-shadow:5px 4px 0 var(--teal-deep);
+    margin:2px 0 -0.115em -0.03em; user-select:none; white-space:nowrap;
+  }
+  .masthead .crop{ display:inline-block; transform:translateY(.06em); }
+  .mast-sub{
+    position:absolute; right:20px; bottom:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--paper);
+    background:var(--ink); padding:5px 9px;
+  }
+
+  .net{
+    height:56px; border-top:3px solid var(--ink); border-bottom:3px solid var(--ink);
+    background:
+      repeating-linear-gradient(63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      repeating-linear-gradient(-63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      var(--teal);
+  }
+  .net.thin{ height:30px; }
+
+  .coverlines{ display:flex; flex-wrap:wrap; gap:0; border-bottom:4px solid var(--ink); background:var(--paper); }
+  .coverlines a{
+    flex:1 1 190px; padding:14px 18px;
+    font-family:var(--display); font-size:clamp(15px, 1.8vw, 20px); text-transform:uppercase; letter-spacing:.02em;
+    color:var(--ink); text-decoration:none; border-right:3px solid var(--ink);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  .coverlines a:last-child{ border-right:none; }
+  .coverlines a:hover{ background:var(--acid); }
+  .coverlines a:focus-visible{ outline:3px solid var(--coral); outline-offset:-3px; }
+  .coverlines .pg{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--coral); }
+
+  section{ padding:56px 0; position:relative; }
+  .kicker{
+    font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--paper); display:inline-block; background:var(--coral); padding:5px 10px; margin-bottom:14px;
+  }
+  h2{
+    font-family:var(--display); font-size:clamp(44px, 7.5vw, 84px); line-height:.9; text-transform:uppercase;
+    color:var(--paper);
+    text-shadow:4px 3px 0 var(--coral); /* the coral plate — home ink */
+    text-wrap:balance; margin-bottom:18px;
+  }
+  h3{ font-family:var(--display); font-size:22px; text-transform:uppercase; letter-spacing:.02em; margin-bottom:8px; }
+  .standfirst{ font-style:italic; font-size:clamp(19px, 2.4vw, 24px); line-height:1.4; color:var(--ink); max-width:34em; margin-bottom:26px; }
+  .byline{ font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:26px; }
+
+  .box{ background:var(--paper); border:3px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:24px; }
+  .box.coral{ box-shadow:8px 8px 0 var(--coral); }
+  .box.deep{ box-shadow:8px 8px 0 var(--teal-deep); }
+
+  .stamp{
+    position:absolute;
+    font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--coral); border:2px solid var(--coral); border-radius:50%;
+    width:100px; height:100px; display:flex; align-items:center; justify-content:center; text-align:center;
+    padding:10px; line-height:1.5; transform:rotate(-12deg); opacity:.9; pointer-events:none;
+    background:color-mix(in srgb, var(--paper) 40%, transparent);
+  }
+
+  .feature-cols{ columns:2; column-gap:36px; column-rule:1px solid var(--teal-deep); max-width:64em; }
+  .feature-cols p{ margin-bottom:1em; break-inside:avoid-column; }
+  .feature-cols p:first-child::first-letter{ font-family:var(--display); float:left; font-size:74px; line-height:.78; padding:6px 10px 0 0; color:var(--coral); }
+  .pull{
+    font-family:var(--display); font-size:clamp(24px, 3.2vw, 34px); line-height:1.05; text-transform:uppercase; color:var(--teal-deep);
+    border-top:3px solid var(--ink); border-bottom:3px solid var(--ink); padding:14px 0; margin:10px 0 18px; break-inside:avoid-column;
+  }
+  .pull em{ font-style:normal; color:var(--coral); }
+
+  .hotm{ display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--coral); }
+  .hotm-art{
+    background:
+      radial-gradient(circle at 30% 30%, var(--coral) 0 22%, transparent 22.5%),
+      radial-gradient(circle at 70% 26%, var(--acid) 0 15%, transparent 15.5%),
+      radial-gradient(circle at 60% 72%, var(--pink) 0 24%, transparent 24.5%),
+      radial-gradient(circle at 24% 76%, var(--teal-deep) 0 12%, transparent 12.5%),
+      repeating-radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--paper) 40%, transparent) 0 1.5px, transparent 1.5px 8px),
+      var(--teal);
+    border-right:3px solid var(--ink); min-height:230px; position:relative;
+  }
+  .hotm-art span{
+    position:absolute; left:12px; bottom:10px;
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+    background:var(--ink); color:var(--paper); padding:4px 7px;
+  }
+  .hotm-copy{ background:var(--paper); padding:22px; }
+  .statline{ display:flex; gap:0; border:2px solid var(--ink); margin-top:14px; font-variant-numeric:tabular-nums; }
+  .statline div{ flex:1; padding:8px 6px; text-align:center; border-right:2px solid var(--ink); }
+  .statline div:last-child{ border-right:none; }
+  .statline b{ font-family:var(--display); font-size:26px; display:block; color:var(--coral); }
+  .statline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+
+  /* ================= LADDER: YEAR IN REVIEW ================= */
+  .review-shell{ background:var(--paper); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); }
+  .review-head{
+    background:var(--coral); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .review-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .review-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .review-body{ padding:26px; }
+  .review-topline{ display:flex; gap:0; border:3px solid var(--ink); margin-bottom:22px; flex-wrap:wrap; font-variant-numeric:tabular-nums; }
+  .review-topline div{ flex:1 1 130px; padding:14px 12px; text-align:center; border-right:3px solid var(--ink); }
+  .review-topline div:last-child{ border-right:none; }
+  .review-topline b{ font-family:var(--display); font-size:40px; display:block; color:var(--coral); line-height:1; }
+  .review-topline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:var(--teal-deep); }
+  #reviewCv{ display:block; width:100%; height:auto; border:3px solid var(--ink); background:var(--teal); margin-bottom:8px; }
+  .review-caption{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; text-transform:uppercase; color:var(--teal-deep); text-align:center; margin-bottom:20px; }
+  .review-empty{ text-align:center; padding:30px 10px; }
+  .review-empty .big{ font-family:var(--display); text-transform:uppercase; font-size:clamp(28px,5vw,52px); color:var(--teal-deep); text-shadow:3px 2px 0 var(--coral); line-height:.95; }
+  .review-empty p{ font-style:italic; font-size:18px; margin:14px 0 20px; }
+  .review-roster h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:10px; color:var(--teal-deep); }
+  .review-roster ol{ list-style:none; font-family:var(--mono); font-size:12px; }
+  .review-roster li{ display:flex; justify-content:space-between; gap:10px; padding:8px 0; border-bottom:1px dashed var(--teal-deep); }
+  .review-roster li .rk{ color:var(--teal-deep); }
+  .review-roster li .lv{ color:var(--coral); font-weight:bold; }
+  .review-actions{ display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+
+  /* ================= GEAR / SEASON AWARDS ================= */
+  .awards{ display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; }
+  .award{ border:3px solid var(--ink); background:var(--paper); box-shadow:6px 6px 0 var(--coral); padding:20px; }
+  .award .cat{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:var(--teal-deep); }
+  .award .win{ font-family:var(--display); text-transform:uppercase; font-size:24px; margin:4px 0 8px; }
+  .award p{ font-size:15px; }
+
+  .windbar{
+    margin-top:26px; border:3px solid var(--ink); background:var(--ink); color:var(--paper);
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap; padding:12px 16px; box-shadow:6px 6px 0 var(--acid);
+  }
+  .windbar-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--acid); }
+  .windbar-reading{ font-family:var(--display); font-size:26px; text-transform:uppercase; font-variant-numeric:tabular-nums; }
+  .windbar-verdict{ font-family:var(--display); font-size:18px; text-transform:uppercase; color:var(--coral); }
+
+  .letters{ display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+  .letter{ font-style:italic; font-size:16px; margin-bottom:14px; }
+  .letter .signed{ display:block; font-style:normal; font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--teal-deep); margin-top:8px; }
+  .reply{ font-size:15px; border-top:2px dashed var(--teal-deep); padding-top:12px; }
+  .reply b{ font-family:var(--display); font-weight:400; color:var(--coral); letter-spacing:.03em; }
+
+  /* ================= SLSAAS ================= */
+  #slsaas{ padding-bottom:72px; }
+  .service-shell{ background:var(--paper); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); padding:0; position:relative; }
+  .service-head{
+    background:var(--coral); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .service-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .service-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .service-body{ padding:26px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; }
+
+  .step{ display:flex; gap:12px; align-items:baseline; margin-bottom:8px; }
+  .step .n{ font-family:var(--display); color:var(--paper); background:var(--teal-deep); width:26px; height:26px; flex:0 0 26px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+
+  .lvl-row{ margin:22px 0 6px; }
+  .lvl-readout{ font-family:var(--display); font-size:64px; line-height:1; color:var(--teal-deep); text-shadow:3px 2px 0 var(--acid); font-variant-numeric:tabular-nums; }
+  .lvl-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--teal-deep); }
+  input[type=range]{ width:100%; margin:18px 0 4px; appearance:none; background:transparent; cursor:pointer; }
+  input[type=range]::-webkit-slider-runnable-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-webkit-slider-thumb{
+    appearance:none; width:30px; height:30px; margin-top:-11px;
+    background:radial-gradient(circle at 35% 30%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 65% 35%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 50% 65%, var(--ink) 0 3px, transparent 3.5px),
+               var(--acid);
+    border:3px solid var(--ink); border-radius:50%;
+  }
+  input[type=range]::-moz-range-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-moz-range-thumb{ width:24px; height:24px; background:var(--acid); border:3px solid var(--ink); border-radius:50%; }
+  input[type=range]:focus-visible{ outline:3px solid var(--coral); outline-offset:4px; }
+  .lvl-scale{ display:flex; justify-content:space-between; font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:var(--teal-deep); }
+
+  .btn{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:.03em; font-size:18px;
+    background:var(--acid); color:var(--ink); border:3px solid var(--ink); box-shadow:5px 5px 0 var(--ink);
+    padding:12px 22px; cursor:pointer; transition:transform .06s ease, box-shadow .06s ease;
+  }
+  .btn:hover{ transform:translate(2px,2px); box-shadow:3px 3px 0 var(--ink); }
+  .btn:active{ transform:translate(5px,5px); box-shadow:0 0 0 var(--ink); }
+  .btn:focus-visible{ outline:3px solid var(--coral); outline-offset:3px; }
+  .btn.coral{ background:var(--coral); color:var(--paper); }
+  .btn.small{ font-size:13px; padding:8px 14px; box-shadow:3px 3px 0 var(--ink); }
+  .btn[disabled]{ opacity:.45; cursor:not-allowed; }
+  .btn-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:20px; }
+
+  .wallet-line{ font-family:var(--mono); font-size:11px; letter-spacing:.06em; background:var(--ink); color:var(--acid); padding:8px 10px; margin-top:16px; word-break:break-all; }
+  .wallet-line .dot{ color:var(--coral); }
+
+  .rating-card{
+    border:3px solid var(--ink);
+    background:
+      radial-gradient(circle at 85% 12%, var(--pink) 0 34px, transparent 35px),
+      radial-gradient(circle at 92% 26%, var(--acid) 0 20px, transparent 21px),
+      var(--teal);
+    box-shadow:8px 8px 0 var(--coral); padding:22px; color:var(--paper);
+    min-height:240px; display:flex; flex-direction:column; justify-content:space-between; gap:14px;
+  }
+  .rating-card .rc-mast{ font-family:var(--display); font-size:26px; color:var(--acid); text-shadow:2px 2px 0 var(--teal-deep); text-transform:uppercase; }
+  .rating-card .rc-lvl{ font-family:var(--display); font-size:88px; line-height:.9; text-shadow:4px 3px 0 var(--teal-deep); font-variant-numeric:tabular-nums; }
+  .rating-card .rc-meta{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; line-height:1.9; text-transform:uppercase; word-break:break-all; }
+  .rating-card .rc-sig{ color:var(--acid); }
+  .rc-empty{ display:flex; align-items:center; justify-content:center; text-align:center; font-style:italic; color:var(--paper); opacity:.85; }
+
+  .ladder{ margin-top:22px; }
+  .ladder h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:8px; color:var(--teal-deep); }
+  .ladder ol{ list-style:none; font-family:var(--mono); font-size:11px; }
+  .ladder li{ display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed var(--teal-deep); }
+  .ladder .lv{ color:var(--coral); font-weight:bold; }
+
+  .fineprint{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--teal-deep); margin-top:18px; line-height:1.8; }
+
+  footer{ border-top:4px solid var(--ink); background:var(--teal-deep); color:var(--paper); padding:40px 0 90px; }
+  footer .sheet{ display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; }
+  footer .fmast{ font-family:var(--display); font-size:40px; color:var(--acid); text-shadow:3px 2px 0 var(--ink); line-height:1; }
+  footer p{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; line-height:2; max-width:46em; }
+  footer a{ color:var(--acid); }
+
+  .ball{
+    position:absolute; width:34px; height:34px; border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 66% 34%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 48% 64%, var(--ink) 0 3.5px, transparent 4px),
+               var(--acid);
+    border:3px solid var(--ink); animation:bounce 3.2s ease-in-out infinite; pointer-events:none;
+  }
+  @keyframes bounce{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-26px);} }
+  @media (prefers-reduced-motion: reduce){ .ball{ animation:none; } }
+
+  @media (max-width: 820px){
+    .feature-cols{ columns:1; }
+    .gear-grid, .service-body{ grid-template-columns:1fr; }
+    .awards{ grid-template-columns:1fr; }
+    .hotm{ grid-template-columns:1fr; }
+    .hotm-art{ border-right:none; border-bottom:3px solid var(--ink); }
+    .stamp{ display:none; }
+    .letters{ grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sheet">
+    <div class="mast-eyebrow">
+      <span>THE LADIES PICKLEBALL MONTHLY</span>
+      <span><b>ISSUE Nº 006</b> — DECEMBER 2026 · YEAR-END DOUBLE</span>
+      <span>EL SEGUNDO, CALIF. — <b>PRICE: A YEAR OF SELF-RATING</b></span>
+    </div>
+    <h1 class="masthead"><span class="crop">THAS&nbsp;HER</span></h1>
+    <div class="mast-sub">SHE PLAYED. SHE SIGNED. SHE'S ON THE LADDER.</div>
+  </div>
+</header>
+
+
+<div style="background:#1C1B17; border-bottom:4px solid #1C1B17; padding:10px 20px; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#F2E8D0;">
+  BACK ISSUE Nº 006 — <a href="/" style="color:#DCCE52;">THE CURRENT ISSUE IS AT THE FRONT DESK →</a>
+</div>
+
+<div class="net" role="presentation"></div>
+
+<nav class="coverlines" aria-label="Cover lines">
+  <a href="#year"><span class="pg">P.03</span> The year she rated herself</a>
+  <a href="#review"><span class="pg">P.07</span> The ladder: year in review — live</a>
+  <a href="#awards"><span class="pg">P.13</span> The season awards</a>
+  <a href="#advice"><span class="pg">P.19</span> Dear Thas Her, year-end</a>
+  <a href="#slsaas"><span class="pg">P.23</span> Sign the year out</a>
+</nav>
+
+<!-- ================= FEATURE ================= -->
+<section id="year">
+  <div class="sheet">
+    <div class="stamp" style="top:40px; right:30px;">FULL CIRCLE · CORAL PLATE · Nº 006</div>
+    <span class="kicker">Cover story · Year-end</span>
+    <h2>The Year<br>She Rated<br>Herself</h2>
+    <p class="standfirst">Six issues ago this magazine made a small, stubborn claim: that a woman is the correct authority on her own level. A year of the kitchen line later, the claim held — and the receipts are on-chain.</p>
+    <p class="byline">Words: The Squeeze Press Desk · Filed at the close of the season</p>
+
+    <div class="feature-cols">
+      <p>We started with a cover that said the kitchen is hers, and everyone nodded and assumed we meant the game. We meant the number too. Every ladies' league on earth runs on a rating handed down by an algorithm that never watched her reset a banger into the dirt at 9-9, and this magazine's entire thesis fit on a slider: she signs it herself, with her own key, and nobody gets to un-ring it.</p>
+      <p>So the year went. HANDS taught the two-choice religion. The stack planner drew the middle. The metronome kept the soft game honest. The firefight trainer cracked us all and filed a number anyway. And under all of it, quietly, the ladder kept a ledger — not of who's best, but of who showed up and said, out loud and cryptographically, <em>this is who I am this week.</em></p>
+      <div class="pull">THE ALGORITHM NEVER SAW THE RESET AT 9-9. <em>SHE DID. SO SHE SIGNS.</em></div>
+      <p>On the next page we read the whole ledger back to you — live, off the real roster, drawn as it stands the moment you load this. If it's still a blank sheet, that's not a bug. That's an invitation with her name already on the top line. The ladder doesn't rank. It remembers.</p>
+      <p>We return this issue to the coral plate we opened on — same ink as Nº 001, on purpose. A year is a rally you were patient enough to keep alive. Thank you for keeping it alive. Now go sign the year out.</p>
+    </div>
+
+    <div style="margin-top:44px;">
+      <div class="hotm">
+        <div class="hotm-art" role="img" aria-label="Riso-style illustration in coral, acid and rose on hatched court teal.">
+          <span>ILLO: 2-COLOR RISO, CORAL PLATE</span>
+        </div>
+        <div class="hotm-copy">
+          <span class="kicker" style="background:var(--coral); color:var(--paper);">HER OF THE YEAR</span>
+          <h3>The Signatory</h3>
+          <p style="font-size:15px;">Didn't win the most. Showed up the most, and signed every time — up weeks and down weeks, quarter-point honest. The ladder's whole point wears her face: a level isn't a verdict handed to her, it's a statement she makes and stands behind. Provenance, in a visor.</p>
+          <div class="statline">
+            <div><b>6/6</b><small>Issues read</small></div>
+            <div><b>∞</b><small>Re-rates allowed</small></div>
+            <div><b>1</b><small>Key, hers</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= LADDER: YEAR IN REVIEW ================= -->
+<section id="review">
+  <div class="sheet">
+    <span class="kicker">The year-end insert · Live off the ladder</span>
+    <h2>The Ladder:<br>Year In Review</h2>
+    <p class="standfirst">Drawn live from the real roster — every self-rating ladies have signed to the ladder this year, read back the moment this loads.</p>
+
+    <div class="review-shell">
+      <div class="review-head">
+        <h3>The Roster, Read Live</h3>
+        <span class="tm">ISSUE Nº 006 INSERT · SOURCE: /API/LADDER · SIGNED ON TEZOS</span>
+      </div>
+      <div class="review-body" id="reviewBody">
+        <p class="review-caption" id="reviewLoading">Reading the ledger…</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= SEASON AWARDS ================= -->
+<section id="awards">
+  <div class="sheet">
+    <div class="ball" style="top:30px; right:8%;" aria-hidden="true"></div>
+    <span class="kicker">The season awards · Voted by the desk, appealable to nobody</span>
+    <h2>The Season<br>Awards</h2>
+    <p class="standfirst">A year of the kitchen line, decided the only fair way: by a magazine with strong opinions and no oversight.</p>
+    <div class="awards">
+      <div class="award">
+        <div class="cat">SHOT OF THE YEAR</div>
+        <div class="win">The Reset At 9-9</div>
+        <p>Not flashy. Never is. The ball nobody claps for, hit soft into the kitchen while the whole match held its breath — and then the point was simply over, in her favor, quietly.</p>
+      </div>
+      <div class="award">
+        <div class="cat">RIVALRY OF THE YEAR</div>
+        <div class="win">Her vs. The Banger</div>
+        <p>He hit it hard all season. She absorbed it all season. The standings were not close. He is, per our records, still running the free training camp and still unaware.</p>
+      </div>
+      <div class="award">
+        <div class="cat">MOST IMPROVED SPEC</div>
+        <div class="win">Two Grams At 3 &amp; 9</div>
+        <p>The cheapest upgrade in the sport. A strip of lead tape bought a season of twistweight and forgave a thousand stretch blocks. Her elbow sends its regards.</p>
+      </div>
+      <div class="award">
+        <div class="cat">MVP</div>
+        <div class="win">The Ladder Itself</div>
+        <p>Kept the books all year without ranking a soul. Remembered everyone who signed, judged no one, and proved a number can belong to the woman who made it. Undefeated at its one job.</p>
+      </div>
+    </div>
+
+    <div class="windbar" id="windBar" hidden>
+      <span class="windbar-label">THE WIND REPORT · HOLLYGLEN · LIVE</span>
+      <span class="windbar-reading" id="windReading">—</span>
+      <span class="windbar-verdict" id="windVerdict">—</span>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= ADVICE DESK ================= -->
+<section id="advice">
+  <div class="sheet">
+    <span class="kicker">The advice desk · Year-end mailbag</span>
+    <h2>Dear<br>Thas Her</h2>
+    <div class="letters">
+      <div class="box">
+        <p class="letter">“It's December and I rated myself lower than I did in July. Is that allowed, or did I fail the whole point of the magazine?”<span class="signed">— HONEST IN HERMOSA</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> Down is a direction the slider goes on purpose. Re-rating honestly — including downward, after a stiff shoulder or an off month — is the entire point, not a betrayal of it. The ladder isn't a high score. It's a true one. Sign the number that's true this week and let January be January.</p>
+      </div>
+      <div class="box coral">
+        <p class="letter">“I want to be Nº 1 on the ladder. How do I win it?”<span class="signed">— COMPETITIVE IN CULVER CITY</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> You don't win the ladder — it doesn't rank, it remembers. But there is exactly one Nº 1: the first signature ever filed. If the roster on page seven is still a blank sheet as you read this, that line is unclaimed, and it has your name hovering over it. Connect the wallet. Sign. Be the receipt the rest of the year gets measured against.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net" role="presentation"></div>
+
+<!-- ================= SLSAAS ================= -->
+<section id="slsaas">
+  <div class="sheet">
+    <span class="kicker">The service desk · Sign the year out</span>
+    <h2>Self Level Setting<br>As A Service</h2>
+    <p class="standfirst">One year in, the service is unchanged, which was always the point. DUPR is a number somebody's algorithm gives you; this is a number she gives herself — signed with her own key, filed to the global ladder. Close the year on the record.</p>
+
+    <div class="service-shell">
+      <div class="service-head">
+        <h3>SLSaaS™ · Rate Herself</h3>
+        <span class="tm">A THAS HER READER SERVICE · MAINNET · STILL FREE · THE LADDER REMEMBERS</span>
+      </div>
+      <div class="service-body">
+        <div>
+          <div class="step"><span class="n">1</span><span>Connect her Tezos wallet (Kukai, Temple, Umami — pick her poison).</span></div>
+          <div class="step"><span class="n">2</span><span>Slide to the level she is <em>right now</em>, at year's end. Down counts. Up counts. Honest counts.</span></div>
+          <div class="step"><span class="n">3</span><span>Sign the attestation. It files to THE LADDER — the global roster. No tez leaves the building.</span></div>
+
+          <div class="lvl-row">
+            <span class="lvl-label">Her declared level</span>
+            <div class="lvl-readout" id="lvlReadout">4.25</div>
+            <input type="range" id="lvlSlider" min="2" max="5.75" step="0.25" value="4.25" aria-label="Self-declared pickleball level">
+            <div class="lvl-scale"><span>2.0 JUST HAPPY TO BE HERE</span><span>3.5 KITCHEN CURIOUS</span><span>5.75 TOUR BUS</span></div>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" id="btnConnect">Connect wallet</button>
+            <button class="btn coral" id="btnSign" disabled>Sign her level</button>
+            <button class="btn" id="btnDisconnect" hidden>Disconnect</button>
+          </div>
+          <div class="wallet-line" id="walletLine"><span class="dot">●</span> NOT CONNECTED — THE DESK AWAITS HER KEY</div>
+        </div>
+
+        <div>
+          <div class="rating-card" id="ratingCard">
+            <div class="rc-empty" style="flex:1;">Her rating card prints here after the signature dries.</div>
+          </div>
+          <div class="ladder" id="ladder" hidden>
+            <h4 id="ladderTitle">The ladder</h4>
+            <ol id="ladderList"></ol>
+          </div>
+          <p class="fineprint">
+            SLSaaS v0.2: signed attestations file to THE LADDER — the global roster at this newsstand's wire desk (/api/ladder). Signatures are real, portable, and verifiable against her public key; the desk prints what she signs. On-chain is the next rung. Not affiliated with DUPR, USA Pickleball, or reality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THAS HER</div>
+      <p style="margin-top:10px;">ISSUE Nº 006 · YEAR-END DOUBLE · FULL CIRCLE TO THE CORAL PLATE · EL SEGUNDO, CA</p>
+    </div>
+    <p>
+      THE FULL RUN: <a href="/issue-005/">005 SOFT</a> · <a href="/issue-004/">004 MIDDLE</a> · <a href="/issue-003/">003 HANDS</a> · <a href="/issue-002/">002 THIRD SHOT</a> · <a href="/issue-001/">001 KITCHEN</a><br>
+      SUBSCRIPTIONS: SHOW UP AT THE KITCHEN LINE.<br>
+      COMPLAINTS: ADDRESS THEM TO NEXT SEASON.<br>
+      MASTHEAD SET IN ANTON · BODY IN GEORGIA · RECEIPTS IN MONO &amp; ON-CHAIN.<br>
+      A YEAR IS A RALLY YOU KEPT ALIVE. THAS HER.
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@airgap/beacon-sdk@4.5.1/dist/walletbeacon.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var slider = document.getElementById("lvlSlider");
+  var readout = document.getElementById("lvlReadout");
+  var btnConnect = document.getElementById("btnConnect");
+  var btnSign = document.getElementById("btnSign");
+  var btnDisconnect = document.getElementById("btnDisconnect");
+  var walletLine = document.getElementById("walletLine");
+  var ratingCard = document.getElementById("ratingCard");
+  var ladder = document.getElementById("ladder");
+  var ladderList = document.getElementById("ladderList");
+
+  var STORE_KEY = "thasher-slsaas-v1";
+  var client = null, account = null, publicKey = null;
+  var ladderTitle = document.getElementById("ladderTitle");
+  var lastGlobal = null;   // shared with the year-in-review insert
+
+  function fmtLevel(v){ return Number(v).toFixed(2); }
+  slider.addEventListener("input", function(){ readout.textContent = fmtLevel(slider.value); });
+  readout.textContent = fmtLevel(slider.value);
+
+  function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
+  function setWalletLine(html){ walletLine.innerHTML = html; }
+
+  function loadLog(){ try { return JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); } catch(e){ return []; } }
+  function saveLog(log){ localStorage.setItem(STORE_KEY, JSON.stringify(log)); }
+
+  function renderLadderList(entries, title){
+    if (!entries.length){ ladder.hidden = true; return; }
+    ladder.hidden = false; ladderTitle.textContent = title; ladderList.innerHTML = "";
+    entries.slice(0, 10).forEach(function(e){
+      var li = document.createElement("li");
+      var left = document.createElement("span"); left.textContent = shortAddr(e.address) + " · " + String(e.date).slice(0,10);
+      var right = document.createElement("span"); right.className = "lv"; right.textContent = fmtLevel(e.level);
+      li.appendChild(left); li.appendChild(right); ladderList.appendChild(li);
+    });
+  }
+  function renderLadder(){ renderLadderList(loadLog().slice().reverse(), "The ladder — this newsstand (local)"); }
+
+  function loadGlobalLadder(){
+    return fetch("/api/ladder").then(function(r){ if (!r.ok) throw new Error("wire down"); return r.json(); })
+      .then(function(d){
+        lastGlobal = d;
+        if (d.ladder && d.ladder.length){ renderLadderList(d.ladder, "The ladder — global, signed (" + d.count + " filed)"); }
+        else { renderLadder(); }
+        return d;
+      }).catch(function(){ renderLadder(); return null; });
+  }
+  function fileToGlobalLadder(entry){ return fetch("/api/ladder", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(entry) }).then(function(r){ return r.json(); }); }
+
+  function renderCard(e){
+    ratingCard.innerHTML = "";
+    var mast = document.createElement("div"); mast.className = "rc-mast"; mast.textContent = "THAS HER · RATING CARD";
+    var lvl = document.createElement("div"); lvl.className = "rc-lvl"; lvl.textContent = fmtLevel(e.level);
+    var meta = document.createElement("div"); meta.className = "rc-meta";
+    meta.innerHTML = "SELF-RATED &amp; SIGNED<br>" + e.address + "<br>" + e.date + "<br><span class='rc-sig'>SIG " + e.signature.slice(0, 24) + "…</span>";
+    ratingCard.appendChild(mast); ratingCard.appendChild(lvl); ratingCard.appendChild(meta);
+  }
+
+  function setConnectedUI(){ btnConnect.hidden = true; btnDisconnect.hidden = false; btnSign.disabled = false; walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> CONNECTED — " + account; }
+  function setDisconnectedUI(){ btnConnect.hidden = false; btnDisconnect.hidden = true; btnSign.disabled = true; setWalletLine("<span class='dot'>●</span> NOT CONNECTED — THE DESK AWAITS HER KEY"); }
+
+  function hexEncode(s){ var b = new TextEncoder().encode(s), o = ""; for (var i=0;i<b.length;i++) o += b[i].toString(16).padStart(2,"0"); return o; }
+  function michelinePayload(msg){ var b = hexEncode(msg); var len = (b.length/2).toString(16).padStart(8,"0"); return "05" + "01" + len + b; }
+
+  function getClient(){
+    if (!window.beacon){ setWalletLine("<span class='dot'>●</span> BEACON SDK DIDN'T LOAD — CHECK THE WIRE (CDN) AND REFRESH"); return null; }
+    if (!client){ client = new beacon.DAppClient({ name: "THAS HER", network: { type: beacon.NetworkType.MAINNET }, featuredWallets: ["kukai","temple","umami"] }); }
+    return client;
+  }
+
+  btnConnect.addEventListener("click", function(){
+    var c = getClient(); if (!c) return;
+    setWalletLine("<span class='dot'>●</span> OPENING THE WALLET MODAL…");
+    c.requestPermissions().then(function(perm){
+      account = perm.address || (perm.accountInfo && perm.accountInfo.address);
+      publicKey = perm.publicKey || (perm.accountInfo && perm.accountInfo.publicKey) || null;
+      setConnectedUI();
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SHE DECLINED. RESPECT.")); });
+  });
+
+  btnDisconnect.addEventListener("click", function(){ var c = getClient(); if (!c) return; c.clearActiveAccount().then(function(){ account = null; setDisconnectedUI(); }); });
+
+  btnSign.addEventListener("click", function(){
+    var c = getClient(); if (!c || !account) return;
+    var level = fmtLevel(slider.value);
+    var now = new Date().toISOString();
+    var msg = "Tezos Signed Message: thasher.press " + now + " I set her level: " + level + ". THAS HER.";
+    setWalletLine("<span class='dot'>●</span> SIGNATURE PENDING — CHECK HER WALLET…");
+    c.requestSignPayload({ signingType: beacon.SigningType.MICHELINE, payload: michelinePayload(msg) }).then(function(res){
+      var entry = { address: account, level: level, date: now, message: msg, signature: res.signature, publicKey: publicKey };
+      var log = loadLog(); log.push(entry); saveLog(log);
+      renderCard(entry);
+      walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED — " + shortAddr(account) + " IS A " + level + ". THAS HER.";
+      fileToGlobalLadder(entry).then(function(d){
+        if (d && d.ok){ walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED TO THE GLOBAL LADDER (Nº " + d.count + ") — " + shortAddr(account) + " IS A " + level + ". THAS HER."; }
+        loadGlobalLadder().then(renderReview);
+      }).catch(function(){ loadGlobalLadder().then(renderReview); });
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SIGNATURE DECLINED — HER PREROGATIVE.")); });
+  });
+
+  (function init(){
+    var log = loadLog(); if (log.length) renderCard(log[log.length - 1]);
+    loadGlobalLadder().then(renderReview);
+    var c = getClient(); if (!c) return;
+    c.getActiveAccount().then(function(active){ if (active && active.address){ account = active.address; publicKey = active.publicKey || null; setConnectedUI(); } }).catch(function(){});
+  })();
+
+  // THE WIND REPORT — Hollyglen, live off the open-meteo wire
+  (function wind(){
+    var bar = document.getElementById("windBar"), reading = document.getElementById("windReading"), verdict = document.getElementById("windVerdict");
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=33.9164&longitude=-118.3526&current=wind_speed_10m,wind_gusts_10m&wind_speed_unit=mph&timezone=America%2FLos_Angeles")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var w = d && d.current && d.current.wind_speed_10m, g = d && d.current && d.current.wind_gusts_10m;
+        if (typeof w !== "number") return;
+        reading.textContent = Math.round(w) + " MPH" + (typeof g === "number" ? " · GUSTS " + Math.round(g) : "");
+        verdict.textContent = w < 8 ? "LOB FREELY" : w < 14 ? "LOB AT HER OWN RISK" : "THE WIND IS A BANGER — RESET AND LIVE";
+        bar.hidden = false;
+      }).catch(function(){});
+  })();
+
+  /* ============ THE LADDER: YEAR IN REVIEW ============ */
+  var reviewBody = document.getElementById("reviewBody");
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+
+  function drawHistogram(cv, entries){
+    var ctx = cv.getContext("2d");
+    var TEAL="#5F9EAE", DEEP="#33646F", ACID="#DCCE52", CORAL="#D94F38", PAPER="#F2E8D0", INK="#1C1B17";
+    var W = cv.width, H = cv.height;
+    // buckets 2.00 .. 5.75 in .25 steps => 16 buckets
+    var buckets = [];
+    for (var v = 2.0; v <= 5.75 + 1e-9; v += 0.25) buckets.push({ lvl: v, n: 0 });
+    entries.forEach(function(e){
+      var lv = Number(e.level);
+      var idx = Math.round((lv - 2.0) / 0.25);
+      if (idx >= 0 && idx < buckets.length) buckets[idx].n++;
+    });
+    var maxN = Math.max(1, buckets.reduce(function(m,b){ return Math.max(m, b.n); }, 0));
+    ctx.clearRect(0,0,W,H); ctx.fillStyle = TEAL; ctx.fillRect(0,0,W,H);
+    var padL = 40, padR = 20, padT = 22, padB = 40;
+    var plotW = W - padL - padR, plotH = H - padT - padB;
+    var bw = plotW / buckets.length;
+    // baseline
+    ctx.strokeStyle = INK; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(padL, padT + plotH); ctx.lineTo(W - padR, padT + plotH); ctx.stroke();
+    // bars
+    buckets.forEach(function(b, i){
+      var h = (b.n / maxN) * plotH;
+      var x = padL + i * bw + 3, y = padT + plotH - h;
+      if (b.n > 0){
+        ctx.fillStyle = CORAL; ctx.fillRect(x, y, bw - 6, h);
+        ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.strokeRect(x, y, bw - 6, h);
+        ctx.fillStyle = PAPER; ctx.font = "700 11px Menlo, monospace"; ctx.textAlign = "center";
+        ctx.fillText(String(b.n), x + (bw-6)/2, y - 6);
+      }
+      // axis label every 4th (whole numbers 2,3,4,5)
+      if (i % 4 === 0){
+        ctx.fillStyle = PAPER; ctx.font = "700 11px Menlo, monospace"; ctx.textAlign = "center";
+        ctx.fillText(b.lvl.toFixed(1), padL + i * bw + bw/2, padT + plotH + 18);
+      }
+    });
+    ctx.textAlign = "left"; ctx.fillStyle = "rgba(242,232,208,.85)"; ctx.font = "700 10px Menlo, monospace";
+    ctx.fillText("SIGNATURES", padL, 14);
+    ctx.textAlign = "right"; ctx.fillText("SELF-RATED LEVEL", W - padR, 14); ctx.textAlign = "left";
+  }
+
+  function renderReview(){
+    var d = lastGlobal;
+    if (!d){
+      reviewBody.innerHTML = '<p class="review-caption">The wire is quiet — the ladder desk could not be reached. Try the refresh below.</p>' +
+        '<div class="review-actions"><button class="btn small" id="reviewRefresh">Read the ledger again</button></div>';
+      wireRefresh(); return;
+    }
+    var entries = (d.ladder || []).slice();  // newest first from API
+    if (!entries.length){
+      reviewBody.innerHTML =
+        '<div class="review-empty">' +
+          '<div class="big">0 SIGNATURES.<br>A BLANK SHEET.</div>' +
+          '<p>The ladder has kept a perfect, honest, empty ledger all year. The top line — Nº 1, the first signature ever filed — is unclaimed as you read this.</p>' +
+          '<div class="review-actions" style="justify-content:center;">' +
+            '<a class="btn coral" href="#slsaas">Be Nº 1 — sign the first level</a>' +
+            '<button class="btn small" id="reviewRefresh">Refresh the ledger</button>' +
+          '</div>' +
+        '</div>';
+      wireRefresh(); return;
+    }
+    var levels = entries.map(function(e){ return Number(e.level); });
+    var highest = Math.max.apply(null, levels).toFixed(2);
+    var avg = (levels.reduce(function(a,b){ return a+b; }, 0) / levels.length);
+    var most = entries[0]; // API returns newest first
+    var html = '';
+    html += '<div class="review-topline">' +
+      '<div><b>' + d.count + '</b><small>Signatures filed</small></div>' +
+      '<div><b>' + highest + '</b><small>Highest self-rating</small></div>' +
+      '<div><b>' + avg.toFixed(2) + '</b><small>Average level</small></div>' +
+      '<div><b>' + esc(fmtLevel(most.level)) + '</b><small>Latest, ' + esc(String(most.date).slice(0,10)) + '</small></div>' +
+    '</div>';
+    html += '<canvas id="reviewCv" width="900" height="260" aria-label="Histogram of self-rated levels filed to the ladder this year."></canvas>';
+    html += '<p class="review-caption">Every self-rating ladies have signed to the ladder, by level. The desk ranks no one — it just remembers.</p>';
+    html += '<div class="review-roster"><h4>The roster — most recent signatures</h4><ol>';
+    entries.slice(0, 12).forEach(function(e, i){
+      html += '<li><span class="rk">Nº ' + (d.count - i) + ' · ' + esc(shortAddr(e.address)) + ' · ' + esc(String(e.date).slice(0,10)) + '</span><span class="lv">' + esc(fmtLevel(e.level)) + '</span></li>';
+    });
+    html += '</ol><div class="review-actions"><button class="btn small" id="reviewRefresh">Refresh the ledger</button></div></div>';
+    reviewBody.innerHTML = html;
+    drawHistogram(document.getElementById("reviewCv"), entries);
+    wireRefresh();
+  }
+
+  function wireRefresh(){
+    var b = document.getElementById("reviewRefresh");
+    if (b) b.addEventListener("click", function(){
+      reviewBody.innerHTML = '<p class="review-caption">Reading the ledger…</p>';
+      loadGlobalLadder().then(renderReview);
+    });
+  }
+})();
+</script>
+</body>
+</html>
