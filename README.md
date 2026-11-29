@@ -131,3 +131,11 @@ check needs a visible CNAME and ALIAS flattens it away.
   on-chain (simple map contract or FA2 metadata; `~/tez-experiments` has
   compile/deploy patterns, LIGO 1.15.6, Shadownet for rehearsal).
 - `/verify` page that checks a pasted attestation against the signer's key.
+
+---
+
+**SUPERSEDED (2026-09-11):** production source moved to
+`~/Documents/join us yee.nosync/thasher-site` (git, deployed from its root
+with `functions/` + `wrangler.jsonc`). Issues 016-018 and the Sound Department
+(`/thursday/`, `/listening-rooms/`) exist only there. Keep `og-gen.html` here
+as the OG-card template.
