@@ -1,8 +1,22 @@
 # THAS HER
 
-The ladies pickleball monthly. El Segundo, CA. Issue Nº 001.
+The ladies pickleball monthly. El Segundo, CA. Nineteen issues so far.
 **LIVE at https://thasher.xyz** (Cloudflare Pages project `thasher`,
 DNS at Namecheap — see Deploy notes).
+
+`public/` is the live site. Notes on issues 016 to 019 are in `docs/ISSUES.md`.
+
+## Put a change live
+
+1. Change the page. For a new issue, also add its line to `discovery.json`.
+2. `npm run discovery` writes the titles, JSON-LD, sitemap, robots.txt and
+   llms.txt from `discovery.json`. `npm test` checks them. Neither needs
+   anything installed.
+3. Merge to `main` here.
+4. In mhoydich/pointcast, set `commit` in `sister-sites/thasher.json` to the
+   full hash of that commit and merge. GitHub tries it at a test address,
+   compares every file, and then does the same at thasher.xyz.
+   (pointcast `sister-sites/README.md` has the whole story.)
 
 A riso-print zine with **SLSaaS™ — Self Level Setting as a Service**:
 connect a Tezos wallet, slide to the level she is this week, sign the

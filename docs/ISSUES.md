@@ -1,0 +1,96 @@
+# THAS HER production source
+
+Static source for [thasher.xyz](https://thasher.xyz), deployed to the existing
+Cloudflare Pages project `thasher`.
+
+The prior production deployment did not have a connected Git repository. This
+directory preserves the fifteen live issues and Pro Shop recovered from the
+canonical site on July 29, 2026, plus the `/listening-rooms/` and `/thursday/`
+sections.
+
+## Publish
+
+From this directory:
+
+```sh
+npx --yes wrangler@latest pages deploy . \
+  --project-name thasher \
+  --branch main \
+  --commit-hash "$(git rev-parse HEAD)" \
+  --commit-message "$(git log -1 --pretty=%s)"
+```
+
+Every deployment replaces the full Pages asset set. Do not deploy only one
+route.
+
+## Deploy notes (2026-09-11)
+
+- `functions/api/ladder.js` is the SLSaaS ladder (KV binding `LADDER`, see
+  `wrangler.jsonc`). It was missing from the July recovery deploys, so
+  `/api/ladder` 404'd from 2026-07-29 until this restore. Always deploy from
+  this directory root so `functions/` ships with the assets.
+- The publish command above still applies; `wrangler.jsonc` now sets
+  `pages_build_output_dir: "."` so the KV binding syncs on deploy.
+- `~/thas-her` is the ORIGINAL checkout (issues 001-015, og-gen.html). It is
+  superseded by this directory; the OG-card generator used for 016-018 lives in
+  the session scratchpad and is reproducible from `~/thas-her/og-gen.html`.
+
+## Issue 019 — THE ROUND ROBIN ISSUE (shipped 2026-09-22)
+
+January 2028, after the almanac. Clipboard plate (pink h2, ink shadow,
+deep-teal em). THE ROTATION: names (4–24), courts (1–4), rounds (4–12) →
+doubles round-robin schedule. 40 seeded greedy passes × 160 shuffles per
+round, cost = 10 per repeat partner + 2 per repeat opponent; fewest-byes sit
+first. Scores per court, standings by wins then point differential, printable
+plate. State in localStorage `thasher-rotation-v1` (shared with /tools/).
+Eight names on two courts for seven rounds finds a perfect schedule.
+New cast: the Commissioner. Next month teased: the mixed doubles draw.
+
+Also 2026-09-22: every page now has `[hidden]{ display:none !important; }`.
+Before this, `.btn{display:inline-block}` beat the hidden attribute, so the
+SLSaaS "Disconnect" button and the download links showed on every issue.
+
+iCloud gotcha: 23 files in this folder (and 4 in .git) went "dataless" even
+though the folder is .nosync and not in an iCloud zone (`brctl` says "Client
+zone not found"). Reads hang forever, which hangs git. Fix: `find . -flags
++dataless`, then `rm` each and `git show HEAD:path > path`.
+
+## The almanac trilogy (issues 016-018, shipped 2026-09-11)
+
+Daylight riso returns after the 80s party trilogy. Body on paper stock, one
+plate per issue, one instrument per issue, all three added to `/tools/`.
+
+- **016 THE MORNING ISSUE** (Oct 2027) — marine-layer plate (deep-teal h2,
+  teal shadow). THE PLAY WINDOW: open-meteo hourly (temp/wind/gusts/cloud/
+  rain/is_day + sunrise/sunset) for Hollyglen → canvas strip of 6 AM-8 PM
+  scored 0-100 for dinkability, best two-hour window circled, "the lift"
+  detected from cloud cover. Today/Tomorrow + runs-cold/mild/hot chips.
+- **017 THE FIELD NOTES ISSUE** (Nov 2027) — noon plate (ink h2, acid shadow).
+  THE LIFE LIST: twelve species of the Tuesday league (common → vagrant) with
+  field marks and calls; "Log a sighting" keeps counts + first-seen dates in
+  localStorage `thasher-lifelist-v1`; "Print the plate" renders a 630x840
+  checklist canvas, downloadable.
+- **018 THE GOLDEN HOUR ISSUE** (Dec 2027) — golden plate (coral h2,
+  deep-teal shadow). THE SUNDIAL: NOAA solar position for 33.9164N 118.3526W
+  with LA wall-clock → UTC via Intl (DST-safe); overhead court on a compass
+  ring, net shadow = 3 ft ÷ tan(alt) to scale, orientation chips (N-S / E-W /
+  NE-SW), rules which end squints (alt < 35°, within 70° of facing) and scans
+  the day for the treaty window. No network.
+
+Ritual per issue is unchanged: front page is current, archive to
+`/issue-NNN/` with the back-issue banner + own canonical, regen `og.png`,
+link back-issues in the footer, add the tool to `/tools/`, bump `sitemap.xml`.
+
+## Current additions
+
+- `/thursday/` — ten public Spotify playlists with original covers, measurable
+  per-playlist outbound routes, and a flagship growth focus on **Lights Left
+  On**.
+- `/listening-rooms/` — four Spotify rooms, four Pinterest board structures,
+  and the THAS HER Recommends equipment table.
+- `/issue-015/` — repairs the archive target that previously returned 404 by
+  preserving the Prom Issue front page at its numbered route.
+- The front page and Issue 015 footer both link to Listening Rooms.
+
+The directory intentionally persists as the deployed-source copy of the site.
+It contains no build dependencies or generated `node_modules`.
