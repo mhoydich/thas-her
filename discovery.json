@@ -1,0 +1,56 @@
+{
+  "note": "What search engines and AI assistants are told about each page. scripts/discovery.mjs writes it into public/. 'changed' is the day a page last really changed; 'out' is the day it went up, only where we know it.",
+  "site": {
+    "url": "https://thasher.xyz",
+    "name": "THAS HER",
+    "line": "the ladies pickleball monthly from El Segundo, California",
+    "description": "THAS HER is the ladies pickleball monthly from El Segundo, California: court stories, free tools to play with and playlists. In hand: Nº 019, The Round Robin Issue.",
+    "changed": "2026-12-30"
+  },
+  "issues": [
+    {"n": "001", "name": "The Kitchen Is Hers", "title": "The Kitchen Is Hers | THAS HER Nº 001, ladies pickleball monthly", "tool": "Self Level Setting, a rating she gives herself", "changed": "2026-12-30"},
+    {"n": "002", "name": "The Third Shot", "title": "The third shot and a field guide to bangers | THAS HER Nº 002", "tool": "a field guide to bangers", "changed": "2026-12-30"},
+    {"n": "003", "name": "Hands", "title": "Hands, with a playable firefight trainer | THAS HER Nº 003", "tool": "The Firefight Trainer, a playable hands battle", "changed": "2026-12-30"},
+    {"n": "004", "name": "The Middle", "title": "Mixed doubles and a live stack planner | THAS HER Nº 004", "tool": "The Stack Planner for mixed doubles", "changed": "2026-12-30"},
+    {"n": "005", "name": "Soft", "title": "The soft game and a dink-tempo metronome | THAS HER Nº 005", "tool": "The Kitchen Metronome, a dink tempo trainer", "changed": "2026-12-30"},
+    {"n": "006", "name": "Year-End Double", "title": "The year she rated herself, in review | THAS HER Nº 006", "tool": "the ladder, read live", "changed": "2026-12-30"},
+    {"n": "007", "name": "The Serve", "title": "The serve, with a playable serve judge | THAS HER Nº 007", "tool": "The Serve Judge, a timing meter", "changed": "2026-12-30"},
+    {"n": "008", "name": "The Partner Issue", "title": "The Partner Issue: write your doubles vows | THAS HER Nº 008", "tool": "The Doubles Vows, which writes the ceremony", "changed": "2026-12-30"},
+    {"n": "009", "name": "Tournament Season", "title": "Tournament season and a match-plan desk | THAS HER Nº 009", "tool": "The Scout Desk, a match-plan generator", "changed": "2026-12-30"},
+    {"n": "010", "name": "The Style Issue", "title": "The Style Issue: court couture, her own cover | THAS HER Nº 010", "tool": "The Cover Shoot, a cover she can download", "changed": "2026-12-30"},
+    {"n": "011", "name": "73 Questions", "title": "73 Questions at the kitchen line | THAS HER Nº 011", "tool": "the walking interview", "changed": "2026-12-30"},
+    {"n": "012", "name": "The Net Gala", "title": "The Net Gala, reviewed in pickleballs | THAS HER Nº 012", "tool": "The Net Gala Critic", "changed": "2026-12-30"},
+    {"n": "013", "name": "Side A", "title": "Side A: a warm-up mixtape she can play | THAS HER Nº 013", "tool": "The Mixtape Deck, a step sequencer", "changed": "2026-12-30"},
+    {"n": "014", "name": "The Arcade Issue", "title": "The Arcade Issue, with Paddle Quest to play | THAS HER Nº 014", "tool": "Paddle Quest, an arcade game", "changed": "2026-12-30"},
+    {"n": "015", "name": "The Prom Issue", "title": "The Prom Issue and a yearbook portrait | THAS HER Nº 015", "tool": "The Yearbook Portrait, a photo booth", "changed": "2026-12-30"},
+    {"n": "016", "name": "The Morning Issue", "title": "The Morning Issue: her best two hours to play | THAS HER Nº 016", "tool": "The Play Window, hourly weather for Hollyglen scored for play", "out": "2026-09-11", "changed": "2026-12-30"},
+    {"n": "017", "name": "The Field Notes Issue", "title": "The Field Notes Issue: a pickleball life list | THAS HER Nº 017", "tool": "The Life List, twelve species of the Tuesday league", "out": "2026-09-11", "changed": "2026-12-30"},
+    {"n": "018", "name": "The Golden Hour Issue", "title": "The Golden Hour Issue: sun and shade on court | THAS HER Nº 018", "tool": "The Sundial, where the sun sits over the court", "out": "2026-09-11", "changed": "2026-12-30"},
+    {"n": "019", "name": "The Round Robin Issue", "title": "The Round Robin Issue, with a doubles draw | THAS HER Nº 019", "tool": "The Rotation, a doubles round robin schedule", "out": "2026-09-22", "changed": "2026-12-30"}
+  ],
+  "tools": [
+    {"id": "rotation", "name": "The Rotation", "does": "Draws a doubles round robin from her list of names: who plays, who partners whom and who sits. It keeps scores and standings.", "issue": "019"},
+    {"id": "playwindow", "name": "The Play Window", "does": "Scores each daylight hour in Hollyglen, El Segundo, for wind, fog, rain and glare, and circles the best two hours to play.", "issue": "016"},
+    {"id": "sundial", "name": "The Sundial", "does": "Shows where the sun sits over the court at any date and minute, and which end squints.", "issue": "018"},
+    {"id": "planner", "name": "The Stack Planner", "does": "Draws the doubles formation that keeps both forehands in the middle.", "issue": "004"},
+    {"id": "scout", "name": "The Scout Desk", "does": "Writes a match plan from four answers about the opponent, the court, the wind and the paddle.", "issue": "009"},
+    {"id": "trainer", "name": "The Firefight Trainer", "does": "A reflex game for hands battles that ends with a suggested self-rating.", "issue": "003", "kind": "Game"},
+    {"id": "judge", "name": "The Serve Judge", "does": "A timing game for deep serves.", "issue": "007", "kind": "Game"},
+    {"id": "metronome", "name": "The Kitchen Metronome", "does": "Ticks a steady tempo for dinking drills.", "issue": "005", "kind": "Multimedia"},
+    {"id": "lifelist", "name": "The Life List", "does": "A checklist of twelve kinds of player to spot in the Tuesday league.", "issue": "017", "kind": "Entertainment"},
+    {"id": "vows", "name": "The Doubles Vows", "does": "Writes a ceremony for a doubles partnership.", "issue": "008", "kind": "Entertainment"},
+    {"id": "covershoot", "name": "The Cover Shoot", "does": "Makes a magazine cover she can download.", "issue": "010", "kind": "Design"},
+    {"id": "seventythree", "name": "73 Questions", "does": "A walking interview that writes her profile from her answers.", "issue": "011", "kind": "Entertainment"},
+    {"id": "netgala", "name": "The Net Gala Critic", "does": "Reviews a red-carpet look in pickleballs, out of five.", "issue": "012", "kind": "Entertainment"},
+    {"id": "mixtape", "name": "The Mixtape Deck", "does": "A three-track step sequencer for warm-up music.", "issue": "013", "kind": "Multimedia"},
+    {"id": "arcade", "name": "Paddle Quest", "does": "An arcade game: one paddle and a wall of sitters.", "issue": "014", "kind": "Game"},
+    {"id": "photoday", "name": "The Yearbook Portrait", "does": "Draws a prom-night yearbook portrait she can download.", "issue": "015", "kind": "Design"},
+    {"id": "review", "name": "The Ladder, Read Live", "does": "Draws every self-rating signed to the ladder so far.", "issue": "006"}
+  ],
+  "rooms": [
+    {"name": "Open Play", "spotify": "https://open.spotify.com/playlist/026QNHnafvHLck2HIKFB1D"},
+    {"name": "Kitchen Fire", "spotify": "https://open.spotify.com/playlist/2DCypqEaVMWokpELJuPhki"},
+    {"name": "Third Game, Deuce", "spotify": "https://open.spotify.com/playlist/2ZA3N6UvbLJFDkVBzJLzI7"},
+    {"name": "Prom Night at the Rec Center", "spotify": "https://open.spotify.com/playlist/4Wwj43UsR4DIJSaBkm7Ese"}
+  ]
+}

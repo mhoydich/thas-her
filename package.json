@@ -1,0 +1,11 @@
+{
+  "name": "thas-her",
+  "private": true,
+  "type": "module",
+  "description": "THAS HER, the ladies pickleball monthly (https://thasher.xyz)",
+  "scripts": {
+    "discovery": "node scripts/discovery.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

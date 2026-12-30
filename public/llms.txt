@@ -1,0 +1,63 @@
+# THAS HER
+
+> THAS HER is the ladies pickleball monthly from El Segundo, California: a free web zine with 19 issues, sixteen tools and games that work in the browser, and two shelves of playlists.
+
+The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº 019 says January 2028 and came out on September 22, 2026. "Her" is whoever is playing. The tools are free and need no account. Signing the ladder takes a Tezos wallet.
+
+## Start here
+
+- [The current issue](https://thasher.xyz/): Nº 019, The Round Robin Issue
+- [The Pro Shop](https://thasher.xyz/tools/): every tool on one page
+
+## Tools
+
+- [The Rotation](https://thasher.xyz/tools/#rotation): Draws a doubles round robin from her list of names: who plays, who partners whom and who sits. It keeps scores and standings.
+- [The Play Window](https://thasher.xyz/tools/#playwindow): Scores each daylight hour in Hollyglen, El Segundo, for wind, fog, rain and glare, and circles the best two hours to play.
+- [The Sundial](https://thasher.xyz/tools/#sundial): Shows where the sun sits over the court at any date and minute, and which end squints.
+- [The Stack Planner](https://thasher.xyz/tools/#planner): Draws the doubles formation that keeps both forehands in the middle.
+- [The Scout Desk](https://thasher.xyz/tools/#scout): Writes a match plan from four answers about the opponent, the court, the wind and the paddle.
+- [The Firefight Trainer](https://thasher.xyz/tools/#trainer): A reflex game for hands battles that ends with a suggested self-rating.
+- [The Serve Judge](https://thasher.xyz/tools/#judge): A timing game for deep serves.
+- [The Kitchen Metronome](https://thasher.xyz/tools/#metronome): Ticks a steady tempo for dinking drills.
+- [The Life List](https://thasher.xyz/tools/#lifelist): A checklist of twelve kinds of player to spot in the Tuesday league.
+- [The Doubles Vows](https://thasher.xyz/tools/#vows): Writes a ceremony for a doubles partnership.
+- [The Cover Shoot](https://thasher.xyz/tools/#covershoot): Makes a magazine cover she can download.
+- [73 Questions](https://thasher.xyz/tools/#seventythree): A walking interview that writes her profile from her answers.
+- [The Net Gala Critic](https://thasher.xyz/tools/#netgala): Reviews a red-carpet look in pickleballs, out of five.
+- [The Mixtape Deck](https://thasher.xyz/tools/#mixtape): A three-track step sequencer for warm-up music.
+- [Paddle Quest](https://thasher.xyz/tools/#arcade): An arcade game: one paddle and a wall of sitters.
+- [The Yearbook Portrait](https://thasher.xyz/tools/#photoday): Draws a prom-night yearbook portrait she can download.
+- [The Ladder, Read Live](https://thasher.xyz/tools/#review): Draws every self-rating signed to the ladder so far.
+
+## Issues
+
+- [Nº 019, The Round Robin Issue](https://thasher.xyz/issue-019/): The Rotation, a doubles round robin schedule
+- [Nº 018, The Golden Hour Issue](https://thasher.xyz/issue-018/): The Sundial, where the sun sits over the court
+- [Nº 017, The Field Notes Issue](https://thasher.xyz/issue-017/): The Life List, twelve species of the Tuesday league
+- [Nº 016, The Morning Issue](https://thasher.xyz/issue-016/): The Play Window, hourly weather for Hollyglen scored for play
+- [Nº 015, The Prom Issue](https://thasher.xyz/issue-015/): The Yearbook Portrait, a photo booth
+- [Nº 014, The Arcade Issue](https://thasher.xyz/issue-014/): Paddle Quest, an arcade game
+- [Nº 013, Side A](https://thasher.xyz/issue-013/): The Mixtape Deck, a step sequencer
+- [Nº 012, The Net Gala](https://thasher.xyz/issue-012/): The Net Gala Critic
+- [Nº 011, 73 Questions](https://thasher.xyz/issue-011/): The walking interview
+- [Nº 010, The Style Issue](https://thasher.xyz/issue-010/): The Cover Shoot, a cover she can download
+- [Nº 009, Tournament Season](https://thasher.xyz/issue-009/): The Scout Desk, a match-plan generator
+- [Nº 008, The Partner Issue](https://thasher.xyz/issue-008/): The Doubles Vows, which writes the ceremony
+- [Nº 007, The Serve](https://thasher.xyz/issue-007/): The Serve Judge, a timing meter
+- [Nº 006, Year-End Double](https://thasher.xyz/issue-006/): The ladder, read live
+- [Nº 005, Soft](https://thasher.xyz/issue-005/): The Kitchen Metronome, a dink tempo trainer
+- [Nº 004, The Middle](https://thasher.xyz/issue-004/): The Stack Planner for mixed doubles
+- [Nº 003, Hands](https://thasher.xyz/issue-003/): The Firefight Trainer, a playable hands battle
+- [Nº 002, The Third Shot](https://thasher.xyz/issue-002/): A field guide to bangers
+- [Nº 001, The Kitchen Is Hers](https://thasher.xyz/issue-001/): Self Level Setting, a rating she gives herself
+
+## Playlists
+
+- [Thursday](https://thasher.xyz/thursday/): ten playlists on Spotify
+- [Listening Rooms](https://thasher.xyz/listening-rooms/): four playlists for the hours around play
+
+## For agents
+
+- [The ladder as JSON](https://thasher.xyz/api/ladder): the latest 100 self-ratings, newest first. Reading needs no key.
+- A player files a rating by signing a message with their own Tezos wallet on the page. Don't file one for somebody who hasn't asked.
+- [Sitemap](https://thasher.xyz/sitemap.xml)

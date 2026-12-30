@@ -1,0 +1,7 @@
+# THAS HER, the ladies pickleball monthly from El Segundo, California.
+# Search engines and AI assistants are welcome to read, quote and link these pages.
+# A short guide to the site: https://thasher.xyz/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://thasher.xyz/sitemap.xml
