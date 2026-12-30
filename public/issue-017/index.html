@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THAS HER — Issue Nº 017 (Back Issue)</title>
+<meta name="description" content="THAS HER Issue Nº 017 — THE FIELD NOTES ISSUE, the almanac trilogy Vol. II. Migration season on the courts: the snowbirds land, THE LIFE LIST logs twelve species of the Tuesday league with field marks and calls, and the ladder keeps filing.">
+<meta property="og:title" content="THAS HER — Issue Nº 017, The Field Notes Issue">
+<meta property="og:description" content="The almanac trilogy, Vol. II: migration season. She doesn't keep score; she keeps a list. THE LIFE LIST — twelve species, common to vagrant.">
+<meta property="og:url" content="https://thasher.xyz/issue-017/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/issue-017/">
+<meta name="theme-color" content="#5F9EAE">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23DCCE52' stroke='%231C1B17' stroke-width='2'/><circle cx='11' cy='12' r='2' fill='%231C1B17'/><circle cx='20' cy='11' r='2' fill='%231C1B17'/><circle cx='16' cy='19' r='2' fill='%231C1B17'/><circle cx='23' cy='19' r='2' fill='%231C1B17'/><circle cx='9' cy='20' r='2' fill='%231C1B17'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5F9EAE; --teal-deep:#33646F; --acid:#DCCE52; --coral:#D94F38;
+    --paper:#F2E8D0; --pink:#D96A8A; --ink:#1C1B17;
+    --mono:"Departure Mono", ui-monospace, Menlo, "Courier New", monospace;
+    --serif: Georgia, "Times New Roman", serif;
+    --display:"Anton", "Arial Narrow", Impact, sans-serif;
+    /* the noon plate: hard ink, a hard acid shadow — sun straight overhead */
+    --plate:var(--ink); --plate-shadow:var(--acid); --plate-accent:var(--coral);
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  [hidden]{ display:none !important; }
+  html{ background:var(--teal-deep); }
+  body{ background:var(--paper); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; overflow-x:hidden; position:relative; }
+  ::selection{ background:var(--acid); color:var(--ink); }
+
+  /* riso grain, tiled — daylight stock */
+  body::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.11 0 0 0 0 0.105 0 0 0 0 0.09 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:280px 280px;
+  }
+
+  .sheet{ max-width:1080px; margin:0 auto; padding:0 20px 0; }
+
+  header{ position:relative; overflow:hidden; border-bottom:4px solid var(--ink); background:var(--teal); }
+  .mast-eyebrow{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--paper);
+    padding:14px 0 0; flex-wrap:wrap;
+  }
+  .mast-eyebrow b{ color:var(--acid); font-weight:400; }
+  .masthead{
+    font-family:var(--display); font-size:clamp(88px, 21.5vw, 250px);
+    line-height:.82; letter-spacing:-.005em; color:var(--acid);
+    text-shadow:5px 4px 0 var(--teal-deep);
+    margin:2px 0 -0.115em -0.03em; user-select:none; white-space:nowrap;
+  }
+  .masthead .crop{ display:inline-block; transform:translateY(.06em); }
+  .mast-sub{
+    position:absolute; right:20px; bottom:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--paper);
+    background:var(--ink); padding:5px 9px;
+  }
+
+  .net{
+    height:56px; border-top:3px solid var(--ink); border-bottom:3px solid var(--ink);
+    background:
+      repeating-linear-gradient(63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      repeating-linear-gradient(-63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      var(--teal);
+  }
+  .net.thin{ height:30px; }
+
+  .coverlines{ display:flex; flex-wrap:wrap; gap:0; border-bottom:4px solid var(--ink); background:var(--paper); }
+  .coverlines a{
+    flex:1 1 190px; padding:14px 18px;
+    font-family:var(--display); font-size:clamp(15px, 1.8vw, 20px); text-transform:uppercase; letter-spacing:.03em;
+    color:var(--ink); text-decoration:none; border-right:3px solid var(--ink);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  .coverlines a:last-child{ border-right:none; }
+  .coverlines a:hover{ background:var(--acid); }
+  .coverlines .pg{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--coral); }
+
+  .thursday-promo{ padding:46px 0 54px; background:var(--teal-deep); border-bottom:4px solid var(--ink); }
+  .thursday-promo__panel{
+    display:grid; grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr); overflow:hidden;
+    background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink);
+  }
+  .thursday-promo__art{ position:relative; min-height:430px; }
+  .thursday-promo__art img{ width:100%; height:100%; object-fit:cover; position:absolute; inset:0; }
+  .thursday-promo__label{
+    position:absolute; left:14px; bottom:14px; padding:7px 10px; background:var(--ink); color:var(--acid);
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+  }
+  .thursday-promo__copy{ display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(28px,5vw,58px); }
+  .thursday-promo h2{ color:var(--ink); text-shadow:4px 3px 0 var(--pink); margin-bottom:18px; }
+  .thursday-promo__lede{ max-width:29em; margin-bottom:18px; font-size:clamp(18px,2vw,23px); font-style:italic; line-height:1.38; }
+  .thursday-promo__edit{
+    max-width:44em; margin-bottom:20px; padding:11px 13px; border-left:6px solid var(--coral);
+    font-family:var(--mono); font-size:10px; letter-spacing:.08em; line-height:1.65; text-transform:uppercase;
+  }
+  .thursday-promo__actions{ display:flex; gap:12px; flex-wrap:wrap; }
+
+  section{ padding:56px 0; position:relative; }
+  section.band{ background:var(--teal); color:var(--ink); border-top:4px solid var(--ink); border-bottom:4px solid var(--ink); }
+  .kicker{
+    font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--paper); display:inline-block; background:var(--teal-deep); padding:5px 10px; margin-bottom:14px;
+  }
+  .band .kicker{ background:var(--ink); color:var(--acid); }
+  h2{
+    font-family:var(--display); font-size:clamp(44px, 7.5vw, 84px); line-height:.9; text-transform:uppercase;
+    color:var(--plate); text-shadow:4px 3px 0 var(--plate-shadow); /* the noon plate */
+    text-wrap:balance; margin-bottom:18px;
+  }
+  h2 em{ font-style:normal; color:var(--plate-accent); }
+  .band h2{ color:var(--paper); text-shadow:4px 3px 0 var(--ink); }
+  .band h2 em{ color:var(--acid); }
+  h3{ font-family:var(--display); font-size:22px; text-transform:uppercase; letter-spacing:.02em; margin-bottom:8px; }
+  .standfirst{ font-style:italic; font-size:clamp(19px, 2.4vw, 24px); line-height:1.4; max-width:34em; margin-bottom:26px; }
+  .byline{ font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:26px; }
+
+  .box{ background:var(--paper); color:var(--ink); border:3px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:24px; }
+  .box.tealsh{ box-shadow:8px 8px 0 var(--teal); }
+  .box.coralsh{ box-shadow:8px 8px 0 var(--coral); }
+
+  .stamp{
+    position:absolute;
+    font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--coral); border:2px solid var(--coral); border-radius:50%;
+    width:100px; height:100px; display:flex; align-items:center; justify-content:center; text-align:center;
+    padding:10px; line-height:1.5; transform:rotate(-12deg); opacity:.9; pointer-events:none;
+  }
+
+  .feature-cols{ columns:2; column-gap:36px; column-rule:1px solid var(--teal); max-width:64em; }
+  .feature-cols p{ margin-bottom:1em; break-inside:avoid-column; }
+  .feature-cols p:first-child::first-letter{ font-family:var(--display); float:left; font-size:74px; line-height:.78; padding:6px 10px 0 0; color:var(--coral); }
+  .pull{
+    font-family:var(--display); font-size:clamp(24px, 3.2vw, 34px); line-height:1.05; text-transform:uppercase; color:var(--teal-deep);
+    border-top:3px solid var(--coral); border-bottom:3px solid var(--coral); padding:14px 0; margin:10px 0 18px; break-inside:avoid-column;
+  }
+  .pull em{ font-style:normal; color:var(--coral); }
+
+  .hotm{ display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--teal-deep); }
+  .hotm-art{
+    background:
+      radial-gradient(circle at 74% 30%, var(--acid) 0 15%, transparent 15.5%),
+      linear-gradient(180deg, var(--paper) 0 34%, color-mix(in srgb, var(--paper) 40%, var(--teal)) 34% 52%, var(--teal) 52% 100%),
+      var(--teal);
+    border-right:3px solid var(--ink); min-height:230px; position:relative;
+  }
+  .hotm-art::after{
+    content:""; position:absolute; left:0; right:0; bottom:0; height:38%;
+    background:
+      linear-gradient(90deg, transparent 0 48%, var(--paper) 48% 52%, transparent 52%),
+      repeating-linear-gradient(0deg, transparent 0 7px, color-mix(in srgb, var(--teal-deep) 35%, transparent) 7px 8px);
+    border-top:3px solid var(--ink);
+  }
+  .hotm-art span{
+    position:absolute; left:12px; bottom:10px; z-index:1;
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+    background:var(--ink); color:var(--acid); padding:4px 7px;
+  }
+  .hotm-copy{ background:var(--paper); color:var(--ink); padding:22px; }
+  .statline{ display:flex; gap:0; border:2px solid var(--ink); margin-top:14px; font-variant-numeric:tabular-nums; }
+  .statline div{ flex:1; padding:8px 6px; text-align:center; border-right:2px solid var(--ink); }
+  .statline div:last-child{ border-right:none; }
+  .statline b{ font-family:var(--display); font-size:26px; display:block; color:var(--coral); }
+  .statline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+
+  /* ================= THE LIFE LIST ================= */
+  .shell{ background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); }
+  .shell-head{
+    background:var(--ink); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .shell-head h3{ color:var(--acid); font-size:clamp(24px,3.2vw,34px); margin:0; text-shadow:3px 2px 0 var(--teal-deep); }
+  .shell-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .shell-body{ padding:26px; }
+  .tally{ display:flex; gap:0; border:3px solid var(--ink); margin-bottom:22px; flex-wrap:wrap; font-variant-numeric:tabular-nums; background:var(--paper); }
+  .tally div{ flex:1 1 140px; padding:12px 10px; text-align:center; border-right:3px solid var(--ink); }
+  .tally div:last-child{ border-right:none; }
+  .tally b{ font-family:var(--display); font-size:34px; display:block; color:var(--coral); line-height:1; }
+  .tally small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:var(--teal-deep); }
+  .species{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+  @media (max-width:1000px){ .species{ grid-template-columns:repeat(2, 1fr); } }
+  .sp{ border:3px solid var(--ink); background:var(--paper); padding:14px 16px 16px; box-shadow:5px 5px 0 var(--teal); display:flex; flex-direction:column; gap:6px; position:relative; }
+  .sp.seen{ box-shadow:5px 5px 0 var(--coral); background:color-mix(in srgb, var(--acid) 22%, var(--paper)); }
+  .sp-head{ display:flex; justify-content:space-between; align-items:center; }
+  .sp-rarity{ font-family:var(--mono); font-size:9px; letter-spacing:.16em; text-transform:uppercase; padding:3px 7px; background:var(--teal-deep); color:var(--paper); }
+  .sp-rarity.r-uncommon{ background:var(--teal); color:var(--ink); }
+  .sp-rarity.r-seasonal{ background:var(--acid); color:var(--ink); }
+  .sp-rarity.r-rare{ background:var(--coral); color:var(--paper); }
+  .sp-rarity.r-vagrant{ background:var(--pink); color:var(--ink); }
+  .sp-tick{ font-family:var(--display); font-size:26px; color:var(--coral); line-height:1; }
+  .sp h4{ font-family:var(--display); font-size:21px; text-transform:uppercase; letter-spacing:.01em; line-height:1; margin-top:4px; }
+  .sp-latin{ font-style:italic; color:var(--teal-deep); font-size:14px; }
+  .sp p{ font-size:14px; line-height:1.45; }
+  .sp-call{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; text-transform:uppercase; color:var(--teal-deep); }
+  .sp-foot{ margin-top:auto; padding-top:8px; display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; border-top:2px dashed var(--teal-deep); }
+  .sp-log{ font-family:var(--mono); font-size:10px; letter-spacing:.04em; text-transform:uppercase; color:var(--coral); }
+  .btn.small{ font-size:13px; padding:8px 14px; box-shadow:3px 3px 0 var(--ink); }
+  .ll-bar{ display:flex; gap:14px; flex-wrap:wrap; margin-top:22px; }
+  #llCv{ display:block; width:100%; max-width:420px; height:auto; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--coral); background:var(--paper); }
+  .hotm-art.field{
+    background:
+      radial-gradient(ellipse at 50% 46%, var(--acid) 0 22%, transparent 22.5%),
+      radial-gradient(circle at 46% 38%, var(--ink) 0 2.2%, transparent 2.7%),
+      radial-gradient(circle at 55% 36%, var(--ink) 0 2.2%, transparent 2.7%),
+      radial-gradient(circle at 50% 50%, var(--ink) 0 2.2%, transparent 2.7%),
+      radial-gradient(circle at 58% 52%, var(--ink) 0 2.2%, transparent 2.7%),
+      radial-gradient(circle at 43% 54%, var(--ink) 0 2.2%, transparent 2.7%),
+      repeating-linear-gradient(0deg, transparent 0 22px, color-mix(in srgb, var(--paper) 35%, transparent) 22px 23px),
+      var(--teal);
+  }
+  .hotm-art.field::after{ display:none; }
+  .pw-note{ font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--teal-deep); line-height:1.9; margin-top:16px; }
+
+  .btn{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:.03em; font-size:18px;
+    background:var(--acid); color:var(--ink); border:3px solid var(--ink); box-shadow:5px 5px 0 var(--ink);
+    padding:12px 22px; cursor:pointer; transition:transform .06s ease, box-shadow .06s ease;
+    text-decoration:none; display:inline-block;
+  }
+  .btn:hover{ transform:translate(2px,2px); box-shadow:3px 3px 0 var(--ink); }
+  .btn:active{ transform:translate(5px,5px); box-shadow:0 0 0 var(--ink); }
+  .btn.coral{ background:var(--coral); color:var(--paper); }
+  .btn.pink{ background:var(--pink); color:var(--ink); }
+  .btn.deepbtn{ background:var(--teal-deep); color:var(--paper); }
+  .btn[disabled]{ opacity:.45; cursor:not-allowed; }
+  .btn-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:20px; }
+
+  .gear-grid{ display:grid; grid-template-columns:1.4fr 1fr; gap:28px; align-items:start; }
+  table{ width:100%; border-collapse:collapse; font-size:14px; }
+  th, td{ border:2px solid var(--ink); padding:8px 10px; text-align:left; }
+  th{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; background:var(--teal-deep); color:var(--paper); }
+  td{ background:var(--paper); color:var(--ink); }
+  .verdict{ font-family:var(--display); text-transform:uppercase; font-size:19px; margin-top:14px; }
+  .verdict em{ font-style:normal; color:var(--coral); }
+  .ritual{ list-style:none; }
+  .ritual li{ padding:10px 0; border-bottom:2px dashed var(--teal-deep); font-size:15px; }
+  .ritual b{ font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:16px; letter-spacing:.02em; display:block; }
+
+  .horo{ display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; }
+  .horo-card{ border:3px solid var(--ink); background:var(--paper); color:var(--ink); box-shadow:6px 6px 0 var(--ink); padding:20px; }
+  .horo-card .sign{
+    font-family:var(--display); text-transform:uppercase; font-size:20px;
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    border-bottom:3px solid var(--ink); padding-bottom:8px; margin-bottom:10px;
+  }
+  .horo-card .sign small{ font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--teal-deep); }
+  .horo-card p{ font-size:15px; }
+  .horo-card p em{ color:var(--coral); font-style:normal; font-family:var(--mono); font-size:12px; }
+
+  .windbar{
+    margin-top:26px; border:3px solid var(--ink); background:var(--ink); color:var(--paper);
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap; padding:12px 16px; box-shadow:6px 6px 0 var(--acid);
+  }
+  .windbar-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--acid); }
+  .windbar-reading{ font-family:var(--display); font-size:26px; text-transform:uppercase; font-variant-numeric:tabular-nums; }
+  .windbar-verdict{ font-family:var(--display); font-size:18px; text-transform:uppercase; color:var(--acid); }
+
+  .letters{ display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+  .letter{ font-style:italic; font-size:16px; margin-bottom:14px; }
+  .letter .signed{ display:block; font-style:normal; font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--teal-deep); margin-top:8px; }
+  .reply{ font-size:15px; border-top:2px dashed var(--teal-deep); padding-top:12px; }
+  .reply b{ font-family:var(--display); font-weight:400; color:var(--coral); letter-spacing:.03em; }
+
+  #slsaas{ padding-bottom:72px; }
+  .service-shell{ background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); padding:0; position:relative; }
+  .service-head{
+    background:var(--coral); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .service-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .service-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .service-body{ padding:26px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; }
+
+  .step{ display:flex; gap:12px; align-items:baseline; margin-bottom:8px; }
+  .step .n{ font-family:var(--display); color:var(--paper); background:var(--teal-deep); width:26px; height:26px; flex:0 0 26px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+
+  .lvl-row{ margin:22px 0 6px; }
+  .lvl-readout{ font-family:var(--display); font-size:64px; line-height:1; color:var(--teal-deep); text-shadow:3px 2px 0 var(--acid); font-variant-numeric:tabular-nums; }
+  .lvl-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--teal-deep); }
+  input[type=range]{ width:100%; margin:18px 0 4px; appearance:none; background:transparent; cursor:pointer; }
+  input[type=range]::-webkit-slider-runnable-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-webkit-slider-thumb{
+    appearance:none; width:30px; height:30px; margin-top:-11px;
+    background:radial-gradient(circle at 35% 30%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 65% 35%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 50% 65%, var(--ink) 0 3px, transparent 3.5px),
+               var(--acid);
+    border:3px solid var(--ink); border-radius:50%;
+  }
+  input[type=range]::-moz-range-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-moz-range-thumb{ width:24px; height:24px; background:var(--acid); border:3px solid var(--ink); border-radius:50%; }
+  .lvl-scale{ display:flex; justify-content:space-between; font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:var(--teal-deep); }
+
+  .wallet-line{ font-family:var(--mono); font-size:11px; letter-spacing:.06em; background:var(--ink); color:var(--acid); padding:8px 10px; margin-top:16px; word-break:break-all; }
+  .wallet-line .dot{ color:var(--coral); }
+
+  .rating-card{
+    border:3px solid var(--ink);
+    background:
+      radial-gradient(circle at 85% 12%, var(--pink) 0 34px, transparent 35px),
+      radial-gradient(circle at 92% 26%, var(--acid) 0 20px, transparent 21px),
+      var(--teal);
+    box-shadow:8px 8px 0 var(--coral); padding:22px; color:var(--paper);
+    min-height:240px; display:flex; flex-direction:column; justify-content:space-between; gap:14px;
+  }
+  .rating-card .rc-mast{ font-family:var(--display); font-size:26px; color:var(--acid); text-shadow:2px 2px 0 var(--teal-deep); text-transform:uppercase; }
+  .rating-card .rc-lvl{ font-family:var(--display); font-size:88px; line-height:.9; text-shadow:4px 3px 0 var(--teal-deep); font-variant-numeric:tabular-nums; }
+  .rating-card .rc-meta{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; line-height:1.9; text-transform:uppercase; word-break:break-all; }
+  .rating-card .rc-sig{ color:var(--acid); }
+  .rc-empty{ display:flex; align-items:center; justify-content:center; text-align:center; font-style:italic; color:var(--paper); opacity:.85; }
+
+  .ladder{ margin-top:22px; }
+  .ladder h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:8px; color:var(--teal-deep); }
+  .ladder ol{ list-style:none; font-family:var(--mono); font-size:11px; }
+  .ladder li{ display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed var(--teal-deep); }
+  .ladder .lv{ color:var(--coral); font-weight:bold; }
+
+  .fineprint{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--teal-deep); margin-top:18px; line-height:1.8; }
+
+  footer{ border-top:4px solid var(--ink); background:var(--teal-deep); color:var(--paper); padding:40px 0 90px; }
+  footer .sheet{ display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; }
+  footer .fmast{ font-family:var(--display); font-size:40px; color:var(--acid); text-shadow:3px 2px 0 var(--ink); line-height:1; }
+  footer p{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; line-height:2; max-width:46em; }
+  footer a{ color:var(--acid); }
+
+  .ball{
+    position:absolute; width:34px; height:34px; border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 66% 34%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 48% 64%, var(--ink) 0 3.5px, transparent 4px),
+               var(--acid);
+    border:3px solid var(--ink); box-shadow:3px 3px 0 var(--ink);
+    animation:bounce 3.2s ease-in-out infinite; pointer-events:none;
+  }
+  @keyframes bounce{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-26px);} }
+  @media (prefers-reduced-motion: reduce){ .ball{ animation:none; } }
+
+  @media (max-width: 820px){
+    .feature-cols{ columns:1; }
+    .gear-grid, .service-body{ grid-template-columns:1fr; }
+    .horo{ grid-template-columns:1fr; }
+    .hotm{ grid-template-columns:1fr; }
+    .hotm-art{ border-right:none; border-bottom:3px solid var(--ink); }
+    .stamp{ display:none; }
+    .letters{ grid-template-columns:1fr; }
+    .species{ grid-template-columns:1fr; }
+    .thursday-promo__panel{ grid-template-columns:1fr; }
+    .thursday-promo__art{ min-height:0; aspect-ratio:16/10; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sheet">
+    <div class="mast-eyebrow">
+      <span>THE LADIES PICKLEBALL MONTHLY</span>
+      <span><b>ISSUE Nº 017</b> — NOVEMBER 2027 · THE FIELD NOTES ISSUE</span>
+      <span>EL SEGUNDO, CALIF. — <b>PRICE: ONE PAIR OF BINOCULARS, LENT</b></span>
+    </div>
+    <h1 class="masthead"><span class="crop">THAS&nbsp;HER</span></h1>
+    <div class="mast-sub">MIGRATION SEASON. BRING BINOCULARS. THE ALMANAC, VOL. II.</div>
+  </div>
+</header>
+
+<div style="background:#1C1B17; border-bottom:4px solid #1C1B17; padding:10px 20px; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#F2E8D0;">
+  BACK ISSUE Nº 017 — <a href="/" style="color:#DCCE52;">THE CURRENT ISSUE IS AT THE FRONT DESK →</a>
+</div>
+
+<div class="net" role="presentation"></div>
+
+<nav class="coverlines" aria-label="Cover lines">
+  <a href="#migration"><span class="pg">P.03</span> The snowbirds land in November</a>
+  <a href="#lifelist"><span class="pg">P.07</span> The life list — twelve species, logged</a>
+  <a href="#code"><span class="pg">P.13</span> The naturalist's code</a>
+  <a href="#horo"><span class="pg">P.19</span> Kitchen horoscopes, by plumage</a>
+  <a href="#slsaas"><span class="pg">P.23</span> The ladder, in the field</a>
+  <a href="/thursday/"><span class="pg">SOUND</span> THURSDAY — ten playlists, one flagship</a>
+  <a href="/listening-rooms/"><span class="pg">SOUND</span> Listening Rooms — four playlists, 160 pins</a>
+</nav>
+
+<!-- ================= FEATURE ================= -->
+<section id="migration">
+  <div class="sheet">
+    <div class="stamp" style="top:40px; right:30px;">OBSERVED · NOT SCORED · Nº 017</div>
+    <span class="kicker">Cover story · The almanac, Vol. II</span>
+    <h2>The Snowbirds<br>Land In <em>November</em></h2>
+    <p class="standfirst">Every November the courts fill with visitors, and every November the league pretends not to notice. This month the desk stopped pretending, borrowed a pair of binoculars, and went birding at the kitchen line. The field notes follow. Nobody was scored. Everybody was seen.</p>
+    <p class="byline">Words: The Squeeze Press Desk · Field notes from the bench, court 3, binoculars lent</p>
+
+    <div class="feature-cols">
+      <p>The first sighting was a matched pair, mid-morning, Tuesday. Two retirees from a Minneapolis suburb they named without being asked, paddles identical, visors identical, a shared cooler between them like a nest. They asked, very politely, whether court 3 was open. It was not. They played it anyway, by the ancient rite of standing near it looking pleasant, and they won four straight games without once raising their voices above the level of a bird call. The desk wrote it down: <em>Gemini borealis</em>, seasonal, pairs for life, unbeatable before noon.</p>
+      <p>By Thursday the migration was general. A Scottsdale visitor in arm sleeves said the word "erne" out loud, unprompted, to no one. A college sophomore, home early for the holiday, played four games of pure athletic panic with no soft game whatsoever and vanished by Sunday, as the species does. A woman nobody knew borrowed a paddle from the lost-and-found and won the first game — a Loaner, the rarest common bird in the county, sighted again, confirmed again, understood never.</p>
+      <div class="pull">SHE DOESN'T KEEP SCORE. <em>SHE KEEPS A LIST.</em></div>
+      <p>Here is what the binoculars taught the desk: the league is not a ladder. The ladder is on page 23 and it is real and she signs it. But the league — the actual thing that happens on the actual courts between November and March — is a habitat. Species pass through it. Some nest. Some are vagrants, seen once, disputed forever. The naturalist doesn't rank the birds; she counts them, dates the first sighting, and notes the field marks so the next woman on the bench can tell a Poaching Heron from a Lob Hawk at forty feet in the fog.</p>
+      <p>So this issue's instrument is a checklist. Twelve species, common to vagrant, with field marks and calls. Log a sighting when you see one; the list remembers what she saw, when, and how often. Print it. Tape it to the thermos. And if you ever, truly, see the Tour Bus — a 5.75, rumored, one disputed sighting in 2024 — do not approach. Write it down. Let the record fight about it later.</p>
+    </div>
+
+    <div style="margin-top:44px;">
+      <div class="hotm">
+        <div class="hotm-art field" role="img" aria-label="Riso illustration: a naturalist's plate — a pickleball drawn like a bird's egg on a field of teal, with acid checkmarks.">
+          <span>ILLO: 2-COLOR RISO, NOON PLATE</span>
+        </div>
+        <div class="hotm-copy">
+          <span class="kicker">HER OF THE FIELD</span>
+          <h3>The Lister</h3>
+          <p style="font-size:15px;">Has kept the court 3 life list in a waterproof notebook since 2019. Forty-one species and counting, one confirmed Sweeper, one disputed Tour Bus. Lends the binoculars but never the notebook. Has never, by her own admission, won a tournament, and has never once gone home without a sighting. The desk considers this the correct ratio.</p>
+          <div class="statline">
+            <div><b>41</b><small>Species, since 2019</small></div>
+            <div><b>1</b><small>Tour Bus, disputed</small></div>
+            <div><b>0</b><small>Photos. Binoculars only.</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE LIFE LIST ================= -->
+<section id="lifelist" class="band">
+  <div class="sheet">
+    <span class="kicker">The almanac insert · Instrument Nº 2 · Her list, her browser</span>
+    <h2>The Life<br><em>List</em></h2>
+    <p class="standfirst">Twelve species of the Tuesday league, common to vagrant, with field marks and calls. Log a sighting when she sees one. The list keeps count, dates the first, and prints a plate for the thermos.</p>
+
+    <div class="shell">
+      <div class="shell-head">
+        <h3>The Life List · Court 3 Checklist</h3>
+        <span class="tm">ISSUE Nº 017 INSERT · TWELVE SPECIES · SAVED IN HER BROWSER, NOWHERE ELSE</span>
+      </div>
+      <div class="shell-body">
+        <div class="tally" id="llTally">
+          <div><b id="llSeen">0</b><small>Species seen, of 12</small></div>
+          <div><b id="llCount">0</b><small>Sightings logged</small></div>
+          <div><b id="llRare">—</b><small>Rarest on the list</small></div>
+          <div><b id="llFirst">—</b><small>First entry</small></div>
+        </div>
+        <div class="species" id="llGrid"></div>
+        <div class="ll-bar">
+          <button class="btn" id="llPrint">Print the plate</button>
+          <a class="btn deepbtn" id="llSave" download="thas-her-life-list.png" hidden>Save the plate</a>
+          <button class="btn coral" id="llReset">Start a new notebook</button>
+        </div>
+        <div id="llPlateWrap" hidden style="margin-top:22px; display:flex; justify-content:center;">
+          <canvas id="llCv" width="630" height="840" aria-label="Her printed life-list plate: twelve species with checkmarks, counts and first-seen dates."></canvas>
+        </div>
+        <p class="pw-note">RARITY: COMMON · UNCOMMON · RARE · SEASONAL (NOV–MAR) · VAGRANT (SEEN ONCE, DISPUTED FOREVER) · A SIGHTING IS A SIGHTING EVEN IF SHE BEAT YOU · THE SIX BANGERS OF Nº 002 ARE IN HERE UNDER THEIR PROPER LATIN</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOUND DEPARTMENT ================= -->
+<aside class="thursday-promo" aria-labelledby="thursday-promo-title">
+  <div class="sheet">
+    <div class="thursday-promo__panel">
+      <a class="thursday-promo__art" href="/thursday/" aria-label="Enter the ten THAS HER Thursday playlist rooms">
+        <img src="/images/thursday/lights-left-on.jpg" width="1024" height="1024" alt="Silver-haired woman in a red satin jacket crossing an empty night court beside an amplifier and coiled red cable." loading="lazy">
+        <span class="thursday-promo__label">Sound Department · Release 02</span>
+      </a>
+      <div class="thursday-promo__copy">
+        <span class="kicker">House ad · Thursday after dark</span>
+        <h2 id="thursday-promo-title">Ten rooms.<br><em>One light left on.</em></h2>
+        <p class="thursday-promo__lede">Post-punk fog, loading-dock guitars, sharp footnotes, skate panic, a museum getaway, and one last train singing everybody home.</p>
+        <p class="thursday-promo__edit"><strong>This Thursday:</strong> the opening stays, the turn holds, the quiet landing earns its place. Play Lights Left On in order once; save it only if the room brings you back.</p>
+        <div class="thursday-promo__actions">
+          <a class="btn pink" href="/thursday/">Enter all ten rooms →</a>
+          <a class="btn" href="/thursday/go/lights-left-on/home/" target="_blank" rel="noopener">Save Lights Left On ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<!-- ================= THE NATURALIST'S CODE ================= -->
+<section id="code">
+  <div class="sheet">
+    <div class="ball" style="top:30px; right:8%;" aria-hidden="true"></div>
+    <span class="kicker">The almanac · Standing orders for migration season</span>
+    <h2>The Naturalist's<br>Code</h2>
+    <p class="standfirst">Birding has rules, and so does the bench. The desk copied these off the inside cover of the Lister's notebook, with permission, in pencil.</p>
+
+    <div class="gear-grid">
+      <div class="box">
+        <h3>Field identification, at forty feet</h3>
+        <table>
+          <tr><th>Behavior</th><th>Field mark</th><th>Ruling</th></tr>
+          <tr><td>arrives in a pair, matching</td><td>identical visors, one cooler</td><td>Snowbirds; do not engage before noon; they are nicer and they will win</td></tr>
+          <tr><td>says "erne" to no one</td><td>arm sleeves in November</td><td>Scottsdale Sleeve; seasonal; let him say it, it costs nothing</td></tr>
+          <tr><td>no soft game, enormous energy</td><td>college hoodie, one week only</td><td>Thanksgiving Collegian; vagrant; feed, enjoy, release by Sunday</td></tr>
+          <tr><td>wins the first game on a borrowed paddle</td><td>provenance unknown</td><td>the Loaner; rare; the almanac has stopped trying</td></tr>
+          <tr><td>towel on a broom, 6:05</td><td>the only dry court in the South Bay</td><td>the Sweeper; confirmed Nº 016; leave the thermos where she can find it</td></tr>
+        </table>
+        <p class="verdict">Verdict: the league is a habitat, not a ladder. <em>Count, don't rank.</em></p>
+      </div>
+      <div class="box tealsh">
+        <h3>The code, inside cover, in pencil</h3>
+        <ul class="ritual">
+          <li><b>Observe, don't bang</b>You can't identify a species you're firing at. Slow down. Watch the third shot. The field marks are in the third shot.</li>
+          <li><b>Binoculars are lent, not given</b>Everything on the bench is communal — the thermos, the glasses, the towel-broom. The notebook is not. The notebook is hers.</li>
+          <li><b>A sighting is a sighting even if she beat you</b>Especially then. Losing to a rare bird is the best day the list will have all season. Date it.</li>
+          <li><b>Never approach the Tour Bus</b>If a 5.75 is on court 3, she is not there to be asked about her paddle. Write it down. Let the record argue.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= HOROSCOPES ================= -->
+<section id="horo">
+  <div class="sheet">
+    <span class="kicker">The stars · By paddle sign · November, migration</span>
+    <h2>Kitchen<br>Horoscopes</h2>
+    <p class="standfirst">The stars migrated south for the month and filed from a lawn chair in Hollyglen. Find her sign. Note her plumage.</p>
+    <div class="horo">
+      <div class="horo-card">
+        <div class="sign">The 13mm <small>FIRE SIGN</small></div>
+        <p>Plumage: loud. Call: "MINE." Cannot be birded because she cannot be still; every field guide describes her as "a blur, trending toward the net." The snowbirds find her charming and beat her, gently, before noon. <em>MIGRATION: NONE. SHE IS THE RESIDENT SPECIES.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The 16mm <small>EARTH SIGN</small></div>
+        <p>The Dinking Wren of the league — small movements, kitchen-line nester, impossible to flush. The Lister has forty-one species and still writes her down every single week, for the pleasure of it. <em>MIGRATION: THE SAME COURT, ALL YEAR. THAT'S THE POINT.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Elongated <small>AIR SIGN</small></div>
+        <p>Poaching Heron, obviously — long reach, arrives from nowhere, takes the middle and leaves the way it came. Disputes every sighting of herself on grounds that "nobody saw the poach coming, so nobody saw it." <em>MIGRATION: LATERAL, ACROSS THE CENTERLINE, WITHOUT NOTICE.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Loaner <small>CHAOS SIGN</small></div>
+        <p>Is on the list. Is also, by the Lister's count, three different entries under three different names, one of which is "?". Wins the first game every single time and has never been seen leaving. <em>MIGRATION: UNKNOWN. ARRIVAL: UNANNOUNCED. RARITY: TECHNICALLY COMMON, EMOTIONALLY RARE.</em></p>
+      </div>
+    </div>
+
+    <div class="windbar" id="windBar" hidden>
+      <span class="windbar-label">THE WIND REPORT · HOLLYGLEN · LIVE</span>
+      <span class="windbar-reading" id="windReading">—</span>
+      <span class="windbar-verdict" id="windVerdict">—</span>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= ADVICE DESK ================= -->
+<section id="advice">
+  <div class="sheet">
+    <span class="kicker">The advice desk · Lawn chair, binoculars</span>
+    <h2>Dear<br>Thas Her</h2>
+    <div class="letters">
+      <div class="box">
+        <p class="letter">“A snowbird couple from Minnesota has taken our Tuesday court. They are extremely nice. They bring a cooler. They win. How do I hate them?”<span class="signed">— DISPLACED, HOLLYGLEN</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> You don't, darling; you list them. <em>Gemini borealis</em>, seasonal, pairs for life, gone by March — and when they go, the court comes back and so does your Tuesday, improved by four months of losing to people who say "nice get" and mean it. Hatred is for rivals. These are migrants. Log the sighting, accept the cooler, and learn the third shot they keep hitting past you. That's not defeat. That's fieldwork.</p>
+      </div>
+      <div class="box coralsh">
+        <p class="letter">“I logged myself in the life list. As a Loaner. Because I borrowed a paddle once and won. Is that allowed, or is that fraud?”<span class="signed">— SELF-SIGHTED, EL SEGUNDO</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> It's the most honest entry on the list. Every naturalist secretly wants to be a species, and you had the field marks: borrowed paddle, unknown provenance, first game won. The only question is whether you were seen, and you were — by yourself, which is how every rating on page 23 works too. Self-sighting is the house style here. Date it, keep the paddle, and next Tuesday try to be seen by somebody else. That's the whole sport.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net" role="presentation"></div>
+
+<!-- ================= SLSAAS ================= -->
+<section id="slsaas">
+  <div class="sheet">
+    <span class="kicker">The service desk</span>
+    <h2>Self Level Setting<br>As A Service</h2>
+    <p class="standfirst">The reader service continues, in the field. DUPR is a number somebody's algorithm gives you; this is a number she gives herself — signed with her own key, filed to the global ladder. The life list counts; the ladder remembers. Neither one ranks.</p>
+
+    <div class="service-shell">
+      <div class="service-head">
+        <h3>SLSaaS™ · Rate Herself</h3>
+        <span class="tm">A THAS HER READER SERVICE · MAINNET · STILL FREE · THE LADDER REMEMBERS</span>
+      </div>
+      <div class="service-body">
+        <div>
+          <div class="step"><span class="n">1</span><span>Connect her Tezos wallet (Kukai, Temple, Umami — pick her poison).</span></div>
+          <div class="step"><span class="n">2</span><span>Slide to the level she is <em>this week</em>. Quarter points are a right, not a privilege.</span></div>
+          <div class="step"><span class="n">3</span><span>Sign the attestation. It files to THE LADDER — the global roster. No tez leaves the building.</span></div>
+
+          <div class="lvl-row">
+            <span class="lvl-label">Her declared level</span>
+            <div class="lvl-readout" id="lvlReadout">4.25</div>
+            <input type="range" id="lvlSlider" min="2" max="5.75" step="0.25" value="4.25" aria-label="Self-declared pickleball level">
+            <div class="lvl-scale"><span>2.0 JUST HAPPY TO BE HERE</span><span>3.5 KITCHEN CURIOUS</span><span>5.75 TOUR BUS</span></div>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" id="btnConnect">Connect wallet</button>
+            <button class="btn coral" id="btnSign" disabled>Sign her level</button>
+            <button class="btn" id="btnDisconnect" hidden>Disconnect</button>
+          </div>
+          <div class="wallet-line" id="walletLine"><span class="dot">●</span> NOT CONNECTED — THE DESK AWAITS HER KEY</div>
+        </div>
+
+        <div>
+          <div class="rating-card" id="ratingCard">
+            <div class="rc-empty" style="flex:1;">Her rating card prints here after the signature dries.</div>
+          </div>
+          <div class="ladder" id="ladder" hidden>
+            <h4 id="ladderTitle">The ladder</h4>
+            <ol id="ladderList"></ol>
+          </div>
+          <p class="fineprint">
+            SLSaaS v0.2: signed attestations file to THE LADDER — the global roster at this newsstand's wire desk (/api/ladder). Signatures are real, portable, and verifiable against her public key. On-chain is the next rung. Not affiliated with DUPR, USA Pickleball, the National Weather Service, or reality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THAS HER</div>
+      <p style="margin-top:10px;">ISSUE Nº 017 · THE FIELD NOTES ISSUE · THE NOON PLATE · THE ALMANAC TRILOGY, VOL. II · EL SEGUNDO, CA</p>
+    </div>
+    <p>
+      <a href="/tools/">THE PRO SHOP — EVERY TOOL FROM EVERY ISSUE →</a><br>
+      <a href="/thursday/">THURSDAY — TEN PLAYLISTS, ONE FLAGSHIP →</a><br>
+      <a href="/listening-rooms/">LISTENING ROOMS — FOUR PLAYLISTS, FOUR FORTY-PIN BOARDS →</a><br>
+      THE ALMANAC: <a href="/issue-016/">016 THE MORNING</a> · 017 FIELD NOTES (IN HAND) — THE PARTY: <a href="/issue-013/">013</a> · <a href="/issue-014/">014</a> · <a href="/issue-015/">015</a> — THE ODE: <a href="/issue-010/">010</a> · <a href="/issue-011/">011</a> · <a href="/issue-012/">012</a> — EARLIER: <a href="/issue-009/">009</a> · <a href="/issue-008/">008</a> · <a href="/issue-007/">007</a> · <a href="/issue-006/">006</a> · <a href="/issue-005/">005</a> · <a href="/issue-004/">004</a> · <a href="/issue-003/">003</a> · <a href="/issue-002/">002</a> · <a href="/issue-001/">001</a><br>
+      SUBSCRIPTIONS: SHOW UP AT THE KITCHEN LINE. THE BINOCULARS ARE LENT; THE NOTEBOOK IS HERS.<br>
+      COMPLAINTS: TELL IT TO THE LISTER. SHE'LL WRITE IT DOWN.<br>
+      MASTHEAD IN ANTON, NO GLOW · NEXT MONTH: GOLDEN HOUR. THE SUNDIAL. THE SHORTEST DAY OF THE YEAR.<br>
+      SHE DOESN'T KEEP SCORE. SHE KEEPS A LIST. THAS HER.
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@airgap/beacon-sdk@4.5.1/dist/walletbeacon.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var slider = document.getElementById("lvlSlider");
+  var readout = document.getElementById("lvlReadout");
+  var btnConnect = document.getElementById("btnConnect");
+  var btnSign = document.getElementById("btnSign");
+  var btnDisconnect = document.getElementById("btnDisconnect");
+  var walletLine = document.getElementById("walletLine");
+  var ratingCard = document.getElementById("ratingCard");
+  var ladder = document.getElementById("ladder");
+  var ladderList = document.getElementById("ladderList");
+
+  var STORE_KEY = "thasher-slsaas-v1";
+  var client = null, account = null, publicKey = null;
+  var ladderTitle = document.getElementById("ladderTitle");
+
+  function fmtLevel(v){ return Number(v).toFixed(2); }
+  slider.addEventListener("input", function(){ readout.textContent = fmtLevel(slider.value); });
+  readout.textContent = fmtLevel(slider.value);
+
+  function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
+  function setWalletLine(html){ walletLine.innerHTML = html; }
+
+  function loadLog(){ try { return JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); } catch(e){ return []; } }
+  function saveLog(log){ localStorage.setItem(STORE_KEY, JSON.stringify(log)); }
+
+  function renderLadderList(entries, title){
+    if (!entries.length){ ladder.hidden = true; return; }
+    ladder.hidden = false; ladderTitle.textContent = title; ladderList.innerHTML = "";
+    entries.slice(0, 10).forEach(function(e){
+      var li = document.createElement("li");
+      var left = document.createElement("span"); left.textContent = shortAddr(e.address) + " · " + String(e.date).slice(0,10);
+      var right = document.createElement("span"); right.className = "lv"; right.textContent = fmtLevel(e.level);
+      li.appendChild(left); li.appendChild(right); ladderList.appendChild(li);
+    });
+  }
+  function renderLadder(){ renderLadderList(loadLog().slice().reverse(), "The ladder — this newsstand (local)"); }
+  function loadGlobalLadder(){
+    fetch("/api/ladder").then(function(r){ if (!r.ok) throw new Error("wire down"); return r.json(); })
+      .then(function(d){ if (d.ladder && d.ladder.length){ renderLadderList(d.ladder, "The ladder — global, signed (" + d.count + " filed)"); } else { renderLadder(); } })
+      .catch(renderLadder);
+  }
+  function fileToGlobalLadder(entry){ return fetch("/api/ladder", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(entry) }).then(function(r){ return r.json(); }); }
+
+  function renderCard(e){
+    ratingCard.innerHTML = "";
+    var mast = document.createElement("div"); mast.className = "rc-mast"; mast.textContent = "THAS HER · RATING CARD";
+    var lvl = document.createElement("div"); lvl.className = "rc-lvl"; lvl.textContent = fmtLevel(e.level);
+    var meta = document.createElement("div"); meta.className = "rc-meta";
+    meta.innerHTML = "SELF-RATED &amp; SIGNED<br>" + e.address + "<br>" + e.date + "<br><span class='rc-sig'>SIG " + e.signature.slice(0, 24) + "…</span>";
+    ratingCard.appendChild(mast); ratingCard.appendChild(lvl); ratingCard.appendChild(meta);
+  }
+
+  function setConnectedUI(){ btnConnect.hidden = true; btnDisconnect.hidden = false; btnSign.disabled = false; walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> CONNECTED — " + account; }
+  function setDisconnectedUI(){ btnConnect.hidden = false; btnDisconnect.hidden = true; btnSign.disabled = true; setWalletLine("<span class='dot'>●</span> NOT CONNECTED — THE DESK AWAITS HER KEY"); }
+
+  function hexEncode(s){ var b = new TextEncoder().encode(s), o = ""; for (var i=0;i<b.length;i++) o += b[i].toString(16).padStart(2,"0"); return o; }
+  function michelinePayload(msg){ var b = hexEncode(msg); var len = (b.length/2).toString(16).padStart(8,"0"); return "05" + "01" + len + b; }
+
+  function getClient(){
+    if (!window.beacon){ setWalletLine("<span class='dot'>●</span> BEACON SDK DIDN'T LOAD — CHECK THE WIRE (CDN) AND REFRESH"); return null; }
+    if (!client){ client = new beacon.DAppClient({ name: "THAS HER", network: { type: beacon.NetworkType.MAINNET }, featuredWallets: ["kukai","temple","umami"] }); }
+    return client;
+  }
+
+  btnConnect.addEventListener("click", function(){
+    var c = getClient(); if (!c) return;
+    setWalletLine("<span class='dot'>●</span> OPENING THE WALLET MODAL…");
+    c.requestPermissions().then(function(perm){
+      account = perm.address || (perm.accountInfo && perm.accountInfo.address);
+      publicKey = perm.publicKey || (perm.accountInfo && perm.accountInfo.publicKey) || null;
+      setConnectedUI();
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SHE DECLINED. RESPECT.")); });
+  });
+
+  btnDisconnect.addEventListener("click", function(){ var c = getClient(); if (!c) return; c.clearActiveAccount().then(function(){ account = null; setDisconnectedUI(); }); });
+
+  btnSign.addEventListener("click", function(){
+    var c = getClient(); if (!c || !account) return;
+    var level = fmtLevel(slider.value);
+    var now = new Date().toISOString();
+    var msg = "Tezos Signed Message: thasher.press " + now + " I set her level: " + level + ". THAS HER.";
+    setWalletLine("<span class='dot'>●</span> SIGNATURE PENDING — CHECK HER WALLET…");
+    c.requestSignPayload({ signingType: beacon.SigningType.MICHELINE, payload: michelinePayload(msg) }).then(function(res){
+      var entry = { address: account, level: level, date: now, message: msg, signature: res.signature, publicKey: publicKey };
+      var log = loadLog(); log.push(entry); saveLog(log);
+      renderCard(entry);
+      walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED — " + shortAddr(account) + " IS A " + level + ". THAS HER.";
+      fileToGlobalLadder(entry).then(function(d){
+        if (d && d.ok){ walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED TO THE GLOBAL LADDER (Nº " + d.count + ") — " + shortAddr(account) + " IS A " + level + ". THAS HER."; }
+        loadGlobalLadder();
+      }).catch(loadGlobalLadder);
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SIGNATURE DECLINED — HER PREROGATIVE.")); });
+  });
+
+  (function init(){
+    var log = loadLog(); if (log.length) renderCard(log[log.length - 1]);
+    loadGlobalLadder();
+    var c = getClient(); if (!c) return;
+    c.getActiveAccount().then(function(active){ if (active && active.address){ account = active.address; publicKey = active.publicKey || null; setConnectedUI(); } }).catch(function(){});
+  })();
+
+  // THE WIND REPORT — Hollyglen, live off the open-meteo wire
+  (function wind(){
+    var bar = document.getElementById("windBar"), reading = document.getElementById("windReading"), verdict = document.getElementById("windVerdict");
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=33.9164&longitude=-118.3526&current=wind_speed_10m,wind_gusts_10m&wind_speed_unit=mph&timezone=America%2FLos_Angeles")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var w = d && d.current && d.current.wind_speed_10m, g = d && d.current && d.current.wind_gusts_10m;
+        if (typeof w !== "number") return;
+        reading.textContent = Math.round(w) + " MPH" + (typeof g === "number" ? " · GUSTS " + Math.round(g) : "");
+        verdict.textContent = w < 8 ? "LOB FREELY" : w < 14 ? "LOB AT HER OWN RISK" : "THE WIND IS A BANGER — RESET AND LIVE";
+        bar.hidden = false;
+      }).catch(function(){});
+  })();
+
+  /* ============ THE LIFE LIST — almanac instrument Nº 2 ============ */
+  (function lifeList(){
+    var TEAL="#5F9EAE", DEEP="#33646F", ACID="#DCCE52", CORAL="#D94F38", PAPER="#F2E8D0", INK="#1C1B17", PINK="#D96A8A";
+    var KEY = "thasher-lifelist-v1";
+    var RANK = { "COMMON":0, "UNCOMMON":1, "SEASONAL":2, "RARE":3, "VAGRANT":4 };
+    var SPECIES = [
+      { id:"banger",   name:"The Common Banger",        latin:"Percussor vulgaris",   rarity:"COMMON",   marks:"Paddle held like a hammer. Ball departs with a sound. Never dinks; regards the kitchen as a rumor.", call:"“MINE.”" },
+      { id:"lobhawk",  name:"The Lob Hawk",             latin:"Parabola aerialis",    rarity:"COMMON",   marks:"Hovers at the baseline. Sends everything into the sun, then apologizes to the sun.", call:"“Sorry — up!”" },
+      { id:"wren",     name:"The Dinking Wren",         latin:"Molliter minimus",     rarity:"COMMON",   marks:"Tiny movements. Nests at the kitchen line. Cannot be flushed, hurried, or reasoned with.", call:"(none; she's concentrating)" },
+      { id:"metro",    name:"The Metronome",            latin:"Tempus firmum",        rarity:"COMMON",   marks:"One speed, all season. Still wearing the wristbands from the prom (Nº 015).", call:"“Same pace. Same pace.”" },
+      { id:"heron",    name:"The Poaching Heron",       latin:"Ardea furtiva",        rarity:"UNCOMMON", marks:"Long reach. Arrives from nowhere, takes the middle, leaves the way it came.", call:"“I had it.”" },
+      { id:"judge",    name:"The Line Judge",           latin:"Oculus certus",        rarity:"UNCOMMON", marks:"Calls lines on other courts. Was not asked. Is, annoyingly, right.", call:"“That was out. On four.”" },
+      { id:"snowbird", name:"The Minnesota Snowbird",   latin:"Gemini borealis",      rarity:"SEASONAL", marks:"Arrives in a matched pair, Nov–Mar. Identical visors, one cooler. Extremely polite. Wins.", call:"“Nice get!” (sincere)" },
+      { id:"sleeve",   name:"The Scottsdale Sleeve",    latin:"Bracchium desertorum", rarity:"SEASONAL", marks:"Arm sleeves in November. Tour-pro adjacent. Uses the word “erne” unprompted.", call:"“Erne.”" },
+      { id:"sweeper",  name:"The Sweeper",              latin:"Matutina scopa",       rarity:"RARE",     marks:"Dawn only. Towel on a broom, 6:05, court 3. Confirmed in Nº 016. Leave the thermos where she can find it.", call:"(the squeak of the towel)" },
+      { id:"loaner",   name:"The Loaner",               latin:"Anonyma fortunata",    rarity:"RARE",     marks:"Borrowed paddle, unknown provenance. Wins the first game. Never seen leaving. The almanac has stopped trying.", call:"“Is this anyone's?”" },
+      { id:"collegian",name:"The Thanksgiving Collegian",latin:"Juvenis reversus",    rarity:"VAGRANT",  marks:"Home for one week. Enormous energy, no soft game whatsoever. Gone by Sunday, as the species does.", call:"“Let's GO.”" },
+      { id:"tourbus",  name:"The Tour Bus",             latin:"Autobus quintus",      rarity:"VAGRANT",  marks:"A 5.75. Rumored. One disputed sighting, 2024. Do not approach. Write it down; let the record argue.", call:"(unknown; nobody got close)" }
+    ];
+    var grid = document.getElementById("llGrid"), seenEl = document.getElementById("llSeen"), countEl = document.getElementById("llCount"), rareEl = document.getElementById("llRare"), firstEl = document.getElementById("llFirst");
+    var cv = document.getElementById("llCv"), ctx = cv.getContext("2d"), wrap = document.getElementById("llPlateWrap"), saveBtn = document.getElementById("llSave");
+    var W = 630, H = 840;
+
+    function load(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e){ return {}; } }
+    function save(book){ try { localStorage.setItem(KEY, JSON.stringify(book)); } catch(e){} }
+    function today(){ return new Date().toISOString().slice(0,10); }
+    function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+
+    function render(){
+      var book = load(), seen = 0, total = 0, rarest = null, first = null;
+      grid.innerHTML = "";
+      SPECIES.forEach(function(sp){
+        var e = book[sp.id];
+        if (e && e.n > 0){
+          seen++; total += e.n;
+          if (!rarest || RANK[sp.rarity] > RANK[rarest.rarity]) rarest = sp;
+          if (!first || e.first < first) first = e.first;
+        }
+        var card = document.createElement("div"); card.className = "sp" + (e && e.n ? " seen" : "");
+        card.innerHTML =
+          '<div class="sp-head"><span class="sp-rarity r-' + sp.rarity.toLowerCase() + '">' + sp.rarity + '</span><span class="sp-tick" aria-hidden="true">' + (e && e.n ? "✓" : "") + '</span></div>' +
+          '<h4>' + esc(sp.name) + '</h4><div class="sp-latin">' + esc(sp.latin) + '</div>' +
+          '<p>' + esc(sp.marks) + '</p><div class="sp-call">CALL: ' + esc(sp.call) + '</div>' +
+          '<div class="sp-foot"><span class="sp-log">' + (e && e.n ? (e.n + (e.n === 1 ? " sighting · first " : " sightings · first ") + e.first) : "not yet sighted") + '</span>' +
+          '<button class="btn small" data-id="' + sp.id + '">Log a sighting</button></div>';
+        grid.appendChild(card);
+      });
+      seenEl.textContent = String(seen); countEl.textContent = String(total);
+      rareEl.textContent = rarest ? rarest.name.replace(/^The /, "") : "—";
+      firstEl.textContent = first || "—";
+    }
+
+    grid.addEventListener("click", function(ev){
+      var b = ev.target.closest("button[data-id]"); if (!b) return;
+      var book = load(), id = b.getAttribute("data-id");
+      var e = book[id] || { n:0, first: today() };
+      e.n += 1; e.last = today(); if (!e.first) e.first = today();
+      book[id] = e; save(book); render();
+    });
+
+    document.getElementById("llReset").addEventListener("click", function(){
+      if (!confirm("Start a new notebook? The old list stays in your memory, not your browser.")) return;
+      save({}); wrap.hidden = true; saveBtn.hidden = true; render();
+    });
+
+    function plate(){
+      var book = load();
+      ctx.clearRect(0,0,W,H);
+      ctx.fillStyle = PAPER; ctx.fillRect(0,0,W,H);
+      // teal field, noon plate
+      ctx.fillStyle = TEAL; ctx.fillRect(0,0,W,150);
+      ctx.fillStyle = INK; ctx.fillRect(0,150,W,4);
+      ctx.fillStyle = ACID; ctx.font = "54px Anton, Impact, sans-serif"; ctx.textAlign = "left";
+      ctx.fillText("THE LIFE LIST", 30, 78);
+      ctx.fillStyle = PAPER; ctx.font = "700 12px Menlo, monospace";
+      ctx.fillText("COURT 3 · HOLLYGLEN · THAS HER Nº 017 · " + today(), 30, 108);
+      ctx.fillText("A SIGHTING IS A SIGHTING EVEN IF SHE BEAT YOU", 30, 128);
+      // egg
+      ctx.beginPath(); ctx.fillStyle = ACID; ctx.ellipse(560, 76, 34, 42, 0, 0, 7); ctx.fill();
+      ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = INK; [[548,62],[572,58],[556,86],[576,84],[542,88]].forEach(function(p){ ctx.beginPath(); ctx.arc(p[0],p[1],4,0,7); ctx.fill(); });
+      // rows
+      var y = 196, seen = 0, total = 0;
+      SPECIES.forEach(function(sp){
+        var e = book[sp.id], got = e && e.n > 0;
+        if (got){ seen++; total += e.n; }
+        ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(30, y-20, 26, 26);
+        if (got){ ctx.strokeStyle = CORAL; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(35, y-8); ctx.lineTo(42, y+1); ctx.lineTo(54, y-17); ctx.stroke(); }
+        ctx.fillStyle = INK; ctx.font = "22px Anton, Impact, sans-serif"; ctx.fillText(sp.name.toUpperCase(), 72, y);
+        ctx.fillStyle = DEEP; ctx.font = "italic 13px Georgia, serif"; ctx.fillText(sp.latin, 72, y+18);
+        ctx.textAlign = "right"; ctx.font = "700 11px Menlo, monospace";
+        ctx.fillStyle = got ? CORAL : DEEP;
+        ctx.fillText(got ? (e.n + "× · FIRST " + e.first) : sp.rarity, W-30, y);
+        ctx.textAlign = "left";
+        ctx.strokeStyle = "rgba(51,100,111,.35)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(30, y+30); ctx.lineTo(W-30, y+30); ctx.stroke();
+        y += 48;
+      });
+      // totals
+      ctx.fillStyle = INK; ctx.fillRect(30, H-70, W-60, 44);
+      ctx.fillStyle = ACID; ctx.font = "700 12px Menlo, monospace"; ctx.textAlign = "center";
+      ctx.fillText(seen + " OF 12 SPECIES · " + total + " SIGHTINGS · COUNT, DON'T RANK · THAS HER", W/2, H-43);
+      ctx.textAlign = "left";
+      // grain
+      ctx.globalAlpha = .05; ctx.fillStyle = INK;
+      for (var i=0;i<5000;i++){ ctx.fillRect(Math.random()*W, Math.random()*H, 1.4, 1.4); }
+      ctx.globalAlpha = 1;
+    }
+
+    document.getElementById("llPrint").addEventListener("click", function(){
+      wrap.hidden = false; plate();
+      saveBtn.href = cv.toDataURL("image/png"); saveBtn.hidden = false;
+      wrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    render();
+  })();
+})();
+</script>
+</body>
+</html>

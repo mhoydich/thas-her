@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listening Rooms — THAS HER</title>
+<meta name="description" content="Four THAS HER listening rooms for the hours around play: Open Play, Kitchen Fire, Third Game Deuce, and Prom Night at the Rec Center. Four playlists, four forty-pin visual boards, and the equipment table.">
+<meta property="og:title" content="THAS HER — Listening Rooms">
+<meta property="og:description" content="Four soundtracks. Four forty-pin visual boards. One very good municipal clubhouse.">
+<meta property="og:url" content="https://thasher.xyz/listening-rooms/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/images/listening-rooms/open-play.webp">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/listening-rooms/">
+<meta name="theme-color" content="#315f69">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5f9eae;
+    --deep:#315f69;
+    --acid:#dce552;
+    --coral:#db583d;
+    --paper:#f3e7cf;
+    --pink:#d96889;
+    --ink:#1c1b17;
+    --blue:#3f65a7;
+    --mono:"Departure Mono",ui-monospace,Menlo,"Courier New",monospace;
+    --serif:"Bodoni Moda",Georgia,serif;
+    --display:"Anton","Arial Narrow",Impact,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;background:var(--ink)}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--serif);
+    font-size:17px;
+    line-height:1.5;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:100;
+    pointer-events:none;
+    opacity:.28;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.24'/%3E%3C/svg%3E");
+  }
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  button,a{touch-action:manipulation}
+  .sheet{width:min(1180px,calc(100% - 36px));margin:0 auto}
+  .mono{
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+  }
+  .topline{
+    background:var(--ink);
+    color:var(--paper);
+    border-bottom:3px solid var(--acid);
+  }
+  .topline .sheet{
+    min-height:46px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+  }
+  .topline a{text-decoration:none}
+  .topline a:hover{color:var(--acid)}
+  header{
+    position:relative;
+    padding:32px 0 54px;
+    color:var(--paper);
+    background:
+      radial-gradient(circle at 84% 20%,var(--acid) 0 62px,transparent 63px),
+      linear-gradient(135deg,var(--teal),var(--deep) 58%,var(--blue));
+    border-bottom:5px solid var(--ink);
+    overflow:hidden;
+  }
+  header::after{
+    content:"";
+    position:absolute;
+    left:-4vw;
+    right:-4vw;
+    bottom:22px;
+    height:48px;
+    border-top:3px solid var(--pink);
+    border-bottom:3px solid var(--pink);
+    transform:rotate(-1.5deg);
+    background:
+      repeating-linear-gradient(63deg,transparent 0 11px,rgba(217,104,137,.65) 11px 12.5px),
+      repeating-linear-gradient(-63deg,transparent 0 11px,rgba(217,104,137,.65) 11px 12.5px);
+  }
+  .eyebrow{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    color:var(--acid);
+    position:relative;
+    z-index:2;
+  }
+  .mast{
+    position:relative;
+    z-index:2;
+    margin-top:18px;
+    font-family:var(--display);
+    font-size:clamp(92px,20vw,232px);
+    letter-spacing:-.025em;
+    line-height:.78;
+    color:var(--acid);
+    text-transform:uppercase;
+    text-shadow:6px 5px 0 var(--ink);
+    white-space:nowrap;
+  }
+  .hero-copy{
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);
+    align-items:end;
+    gap:36px;
+    margin-top:44px;
+  }
+  h1{
+    font-family:var(--display);
+    font-size:clamp(50px,8vw,100px);
+    line-height:.88;
+    text-transform:uppercase;
+    text-shadow:4px 3px 0 var(--ink);
+  }
+  h1 em{font-style:normal;color:var(--acid)}
+  .standfirst{
+    font-size:clamp(19px,2.3vw,26px);
+    line-height:1.32;
+    font-style:italic;
+  }
+  .door-nav{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    background:var(--ink);
+    border-bottom:4px solid var(--ink);
+  }
+  .door-nav a{
+    color:var(--paper);
+    padding:16px 18px;
+    font-family:var(--display);
+    text-transform:uppercase;
+    text-decoration:none;
+    letter-spacing:.02em;
+    border-right:2px solid var(--deep);
+  }
+  .door-nav a:last-child{border-right:0}
+  .door-nav a:hover{color:var(--ink);background:var(--acid)}
+  .room{
+    --room-bg:var(--paper);
+    --room-accent:var(--coral);
+    padding:72px 0;
+    background:var(--room-bg);
+    border-bottom:5px solid var(--ink);
+  }
+  .room:nth-of-type(even){--room-bg:#dcebdc}
+  .room-grid{
+    display:grid;
+    grid-template-columns:minmax(280px,.8fr) minmax(0,1.2fr);
+    gap:clamp(30px,6vw,72px);
+    align-items:start;
+  }
+  .cover-wrap{position:sticky;top:20px}
+  .cover{
+    border:4px solid var(--ink);
+    box-shadow:12px 12px 0 var(--room-accent);
+    aspect-ratio:1;
+    width:100%;
+    object-fit:cover;
+  }
+  .catalog{
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    margin:18px 0 0;
+  }
+  .room-no{
+    font-family:var(--display);
+    font-size:clamp(72px,10vw,130px);
+    line-height:.72;
+    color:var(--room-accent);
+    text-shadow:3px 3px 0 var(--ink);
+  }
+  .kicker{
+    display:inline-block;
+    padding:5px 9px;
+    background:var(--ink);
+    color:var(--acid);
+    font-family:var(--mono);
+    font-size:10px;
+    letter-spacing:.17em;
+    text-transform:uppercase;
+    margin-bottom:15px;
+  }
+  h2{
+    font-family:var(--display);
+    font-size:clamp(48px,7vw,86px);
+    line-height:.9;
+    text-transform:uppercase;
+    margin-bottom:18px;
+  }
+  .premise{
+    max-width:34em;
+    font-size:clamp(20px,2.3vw,27px);
+    font-style:italic;
+    line-height:1.32;
+    margin-bottom:24px;
+  }
+  .movement{
+    border-left:6px solid var(--room-accent);
+    padding:5px 0 5px 20px;
+    margin:22px 0 28px;
+    max-width:42em;
+  }
+  .movement b{
+    display:block;
+    font-family:var(--mono);
+    font-size:10px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    margin-bottom:6px;
+  }
+  .spotify{
+    width:100%;
+    height:152px;
+    border:0;
+    border-radius:0;
+    background:var(--ink);
+    margin-bottom:22px;
+  }
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    min-height:46px;
+    padding:10px 16px;
+    border:3px solid var(--ink);
+    box-shadow:5px 5px 0 var(--ink);
+    background:var(--acid);
+    color:var(--ink);
+    text-decoration:none;
+    font-family:var(--display);
+    text-transform:uppercase;
+    letter-spacing:.03em;
+  }
+  .btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+  .btn.board{background:var(--room-accent);color:var(--paper)}
+  .board-note{
+    border:3px solid var(--ink);
+    padding:20px;
+    background:rgba(255,255,255,.45);
+    box-shadow:8px 8px 0 var(--ink);
+  }
+  .board-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:16px;
+  }
+  .board-head h3{
+    font-family:var(--display);
+    font-size:24px;
+    text-transform:uppercase;
+  }
+  .pin-meter{
+    display:grid;
+    grid-template-columns:repeat(10,1fr);
+    gap:4px;
+    margin:16px 0;
+  }
+  .pin-meter span{
+    display:block;
+    aspect-ratio:1;
+    min-width:6px;
+    background:var(--room-accent);
+    border:1px solid var(--ink);
+  }
+  .chapters{
+    display:flex;
+    flex-wrap:wrap;
+    gap:7px;
+    list-style:none;
+  }
+  .chapters li{
+    padding:6px 8px;
+    background:var(--ink);
+    color:var(--paper);
+    font-family:var(--mono);
+    font-size:9px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+  }
+  #open-play{--room-accent:#dc623e}
+  #kitchen-fire{--room-accent:#355da0;--room-bg:#efdace}
+  #third-game{--room-accent:#715b9b;--room-bg:#cae1de}
+  #prom-night{--room-accent:#d75e86;--room-bg:#d8d9ee}
+  .recommend{
+    padding:78px 0;
+    background:var(--acid);
+    border-bottom:5px solid var(--ink);
+  }
+  .recommend h2{max-width:9em}
+  .rec-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:16px;
+    margin-top:34px;
+  }
+  .rec{
+    min-height:220px;
+    padding:20px;
+    border:3px solid var(--ink);
+    background:var(--paper);
+    box-shadow:7px 7px 0 var(--ink);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+  }
+  .rec:nth-child(3n+1){background:#d7e4dc}
+  .rec:nth-child(3n+2){background:#eecfc3}
+  .rec h3{
+    font-family:var(--display);
+    font-size:25px;
+    line-height:1;
+    text-transform:uppercase;
+    margin:10px 0 14px;
+  }
+  .rec .tag{
+    font-family:var(--mono);
+    font-size:9px;
+    letter-spacing:.13em;
+    text-transform:uppercase;
+    color:var(--coral);
+  }
+  .rec p{font-size:15px}
+  .desk{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    border-bottom:5px solid var(--ink);
+  }
+  .desk > div{padding:56px clamp(24px,5vw,68px)}
+  .desk .left{background:var(--coral);color:var(--paper)}
+  .desk .right{background:var(--teal)}
+  .desk h2{font-size:clamp(42px,6vw,74px)}
+  .desk p{max-width:30em}
+  footer{
+    padding:42px 0;
+    background:var(--ink);
+    color:var(--paper);
+  }
+  footer .sheet{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  .fmast{
+    font-family:var(--display);
+    font-size:52px;
+    color:var(--acid);
+    line-height:.9;
+  }
+  footer a:hover{color:var(--acid)}
+  @media(max-width:800px){
+    .hero-copy,.room-grid,.desk,footer .sheet{grid-template-columns:1fr}
+    .door-nav{grid-template-columns:1fr 1fr}
+    .door-nav a:nth-child(2){border-right:0}
+    .room-grid{gap:32px}
+    .cover-wrap{position:relative;top:auto}
+    .rec-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:520px){
+    .sheet{width:min(100% - 24px,1180px)}
+    .topline .sheet{align-items:flex-start;flex-direction:column;padding:10px 0}
+    .eyebrow{flex-direction:column;gap:5px}
+    .mast{font-size:29vw}
+    .door-nav{grid-template-columns:1fr}
+    .door-nav a{border-right:0;border-bottom:2px solid var(--deep)}
+    .room{padding:50px 0}
+    .rec-grid{grid-template-columns:1fr}
+    .pin-meter{gap:3px}
+    .spotify{height:152px}
+  }
+</style>
+</head>
+<body>
+<div class="topline">
+  <div class="sheet mono">
+    <a href="/">← Current issue: The Prom Issue</a>
+    <a href="/thursday/">New: THURSDAY · Ten rooms after dark →</a>
+    <a href="/tools/">The Pro Shop →</a>
+  </div>
+</div>
+
+<header>
+  <div class="sheet">
+    <div class="eyebrow mono">
+      <span>The Ladies Pickleball Monthly</span>
+      <span>Four rooms · Forty pins each</span>
+      <span>El Segundo, California</span>
+    </div>
+    <div class="mast" aria-hidden="true">THAS HER</div>
+    <div class="hero-copy">
+      <h1>Listening<br><em>Rooms</em></h1>
+      <p class="standfirst">Four soundtracks for the hours around play. Morning marine layer, kitchen-line combustion, the long third game, and one last slow dance under municipal fluorescent light.</p>
+    </div>
+  </div>
+</header>
+
+<nav class="door-nav" aria-label="Listening rooms">
+  <a href="#open-play">01 · Open Play</a>
+  <a href="#kitchen-fire">02 · Kitchen Fire</a>
+  <a href="#third-game">03 · Third Game, Deuce</a>
+  <a href="#prom-night">04 · Prom Night</a>
+</nav>
+
+<main>
+  <section class="room" id="open-play">
+    <div class="sheet room-grid">
+      <div class="cover-wrap">
+        <img class="cover" src="/images/listening-rooms/open-play.webp" alt="Modernist still life of a solid orange pickleball paddle, perforated yellow ball, green visor, bottle and striped towel on a marine-blue ground.">
+        <div class="catalog mono"><span>THLR · 001</span><span>First light pressing</span></div>
+      </div>
+      <div>
+        <span class="kicker">Room 01 · Before the first game</span>
+        <div class="room-no" aria-hidden="true">01</div>
+        <h2>Open Play</h2>
+        <p class="premise">Marine layer becoming sunlight. A thermos on the bleachers. Nobody has said “one more” yet because the whole morning is still available.</p>
+        <div class="movement"><b>Movement note</b>Begins loose and porch-lit, finds a quiet motor, then arrives at the court awake but not hurried.</div>
+        <iframe class="spotify" title="Open Play playlist on Spotify" src="https://open.spotify.com/embed/playlist/026QNHnafvHLck2HIKFB1D?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        <div class="actions">
+          <a class="btn" href="https://open.spotify.com/playlist/026QNHnafvHLck2HIKFB1D" target="_blank" rel="noopener">Open in Spotify ↗</a>
+          <a class="btn board board-link" href="https://www.pinterest.com/hoydich/thas-her-open-play-objects-before-8-am/" target="_blank" rel="noopener">Browse 40 pins ↗</a>
+        </div>
+        <div class="board-note" id="board-open-play">
+          <div class="board-head"><h3>Objects Before 8 AM</h3><span class="mono">40 pins · in four chapters</span></div>
+          <div class="pin-meter" aria-label="Forty pins"></div>
+          <ul class="chapters">
+            <li>01–10 · First light</li><li>11–20 · Court objects</li><li>21–30 · Clubhouse color</li><li>31–40 · After the last point</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="room" id="kitchen-fire">
+    <div class="sheet room-grid">
+      <div class="cover-wrap">
+        <img class="cover" src="/images/listening-rooms/kitchen-fire.webp" alt="Abstract riso-like arrangement of four colorful solid pickleball paddles and one yellow ball moving through bright court geometry.">
+        <div class="catalog mono"><span>THLR · 002</span><span>Fast-hands pressing</span></div>
+      </div>
+      <div>
+        <span class="kicker">Room 02 · The middle of it</span>
+        <div class="room-no" aria-hidden="true">02</div>
+        <h2>Kitchen Fire</h2>
+        <p class="premise">Fast hands, hot color, no speeches. Disco rhythm for the part of the game where geometry stops being academic and starts happening to your body.</p>
+        <div class="movement"><b>Movement note</b>Post-punk angles, bright percussion, a little sweat on the grip. The record keeps the rally up without turning it into a fitness commercial.</div>
+        <iframe class="spotify" title="Kitchen Fire playlist on Spotify" src="https://open.spotify.com/embed/playlist/2DCypqEaVMWokpELJuPhki?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        <div class="actions">
+          <a class="btn" href="https://open.spotify.com/playlist/2DCypqEaVMWokpELJuPhki" target="_blank" rel="noopener">Open in Spotify ↗</a>
+          <a class="btn board board-link" href="https://www.pinterest.com/hoydich/thas-her-kitchen-fire-fast-hands-hot-color/" target="_blank" rel="noopener">Browse 40 pins ↗</a>
+        </div>
+        <div class="board-note" id="board-kitchen-fire">
+          <div class="board-head"><h3>Fast Hands, Hot Color</h3><span class="mono">40 pins · in four chapters</span></div>
+          <div class="pin-meter" aria-label="Forty pins"></div>
+          <ul class="chapters">
+            <li>01–10 · Hands</li><li>11–20 · Angles</li><li>21–30 · Heat</li><li>31–40 · Afterburn</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="room" id="third-game">
+    <div class="sheet room-grid">
+      <div class="cover-wrap">
+        <img class="cover" src="/images/listening-rooms/third-game-deuce.webp" alt="Cool modernist overhead court geometry in teal, blue, lavender and coral with two pickleball paddles resting at the lower edge.">
+        <div class="catalog mono"><span>THLR · 003</span><span>Ten–ten pressing</span></div>
+      </div>
+      <div>
+        <span class="kicker">Room 03 · Beautiful pressure</span>
+        <div class="room-no" aria-hidden="true">03</div>
+        <h2>Third Game,<br>Deuce</h2>
+        <p class="premise">The score is ten–ten and suddenly everybody is very polite. Cool nerve, moonlit court lines, the small private ritual before the serve.</p>
+        <div class="movement"><b>Movement note</b>Left-field electronics and poised low-end. No victory montage. The music behaves like a good partner: present, exact, and not asking how you missed that.</div>
+        <iframe class="spotify" title="Third Game Deuce playlist on Spotify" src="https://open.spotify.com/embed/playlist/2ZA3N6UvbLJFDkVBzJLzI7?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        <div class="actions">
+          <a class="btn" href="https://open.spotify.com/playlist/2ZA3N6UvbLJFDkVBzJLzI7" target="_blank" rel="noopener">Open in Spotify ↗</a>
+          <a class="btn board board-link" href="https://www.pinterest.com/hoydich/thas-her-third-game-deuce-beautiful-pressure/" target="_blank" rel="noopener">Browse 40 pins ↗</a>
+        </div>
+        <div class="board-note" id="board-third-game">
+          <div class="board-head"><h3>Beautiful Pressure</h3><span class="mono">40 pins · in four chapters</span></div>
+          <div class="pin-meter" aria-label="Forty pins"></div>
+          <ul class="chapters">
+            <li>01–10 · Court lines</li><li>11–20 · Grip rituals</li><li>21–30 · Quiet nerve</li><li>31–40 · The point after deuce</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="room" id="prom-night">
+    <div class="sheet room-grid">
+      <div class="cover-wrap">
+        <img class="cover" src="/images/listening-rooms/prom-night.webp" alt="Paper-collage municipal gym with pickleball net, folding chairs, boomboxes, disco balls and a coral moon against a cobalt wall.">
+        <div class="catalog mono"><span>THLR · 004</span><span>Last-song pressing</span></div>
+      </div>
+      <div>
+        <span class="kicker">Room 04 · Municipal romance</span>
+        <div class="room-no" aria-hidden="true">04</div>
+        <h2>Prom Night At<br>The Rec Center</h2>
+        <p class="premise">Folding chairs, a borrowed fog machine, the net still up. The tragic-romantic record for cleaning the gym after everybody has taken the photograph home.</p>
+        <div class="movement"><b>Movement note</b>Dream-pop, slow-dance ache, boombox warmth, one bright final song. The party ends; the rec center remains.</div>
+        <iframe class="spotify" title="Prom Night at the Rec Center playlist on Spotify" src="https://open.spotify.com/embed/playlist/4Wwj43UsR4DIJSaBkm7Ese?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        <div class="actions">
+          <a class="btn" href="https://open.spotify.com/playlist/4Wwj43UsR4DIJSaBkm7Ese" target="_blank" rel="noopener">Open in Spotify ↗</a>
+          <a class="btn board board-link" href="https://www.pinterest.com/hoydich/thas-her-prom-night-municipal-romance/" target="_blank" rel="noopener">Browse 40 pins ↗</a>
+        </div>
+        <div class="board-note" id="board-prom-night">
+          <div class="board-head"><h3>Municipal Romance</h3><span class="mono">40 pins · in four chapters</span></div>
+          <div class="pin-meter" aria-label="Forty pins"></div>
+          <ul class="chapters">
+            <li>01–10 · The rec center</li><li>11–20 · Hair, satin, court shoes</li><li>21–30 · Slow songs</li><li>31–40 · Paper evidence</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="recommend" id="recommended">
+    <div class="sheet">
+      <span class="kicker">The equipment table · Editorial reasons included</span>
+      <h2>THAS HER Recommends</h2>
+      <p class="premise">Objects with a reason to be here. No faceless affiliate grid, no “shop the look,” no pretending a louder logo improves the third shot.</p>
+      <div class="rec-grid">
+        <article class="rec"><div><span class="tag">Gear · Paddle</span><h3>A matte face and a quiet throat</h3><p>The good paddle is the one whose sound disappears into the game. Tactile grip, no superhero typography.</p></div><span class="mono">Desk rule 01</span></article>
+        <article class="rec"><div><span class="tag">Fashion · Head</span><h3>The sun-faded visor</h3><p>Already looks as if it has lived in the passenger footwell for three summers. This is a compliment.</p></div><span class="mono">Desk rule 02</span></article>
+        <article class="rec"><div><span class="tag">Fashion · Feet</span><h3>Strange socks, serious shoes</h3><p>Let the sock tell the joke. Let the shoe hold the lateral move. Never reverse those assignments.</p></div><span class="mono">Desk rule 03</span></article>
+        <article class="rec"><div><span class="tag">Carry · Bag</span><h3>The bag with one wet pocket</h3><p>Canvas outside, chaos inside, somewhere for the towel that became a weather system during game three.</p></div><span class="mono">Desk rule 04</span></article>
+        <article class="rec"><div><span class="tag">Court · Ball</span><h3>One impossible yellow</h3><p>The ball should be visible from the adjacent Tuesday. Buy enough that losing one does not become a group investigation.</p></div><span class="mono">Desk rule 05</span></article>
+        <article class="rec"><div><span class="tag">Hydration · Vessel</span><h3>The stubborn thermos</h3><p>Unbranded if possible, cold long after the court stops being reasonable, dent accepted as provenance.</p></div><span class="mono">Desk rule 06</span></article>
+        <article class="rec"><div><span class="tag">Reading · Nerve</span><h3>The Inner Game</h3><p>A tennis book that understands the opponent inside the head. Keep the useful parts; leave the country-club varnish.</p></div><span class="mono">Desk rule 07</span></article>
+        <article class="rec"><div><span class="tag">After · Place</span><h3>The place with four stools</h3><p>Food after play should be near enough to arrive sweaty and good enough to make staying an hour feel inevitable.</p></div><span class="mono">Desk rule 08</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="desk">
+    <div class="left">
+      <span class="kicker">How to use the rooms</span>
+      <h2>Play one.<br>Browse forty.</h2>
+      <p>Spotify carries the time. Pinterest carries the visual afterimage. THAS HER keeps the original covers, movement notes, and editorial order together in one canonical room.</p>
+    </div>
+    <div class="right">
+      <span class="kicker">The house rule</span>
+      <h2>Outside work<br>Keeps its name.</h2>
+      <p>Original THAS HER art, Michael’s earlier Midjourney court archive, and outside references can sit together. Every outside image keeps its source and creator trail. Curation is not authorship; it is hospitality with labels.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THAS HER</div>
+      <p class="mono" style="margin-top:12px">Listening Rooms · El Segundo, California</p>
+    </div>
+    <p class="mono">
+      <a href="/">Current issue</a> · <a href="/thursday/">Thursday Ten</a> · <a href="/tools/">The Pro Shop</a><br>
+      Four playlists · four boards · forty pins each<br>
+      The last song is always a slow one. Dink to it.
+    </p>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll(".pin-meter").forEach(function(meter){
+    for(var i=0;i<40;i++){
+      var pin=document.createElement("span");
+      pin.title="Pin "+(i+1);
+      meter.appendChild(pin);
+    }
+  });
+</script>
+</body>
+</html>

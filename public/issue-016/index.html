@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THAS HER — Issue Nº 016 (Back Issue)</title>
+<meta name="description" content="THAS HER Issue Nº 016 — THE MORNING ISSUE, the almanac trilogy opens. The marine layer lifts at 9:40, THE PLAY WINDOW reads the Hollyglen forecast hour by hour to find her best two hours, and the ladder keeps filing. Daylight riso returns.">
+<meta property="og:title" content="THAS HER — Issue Nº 016, The Morning Issue">
+<meta property="og:description" content="The almanac trilogy, Vol. I: the fog doesn't cancel, it delays. THE PLAY WINDOW finds her best two hours, live off the Hollyglen wire.">
+<meta property="og:url" content="https://thasher.xyz/issue-016/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/issue-016/">
+<meta name="theme-color" content="#5F9EAE">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23DCCE52' stroke='%231C1B17' stroke-width='2'/><circle cx='11' cy='12' r='2' fill='%231C1B17'/><circle cx='20' cy='11' r='2' fill='%231C1B17'/><circle cx='16' cy='19' r='2' fill='%231C1B17'/><circle cx='23' cy='19' r='2' fill='%231C1B17'/><circle cx='9' cy='20' r='2' fill='%231C1B17'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5F9EAE; --teal-deep:#33646F; --acid:#DCCE52; --coral:#D94F38;
+    --paper:#F2E8D0; --pink:#D96A8A; --ink:#1C1B17;
+    --mono:"Departure Mono", ui-monospace, Menlo, "Courier New", monospace;
+    --serif: Georgia, "Times New Roman", serif;
+    --display:"Anton", "Arial Narrow", Impact, sans-serif;
+    /* the marine-layer plate: deep ink, a mist of teal behind it */
+    --plate:var(--teal-deep); --plate-shadow:var(--teal); --plate-accent:var(--coral);
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  [hidden]{ display:none !important; }
+  html{ background:var(--teal-deep); }
+  body{ background:var(--paper); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; overflow-x:hidden; position:relative; }
+  ::selection{ background:var(--acid); color:var(--ink); }
+
+  /* riso grain, tiled — daylight stock */
+  body::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.11 0 0 0 0 0.105 0 0 0 0 0.09 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:280px 280px;
+  }
+
+  .sheet{ max-width:1080px; margin:0 auto; padding:0 20px 0; }
+
+  header{ position:relative; overflow:hidden; border-bottom:4px solid var(--ink); background:var(--teal); }
+  .mast-eyebrow{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--paper);
+    padding:14px 0 0; flex-wrap:wrap;
+  }
+  .mast-eyebrow b{ color:var(--acid); font-weight:400; }
+  .masthead{
+    font-family:var(--display); font-size:clamp(88px, 21.5vw, 250px);
+    line-height:.82; letter-spacing:-.005em; color:var(--acid);
+    text-shadow:5px 4px 0 var(--teal-deep);
+    margin:2px 0 -0.115em -0.03em; user-select:none; white-space:nowrap;
+  }
+  .masthead .crop{ display:inline-block; transform:translateY(.06em); }
+  .mast-sub{
+    position:absolute; right:20px; bottom:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--paper);
+    background:var(--ink); padding:5px 9px;
+  }
+
+  .net{
+    height:56px; border-top:3px solid var(--ink); border-bottom:3px solid var(--ink);
+    background:
+      repeating-linear-gradient(63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      repeating-linear-gradient(-63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      var(--teal);
+  }
+  .net.thin{ height:30px; }
+
+  .coverlines{ display:flex; flex-wrap:wrap; gap:0; border-bottom:4px solid var(--ink); background:var(--paper); }
+  .coverlines a{
+    flex:1 1 190px; padding:14px 18px;
+    font-family:var(--display); font-size:clamp(15px, 1.8vw, 20px); text-transform:uppercase; letter-spacing:.03em;
+    color:var(--ink); text-decoration:none; border-right:3px solid var(--ink);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  .coverlines a:last-child{ border-right:none; }
+  .coverlines a:hover{ background:var(--acid); }
+  .coverlines .pg{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--coral); }
+
+  .thursday-promo{ padding:46px 0 54px; background:var(--teal-deep); border-bottom:4px solid var(--ink); }
+  .thursday-promo__panel{
+    display:grid; grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr); overflow:hidden;
+    background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink);
+  }
+  .thursday-promo__art{ position:relative; min-height:430px; }
+  .thursday-promo__art img{ width:100%; height:100%; object-fit:cover; position:absolute; inset:0; }
+  .thursday-promo__label{
+    position:absolute; left:14px; bottom:14px; padding:7px 10px; background:var(--ink); color:var(--acid);
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+  }
+  .thursday-promo__copy{ display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(28px,5vw,58px); }
+  .thursday-promo h2{ color:var(--ink); text-shadow:4px 3px 0 var(--pink); margin-bottom:18px; }
+  .thursday-promo__lede{ max-width:29em; margin-bottom:18px; font-size:clamp(18px,2vw,23px); font-style:italic; line-height:1.38; }
+  .thursday-promo__edit{
+    max-width:44em; margin-bottom:20px; padding:11px 13px; border-left:6px solid var(--coral);
+    font-family:var(--mono); font-size:10px; letter-spacing:.08em; line-height:1.65; text-transform:uppercase;
+  }
+  .thursday-promo__actions{ display:flex; gap:12px; flex-wrap:wrap; }
+
+  section{ padding:56px 0; position:relative; }
+  section.band{ background:var(--teal); color:var(--ink); border-top:4px solid var(--ink); border-bottom:4px solid var(--ink); }
+  .kicker{
+    font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--paper); display:inline-block; background:var(--teal-deep); padding:5px 10px; margin-bottom:14px;
+  }
+  .band .kicker{ background:var(--ink); color:var(--acid); }
+  h2{
+    font-family:var(--display); font-size:clamp(44px, 7.5vw, 84px); line-height:.9; text-transform:uppercase;
+    color:var(--plate); text-shadow:4px 3px 0 var(--plate-shadow); /* the marine-layer plate */
+    text-wrap:balance; margin-bottom:18px;
+  }
+  h2 em{ font-style:normal; color:var(--plate-accent); }
+  .band h2{ color:var(--paper); text-shadow:4px 3px 0 var(--ink); }
+  .band h2 em{ color:var(--acid); }
+  h3{ font-family:var(--display); font-size:22px; text-transform:uppercase; letter-spacing:.02em; margin-bottom:8px; }
+  .standfirst{ font-style:italic; font-size:clamp(19px, 2.4vw, 24px); line-height:1.4; max-width:34em; margin-bottom:26px; }
+  .byline{ font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:26px; }
+
+  .box{ background:var(--paper); color:var(--ink); border:3px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:24px; }
+  .box.tealsh{ box-shadow:8px 8px 0 var(--teal); }
+  .box.coralsh{ box-shadow:8px 8px 0 var(--coral); }
+
+  .stamp{
+    position:absolute;
+    font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--coral); border:2px solid var(--coral); border-radius:50%;
+    width:100px; height:100px; display:flex; align-items:center; justify-content:center; text-align:center;
+    padding:10px; line-height:1.5; transform:rotate(-12deg); opacity:.9; pointer-events:none;
+  }
+
+  .feature-cols{ columns:2; column-gap:36px; column-rule:1px solid var(--teal); max-width:64em; }
+  .feature-cols p{ margin-bottom:1em; break-inside:avoid-column; }
+  .feature-cols p:first-child::first-letter{ font-family:var(--display); float:left; font-size:74px; line-height:.78; padding:6px 10px 0 0; color:var(--coral); }
+  .pull{
+    font-family:var(--display); font-size:clamp(24px, 3.2vw, 34px); line-height:1.05; text-transform:uppercase; color:var(--teal-deep);
+    border-top:3px solid var(--coral); border-bottom:3px solid var(--coral); padding:14px 0; margin:10px 0 18px; break-inside:avoid-column;
+  }
+  .pull em{ font-style:normal; color:var(--coral); }
+
+  .hotm{ display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--teal-deep); }
+  .hotm-art{
+    background:
+      radial-gradient(circle at 74% 30%, var(--acid) 0 15%, transparent 15.5%),
+      linear-gradient(180deg, var(--paper) 0 34%, color-mix(in srgb, var(--paper) 40%, var(--teal)) 34% 52%, var(--teal) 52% 100%),
+      var(--teal);
+    border-right:3px solid var(--ink); min-height:230px; position:relative;
+  }
+  .hotm-art::after{
+    content:""; position:absolute; left:0; right:0; bottom:0; height:38%;
+    background:
+      linear-gradient(90deg, transparent 0 48%, var(--paper) 48% 52%, transparent 52%),
+      repeating-linear-gradient(0deg, transparent 0 7px, color-mix(in srgb, var(--teal-deep) 35%, transparent) 7px 8px);
+    border-top:3px solid var(--ink);
+  }
+  .hotm-art span{
+    position:absolute; left:12px; bottom:10px; z-index:1;
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+    background:var(--ink); color:var(--acid); padding:4px 7px;
+  }
+  .hotm-copy{ background:var(--paper); color:var(--ink); padding:22px; }
+  .statline{ display:flex; gap:0; border:2px solid var(--ink); margin-top:14px; font-variant-numeric:tabular-nums; }
+  .statline div{ flex:1; padding:8px 6px; text-align:center; border-right:2px solid var(--ink); }
+  .statline div:last-child{ border-right:none; }
+  .statline b{ font-family:var(--display); font-size:26px; display:block; color:var(--coral); }
+  .statline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+
+  /* ================= THE PLAY WINDOW ================= */
+  .shell{ background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); }
+  .shell-head{
+    background:var(--teal-deep); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .shell-head h3{ color:var(--paper); font-size:clamp(24px,3.2vw,34px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .shell-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--acid); text-transform:uppercase; }
+  .shell-body{ padding:26px; }
+  .chips{ display:flex; gap:10px; flex-wrap:wrap; }
+  .chip{
+    font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    background:var(--paper); color:var(--ink); border:2px solid var(--ink); box-shadow:2px 2px 0 var(--ink); padding:7px 11px; cursor:pointer;
+  }
+  .chip[aria-pressed="true"]{ background:var(--acid); }
+  .chip-row{ display:flex; gap:22px; flex-wrap:wrap; align-items:center; margin-bottom:18px; }
+  .chip-label{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:var(--teal-deep); margin-right:6px; }
+  #pwCv{ display:block; width:100%; height:auto; border:3px solid var(--ink); background:var(--paper); box-shadow:6px 6px 0 var(--teal); }
+  .pw-verdict{ margin-top:22px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .pw-card{ border:3px solid var(--ink); padding:16px 18px; background:var(--paper); }
+  .pw-card.best{ background:var(--acid); box-shadow:6px 6px 0 var(--ink); }
+  .pw-card .lbl{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--teal-deep); display:block; margin-bottom:6px; }
+  .pw-card .big{ font-family:var(--display); font-size:clamp(28px,4vw,44px); line-height:.95; text-transform:uppercase; color:var(--ink); }
+  .pw-card .big em{ font-style:normal; color:var(--coral); }
+  .pw-card p{ font-size:15px; margin-top:8px; }
+  .pw-note{ font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--teal-deep); line-height:1.9; margin-top:16px; }
+
+  .btn{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:.03em; font-size:18px;
+    background:var(--acid); color:var(--ink); border:3px solid var(--ink); box-shadow:5px 5px 0 var(--ink);
+    padding:12px 22px; cursor:pointer; transition:transform .06s ease, box-shadow .06s ease;
+    text-decoration:none; display:inline-block;
+  }
+  .btn:hover{ transform:translate(2px,2px); box-shadow:3px 3px 0 var(--ink); }
+  .btn:active{ transform:translate(5px,5px); box-shadow:0 0 0 var(--ink); }
+  .btn.coral{ background:var(--coral); color:var(--paper); }
+  .btn.pink{ background:var(--pink); color:var(--ink); }
+  .btn.deepbtn{ background:var(--teal-deep); color:var(--paper); }
+  .btn[disabled]{ opacity:.45; cursor:not-allowed; }
+  .btn-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:20px; }
+
+  .gear-grid{ display:grid; grid-template-columns:1.4fr 1fr; gap:28px; align-items:start; }
+  table{ width:100%; border-collapse:collapse; font-size:14px; }
+  th, td{ border:2px solid var(--ink); padding:8px 10px; text-align:left; }
+  th{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; background:var(--teal-deep); color:var(--paper); }
+  td{ background:var(--paper); color:var(--ink); }
+  .verdict{ font-family:var(--display); text-transform:uppercase; font-size:19px; margin-top:14px; }
+  .verdict em{ font-style:normal; color:var(--coral); }
+  .ritual{ list-style:none; }
+  .ritual li{ padding:10px 0; border-bottom:2px dashed var(--teal-deep); font-size:15px; }
+  .ritual b{ font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:16px; letter-spacing:.02em; display:block; }
+
+  .horo{ display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; }
+  .horo-card{ border:3px solid var(--ink); background:var(--paper); color:var(--ink); box-shadow:6px 6px 0 var(--ink); padding:20px; }
+  .horo-card .sign{
+    font-family:var(--display); text-transform:uppercase; font-size:20px;
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    border-bottom:3px solid var(--ink); padding-bottom:8px; margin-bottom:10px;
+  }
+  .horo-card .sign small{ font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--teal-deep); }
+  .horo-card p{ font-size:15px; }
+  .horo-card p em{ color:var(--coral); font-style:normal; font-family:var(--mono); font-size:12px; }
+
+  .windbar{
+    margin-top:26px; border:3px solid var(--ink); background:var(--ink); color:var(--paper);
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap; padding:12px 16px; box-shadow:6px 6px 0 var(--acid);
+  }
+  .windbar-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--acid); }
+  .windbar-reading{ font-family:var(--display); font-size:26px; text-transform:uppercase; font-variant-numeric:tabular-nums; }
+  .windbar-verdict{ font-family:var(--display); font-size:18px; text-transform:uppercase; color:var(--acid); }
+
+  .letters{ display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+  .letter{ font-style:italic; font-size:16px; margin-bottom:14px; }
+  .letter .signed{ display:block; font-style:normal; font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--teal-deep); margin-top:8px; }
+  .reply{ font-size:15px; border-top:2px dashed var(--teal-deep); padding-top:12px; }
+  .reply b{ font-family:var(--display); font-weight:400; color:var(--coral); letter-spacing:.03em; }
+
+  #slsaas{ padding-bottom:72px; }
+  .service-shell{ background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); padding:0; position:relative; }
+  .service-head{
+    background:var(--coral); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .service-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .service-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .service-body{ padding:26px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; }
+
+  .step{ display:flex; gap:12px; align-items:baseline; margin-bottom:8px; }
+  .step .n{ font-family:var(--display); color:var(--paper); background:var(--teal-deep); width:26px; height:26px; flex:0 0 26px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+
+  .lvl-row{ margin:22px 0 6px; }
+  .lvl-readout{ font-family:var(--display); font-size:64px; line-height:1; color:var(--teal-deep); text-shadow:3px 2px 0 var(--acid); font-variant-numeric:tabular-nums; }
+  .lvl-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--teal-deep); }
+  input[type=range]{ width:100%; margin:18px 0 4px; appearance:none; background:transparent; cursor:pointer; }
+  input[type=range]::-webkit-slider-runnable-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-webkit-slider-thumb{
+    appearance:none; width:30px; height:30px; margin-top:-11px;
+    background:radial-gradient(circle at 35% 30%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 65% 35%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 50% 65%, var(--ink) 0 3px, transparent 3.5px),
+               var(--acid);
+    border:3px solid var(--ink); border-radius:50%;
+  }
+  input[type=range]::-moz-range-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-moz-range-thumb{ width:24px; height:24px; background:var(--acid); border:3px solid var(--ink); border-radius:50%; }
+  .lvl-scale{ display:flex; justify-content:space-between; font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:var(--teal-deep); }
+
+  .wallet-line{ font-family:var(--mono); font-size:11px; letter-spacing:.06em; background:var(--ink); color:var(--acid); padding:8px 10px; margin-top:16px; word-break:break-all; }
+  .wallet-line .dot{ color:var(--coral); }
+
+  .rating-card{
+    border:3px solid var(--ink);
+    background:
+      radial-gradient(circle at 85% 12%, var(--pink) 0 34px, transparent 35px),
+      radial-gradient(circle at 92% 26%, var(--acid) 0 20px, transparent 21px),
+      var(--teal);
+    box-shadow:8px 8px 0 var(--coral); padding:22px; color:var(--paper);
+    min-height:240px; display:flex; flex-direction:column; justify-content:space-between; gap:14px;
+  }
+  .rating-card .rc-mast{ font-family:var(--display); font-size:26px; color:var(--acid); text-shadow:2px 2px 0 var(--teal-deep); text-transform:uppercase; }
+  .rating-card .rc-lvl{ font-family:var(--display); font-size:88px; line-height:.9; text-shadow:4px 3px 0 var(--teal-deep); font-variant-numeric:tabular-nums; }
+  .rating-card .rc-meta{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; line-height:1.9; text-transform:uppercase; word-break:break-all; }
+  .rating-card .rc-sig{ color:var(--acid); }
+  .rc-empty{ display:flex; align-items:center; justify-content:center; text-align:center; font-style:italic; color:var(--paper); opacity:.85; }
+
+  .ladder{ margin-top:22px; }
+  .ladder h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:8px; color:var(--teal-deep); }
+  .ladder ol{ list-style:none; font-family:var(--mono); font-size:11px; }
+  .ladder li{ display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed var(--teal-deep); }
+  .ladder .lv{ color:var(--coral); font-weight:bold; }
+
+  .fineprint{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--teal-deep); margin-top:18px; line-height:1.8; }
+
+  footer{ border-top:4px solid var(--ink); background:var(--teal-deep); color:var(--paper); padding:40px 0 90px; }
+  footer .sheet{ display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; }
+  footer .fmast{ font-family:var(--display); font-size:40px; color:var(--acid); text-shadow:3px 2px 0 var(--ink); line-height:1; }
+  footer p{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; line-height:2; max-width:46em; }
+  footer a{ color:var(--acid); }
+
+  .ball{
+    position:absolute; width:34px; height:34px; border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 66% 34%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 48% 64%, var(--ink) 0 3.5px, transparent 4px),
+               var(--acid);
+    border:3px solid var(--ink); box-shadow:3px 3px 0 var(--ink);
+    animation:bounce 3.2s ease-in-out infinite; pointer-events:none;
+  }
+  @keyframes bounce{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-26px);} }
+  @media (prefers-reduced-motion: reduce){ .ball{ animation:none; } }
+
+  @media (max-width: 820px){
+    .feature-cols{ columns:1; }
+    .gear-grid, .service-body{ grid-template-columns:1fr; }
+    .horo{ grid-template-columns:1fr; }
+    .hotm{ grid-template-columns:1fr; }
+    .hotm-art{ border-right:none; border-bottom:3px solid var(--ink); }
+    .stamp{ display:none; }
+    .letters{ grid-template-columns:1fr; }
+    .pw-verdict{ grid-template-columns:1fr; }
+    .thursday-promo__panel{ grid-template-columns:1fr; }
+    .thursday-promo__art{ min-height:0; aspect-ratio:16/10; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sheet">
+    <div class="mast-eyebrow">
+      <span>THE LADIES PICKLEBALL MONTHLY</span>
+      <span><b>ISSUE Nº 016</b> — OCTOBER 2027 · THE MORNING ISSUE</span>
+      <span>EL SEGUNDO, CALIF. — <b>PRICE: ONE THERMOS, SHARED</b></span>
+    </div>
+    <h1 class="masthead"><span class="crop">THAS&nbsp;HER</span></h1>
+    <div class="mast-sub">DAYLIGHT. RISO. REGULAR TUESDAYS. THE ALMANAC, VOL. I.</div>
+  </div>
+</header>
+
+<div style="background:#1C1B17; border-bottom:4px solid #1C1B17; padding:10px 20px; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#F2E8D0;">
+  BACK ISSUE Nº 016 — <a href="/" style="color:#DCCE52;">THE CURRENT ISSUE IS AT THE FRONT DESK →</a>
+</div>
+
+<div class="net" role="presentation"></div>
+
+<nav class="coverlines" aria-label="Cover lines">
+  <a href="#fog"><span class="pg">P.03</span> The marine layer lifts at 9:40</a>
+  <a href="#window"><span class="pg">P.07</span> The play window — her best two hours, live</a>
+  <a href="#thermos"><span class="pg">P.13</span> The thermos protocol</a>
+  <a href="#horo"><span class="pg">P.19</span> Kitchen horoscopes, early risers</a>
+  <a href="#slsaas"><span class="pg">P.23</span> The ladder, first light</a>
+  <a href="/thursday/"><span class="pg">SOUND</span> THURSDAY — ten playlists, one flagship</a>
+  <a href="/listening-rooms/"><span class="pg">SOUND</span> Listening Rooms — four playlists, 160 pins</a>
+</nav>
+
+<!-- ================= FEATURE ================= -->
+<section id="fog">
+  <div class="sheet">
+    <div class="stamp" style="top:40px; right:30px;">FOG DELAY · NOT CANCELLED · Nº 016</div>
+    <span class="kicker">Cover story · The almanac opens</span>
+    <h2>The Marine Layer<br>Lifts At <em>9:40</em></h2>
+    <p class="standfirst">The neon is off, the streamers are down, and the magazine is back at work in daylight — which in El Segundo, most mornings, means grey. The desk kept a log for a month. The fog doesn't cancel. It delays. So does she.</p>
+    <p class="byline">Words: The Squeeze Press Desk · Observations from court 3, thermos in hand</p>
+
+    <div class="feature-cols">
+      <p>October in this town is a rumor of summer told through a wet sheet. The marine layer rolls in off the runway side of the city at night, parks itself over the courts like a chaperone, and beads on the net cord until the net cord looks strung with pearls. The dew point does not care about your reservation. And so the ladies of the Tuesday league, who have never once cancelled for weather, have instead developed a science: the almanac. Arrive at 8. Warm up in the mist. Play soft until it lifts. It lifts at 9:40. It has lifted at 9:40, give or take eleven minutes, every observed morning this month, and the desk observed all of them.</p>
+      <p>What happens at 9:40 is worth the wait. The grey thins from the top, the court lines go from suggestions to law, the ball stops leaving a comet-tail of damp on the paint, and the first lob of the day becomes legally possible. A great cheer goes up — a small cheer, four women, but sincere. Someone says "there she is" about the sun, as if the sun were late to her own league, which in October she is.</p>
+      <div class="pull">THE FOG DOESN'T CANCEL. <em>IT DELAYS.</em> SO DOES SHE.</div>
+      <p>The almanac has rules, printed on the next pages. The important one is that fog time is not dead time. A wet court is a slow court, and a slow court is a dink court, and a dink court at 8 AM with a thermos on the bench is, this desk will argue, the best pickleball available at any price in Los Angeles County. Nobody bangs in the fog. You can't see the sitter; you can only feel it. HANDS, from Issue Nº 003, were built for exactly this weather.</p>
+      <p>And then there is the play window — the two hours after the lift and before the onshore wind remembers its job around one o'clock. On the next page the desk has built a machine to find it: it reads the Hollyglen wire hour by hour, scores every hour for dinkability, and tells her when to be there. It is the first instrument of the almanac trilogy. It is also, the desk admits, just a very elaborate way of saying 9:40.</p>
+    </div>
+
+    <div style="margin-top:44px;">
+      <div class="hotm">
+        <div class="hotm-art" role="img" aria-label="Riso illustration: a pale fog band sitting over a teal court, one acid sun breaking through, a paper-white centerline.">
+          <span>ILLO: 2-COLOR RISO, MARINE-LAYER PLATE</span>
+        </div>
+        <div class="hotm-copy">
+          <span class="kicker">HER OF THE MORNING</span>
+          <h3>The Six A.M. Sweeper</h3>
+          <p style="font-size:15px;">Arrives before the fog has finished arriving. Squeegees court 3 with a bath towel rubber-banded to a broom, a device she declines to patent. Starts the thermos, sets out four cups, and warms up alone with a wall she has known for years. By the time the league shows up the court is the only dry rectangle in the South Bay, and she pretends this is a coincidence.</p>
+          <div class="statline">
+            <div><b>6:05</b><small>Arrival, documented</small></div>
+            <div><b>1</b><small>Towel-broom, unpatented</small></div>
+            <div><b>0</b><small>Mornings missed</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE PLAY WINDOW ================= -->
+<section id="window" class="band">
+  <div class="sheet">
+    <span class="kicker">The almanac insert · Instrument Nº 1 · Live</span>
+    <h2>The Play<br><em>Window</em></h2>
+    <p class="standfirst">Every hour of daylight in Hollyglen, read off the wire and scored for dinkability — temperature, wind, gusts, fog, rain, glare. The desk circles her best two hours. She sets the alarm.</p>
+
+    <div class="shell">
+      <div class="shell-head">
+        <h3>The Play Window · Hollyglen, Live</h3>
+        <span class="tm">ISSUE Nº 016 INSERT · OPEN-METEO WIRE · SCORED BY THE ALMANAC, NOT SCIENCE</span>
+      </div>
+      <div class="shell-body">
+        <div class="chip-row">
+          <div class="chips" id="pwDay" role="group" aria-label="Which day">
+            <span class="chip-label">The day</span>
+            <button class="chip" data-day="0" aria-pressed="true">Today</button>
+            <button class="chip" data-day="1" aria-pressed="false">Tomorrow</button>
+          </div>
+          <div class="chips" id="pwPref" role="group" aria-label="How she runs">
+            <span class="chip-label">She runs</span>
+            <button class="chip" data-pref="cold" aria-pressed="false">Cold — layers</button>
+            <button class="chip" data-pref="mild" aria-pressed="true">Mild — visor</button>
+            <button class="chip" data-pref="hot" aria-pressed="false">Hot — sleeves off</button>
+          </div>
+        </div>
+        <canvas id="pwCv" width="960" height="330" aria-label="Hour-by-hour dinkability strip for the day, with the best two-hour window circled."></canvas>
+        <div class="pw-verdict">
+          <div class="pw-card best">
+            <span class="lbl">Her best two hours</span>
+            <div class="big" id="pwBest">READING THE WIRE…</div>
+            <p id="pwBestWhy">The desk is asking Hollyglen about the morning.</p>
+          </div>
+          <div class="pw-card">
+            <span class="lbl">The almanac says</span>
+            <div class="big" id="pwVerdict">—</div>
+            <p id="pwVerdictWhy">Sunrise, sunset, and the lift, when the wire answers.</p>
+          </div>
+        </div>
+        <p class="pw-note">SCORE: 100 = DINK HEAVEN · 0 = STAY IN THE THERMOS · MARINE LAYER = SLOW COURT, NOT NO COURT · GLARE HOURS MARKED FOR THE SUNDIAL (DECEMBER) · SOURCE: OPEN-METEO, 33.92N 118.35W</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOUND DEPARTMENT ================= -->
+<aside class="thursday-promo" aria-labelledby="thursday-promo-title">
+  <div class="sheet">
+    <div class="thursday-promo__panel">
+      <a class="thursday-promo__art" href="/thursday/" aria-label="Enter the ten THAS HER Thursday playlist rooms">
+        <img src="/images/thursday/lights-left-on.jpg" width="1024" height="1024" alt="Silver-haired woman in a red satin jacket crossing an empty night court beside an amplifier and coiled red cable." loading="lazy">
+        <span class="thursday-promo__label">Sound Department · Release 02</span>
+      </a>
+      <div class="thursday-promo__copy">
+        <span class="kicker">House ad · Thursday after dark</span>
+        <h2 id="thursday-promo-title">Ten rooms.<br><em>One light left on.</em></h2>
+        <p class="thursday-promo__lede">Post-punk fog, loading-dock guitars, sharp footnotes, skate panic, a museum getaway, and one last train singing everybody home.</p>
+        <p class="thursday-promo__edit"><strong>This Thursday:</strong> the opening stays, the turn holds, the quiet landing earns its place. Play Lights Left On in order once; save it only if the room brings you back.</p>
+        <div class="thursday-promo__actions">
+          <a class="btn pink" href="/thursday/">Enter all ten rooms →</a>
+          <a class="btn" href="/thursday/go/lights-left-on/home/" target="_blank" rel="noopener">Save Lights Left On ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<!-- ================= THE THERMOS PROTOCOL ================= -->
+<section id="thermos">
+  <div class="sheet">
+    <div class="ball" style="top:30px; right:8%;" aria-hidden="true"></div>
+    <span class="kicker">The almanac · Standing orders for a wet morning</span>
+    <h2>The Thermos<br>Protocol</h2>
+    <p class="standfirst">A month of fog produces doctrine. The desk transcribed it off the bench, where it was written on the back of a scorecard in eyeliner.</p>
+
+    <div class="gear-grid">
+      <div class="box">
+        <h3>The morning ledger, October</h3>
+        <table>
+          <tr><th>Hour</th><th>Conditions</th><th>Ruling</th></tr>
+          <tr><td>6:05</td><td>fog, dew, the Sweeper</td><td>court 3 gets the towel-broom; nobody else is awake to object</td></tr>
+          <tr><td>8:00</td><td>fog, thermos open</td><td>dinks only; the first ball is a warm-up ball even when it isn't</td></tr>
+          <tr><td>9:40</td><td>the lift (±11 min)</td><td>lobs become legal; a small cheer is permitted</td></tr>
+          <tr><td>10:00–12:00</td><td>the play window</td><td>keep score now; this is the good stuff, don't waste it on drills</td></tr>
+          <tr><td>1:00</td><td>onshore wind, remembering its job</td><td>reset and live; see the wind report, every issue since Nº 001</td></tr>
+        </table>
+        <p class="verdict">Verdict: the morning is a schedule, not a mood. <em>She keeps it.</em></p>
+      </div>
+      <div class="box tealsh">
+        <h3>Standing orders, taped to the thermos</h3>
+        <ul class="ritual">
+          <li><b>Dew is a surface condition</b>Not a cancellation. Wet court, slow ball, soft game. Anyone who bangs in the fog is playing a different sport, alone.</li>
+          <li><b>The thermos is communal</b>Four cups. Whoever brought it pours; whoever's winning fetches the milk. That's the whole economy.</li>
+          <li><b>Nobody keeps score before the lift</b>Fog rallies are practice by statute. What happens in the marine layer stays in the marine layer.</li>
+          <li><b>Sunglasses go on at the lift</b>Not before. Before, you look like you're hiding something. After, you're just a woman who read the almanac.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= HOROSCOPES ================= -->
+<section id="horo">
+  <div class="sheet">
+    <span class="kicker">The stars · By paddle sign · October, early risers</span>
+    <h2>Kitchen<br>Horoscopes</h2>
+    <p class="standfirst">The stars were up before the fog, which they'd like noted. Find her sign. Set her alarm accordingly.</p>
+    <div class="horo">
+      <div class="horo-card">
+        <div class="sign">The 13mm <small>FIRE SIGN</small></div>
+        <p>Cannot dink in the fog. Will try to bang in the fog. Loses the ball in the fog, finds it in the fence, and blames the marine layer for a personal choice. Comes alive at 9:41 exactly and is unstoppable until the wind. <em>ALARM: 9:15. NOT A MINUTE EARLIER, FOR EVERYONE'S SAKE.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The 16mm <small>EARTH SIGN</small></div>
+        <p>The fog was invented for her. Slow court, slow ball, patience rewarded by physics itself. Plays her best pickleball of the year between 8 and 9:40 and quietly resents the sun for showing up. <em>ALARM: SHE DOESN'T NEED ONE. SHE IS THE SWEEPER.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Elongated <small>AIR SIGN</small></div>
+        <p>Reach is worth more when nobody can see the ball. Poaches through the mist like a heron and is somehow already at the kitchen line when the fog lifts, having arrived, everyone assumes, by air. <em>ALARM: THE LIFT ITSELF. SHE MATERIALIZES.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Loaner <small>CHAOS SIGN</small></div>
+        <p>Arrives at 11 with a coffee from somewhere, having missed the fog, the lift, and the cheer, and immediately wins the first game with a paddle she found in the lost-and-found. The almanac does not apply to her. The almanac has stopped trying. <em>ALARM: WHAT ALARM.</em></p>
+      </div>
+    </div>
+
+    <div class="windbar" id="windBar" hidden>
+      <span class="windbar-label">THE WIND REPORT · HOLLYGLEN · LIVE</span>
+      <span class="windbar-reading" id="windReading">—</span>
+      <span class="windbar-verdict" id="windVerdict">—</span>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= ADVICE DESK ================= -->
+<section id="advice">
+  <div class="sheet">
+    <span class="kicker">The advice desk · Bench, 8 AM</span>
+    <h2>Dear<br>Thas Her</h2>
+    <div class="letters">
+      <div class="box">
+        <p class="letter">“My partner is a 6 AM person. I am a 9:40 person. She has started calling me 'the afternoon.' Is this grounds for a new partner, and does the fog count as an excuse?”<span class="signed">— THE AFTERNOON, HAWTHORNE</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> The fog is not an excuse; the fog is the schedule, and the schedule says nobody keeps score before the lift. So here is the ruling: she plays the fog, you play the window, and you meet at 9:40 for the cheer. Two partners, two shifts, one court — that's not a breakup, darling, that's coverage. The Sweeper has run this arrangement for years. Ask her for the towel-broom plans. She'll say no. Ask anyway.</p>
+      </div>
+      <div class="box coralsh">
+        <p class="letter">“Is it cheating to lob in the fog? I can't see it, she can't see it, and I'm not sure the ball can see itself. It landed in. She says it doesn't count. Who's right?”<span class="signed">— BLIND FAITH, EL SEGUNDO</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> It's not cheating; it's astronomy. The lob went up, the lob came down, the marine layer was merely the room it did that in. But the protocol's clear: fog rallies are practice by statute. So it counted as a lob and it did not count as a point, and you both get to be right, which is the only kind of morning worth having. Play it again after 9:40 and let the sun be the line judge. The sun is very fair. That's why we wait for her.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net" role="presentation"></div>
+
+<!-- ================= SLSAAS ================= -->
+<section id="slsaas">
+  <div class="sheet">
+    <span class="kicker">The service desk</span>
+    <h2>Self Level Setting<br>As A Service</h2>
+    <p class="standfirst">The reader service continues, in daylight. DUPR is a number somebody's algorithm gives you; this is a number she gives herself — signed with her own key, filed to the global ladder, readable in any weather.</p>
+
+    <div class="service-shell">
+      <div class="service-head">
+        <h3>SLSaaS™ · Rate Herself</h3>
+        <span class="tm">A THAS HER READER SERVICE · MAINNET · STILL FREE · THE LADDER REMEMBERS</span>
+      </div>
+      <div class="service-body">
+        <div>
+          <div class="step"><span class="n">1</span><span>Connect her Tezos wallet (Kukai, Temple, Umami — pick her poison).</span></div>
+          <div class="step"><span class="n">2</span><span>Slide to the level she is <em>this week</em>. Quarter points are a right, not a privilege.</span></div>
+          <div class="step"><span class="n">3</span><span>Sign the attestation. It files to THE LADDER — the global roster. No tez leaves the building.</span></div>
+
+          <div class="lvl-row">
+            <span class="lvl-label">Her declared level</span>
+            <div class="lvl-readout" id="lvlReadout">4.25</div>
+            <input type="range" id="lvlSlider" min="2" max="5.75" step="0.25" value="4.25" aria-label="Self-declared pickleball level">
+            <div class="lvl-scale"><span>2.0 JUST HAPPY TO BE HERE</span><span>3.5 KITCHEN CURIOUS</span><span>5.75 TOUR BUS</span></div>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" id="btnConnect">Connect wallet</button>
+            <button class="btn coral" id="btnSign" disabled>Sign her level</button>
+            <button class="btn" id="btnDisconnect" hidden>Disconnect</button>
+          </div>
+          <div class="wallet-line" id="walletLine"><span class="dot">●</span> NOT CONNECTED — THE DESK AWAITS HER KEY</div>
+        </div>
+
+        <div>
+          <div class="rating-card" id="ratingCard">
+            <div class="rc-empty" style="flex:1;">Her rating card prints here after the signature dries.</div>
+          </div>
+          <div class="ladder" id="ladder" hidden>
+            <h4 id="ladderTitle">The ladder</h4>
+            <ol id="ladderList"></ol>
+          </div>
+          <p class="fineprint">
+            SLSaaS v0.2: signed attestations file to THE LADDER — the global roster at this newsstand's wire desk (/api/ladder). Signatures are real, portable, and verifiable against her public key. On-chain is the next rung. Not affiliated with DUPR, USA Pickleball, the National Weather Service, or reality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THAS HER</div>
+      <p style="margin-top:10px;">ISSUE Nº 016 · THE MORNING ISSUE · THE MARINE-LAYER PLATE · THE ALMANAC TRILOGY, VOL. I · EL SEGUNDO, CA</p>
+    </div>
+    <p>
+      <a href="/tools/">THE PRO SHOP — EVERY TOOL FROM EVERY ISSUE →</a><br>
+      <a href="/thursday/">THURSDAY — TEN PLAYLISTS, ONE FLAGSHIP →</a><br>
+      <a href="/listening-rooms/">LISTENING ROOMS — FOUR PLAYLISTS, FOUR FORTY-PIN BOARDS →</a><br>
+      THE ALMANAC: 016 THE MORNING (IN HAND) — THE PARTY: <a href="/issue-013/">013</a> · <a href="/issue-014/">014</a> · <a href="/issue-015/">015</a> — THE ODE: <a href="/issue-010/">010</a> · <a href="/issue-011/">011</a> · <a href="/issue-012/">012</a> — EARLIER: <a href="/issue-009/">009</a> · <a href="/issue-008/">008</a> · <a href="/issue-007/">007</a> · <a href="/issue-006/">006</a> · <a href="/issue-005/">005</a> · <a href="/issue-004/">004</a> · <a href="/issue-003/">003</a> · <a href="/issue-002/">002</a> · <a href="/issue-001/">001</a><br>
+      SUBSCRIPTIONS: SHOW UP AT THE KITCHEN LINE. BRING A CUP; THE THERMOS IS COMMUNAL.<br>
+      COMPLAINTS: TELL IT TO THE SWEEPER. SHE'S BEEN UP SINCE SIX.<br>
+      MASTHEAD IN ANTON, NO GLOW · NEXT MONTH: FIELD NOTES. MIGRATION SEASON. BRING BINOCULARS.<br>
+      THE FOG DOESN'T CANCEL. IT DELAYS. SO DOES SHE. THAS HER.
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@airgap/beacon-sdk@4.5.1/dist/walletbeacon.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var slider = document.getElementById("lvlSlider");
+  var readout = document.getElementById("lvlReadout");
+  var btnConnect = document.getElementById("btnConnect");
+  var btnSign = document.getElementById("btnSign");
+  var btnDisconnect = document.getElementById("btnDisconnect");
+  var walletLine = document.getElementById("walletLine");
+  var ratingCard = document.getElementById("ratingCard");
+  var ladder = document.getElementById("ladder");
+  var ladderList = document.getElementById("ladderList");
+
+  var STORE_KEY = "thasher-slsaas-v1";
+  var client = null, account = null, publicKey = null;
+  var ladderTitle = document.getElementById("ladderTitle");
+
+  function fmtLevel(v){ return Number(v).toFixed(2); }
+  slider.addEventListener("input", function(){ readout.textContent = fmtLevel(slider.value); });
+  readout.textContent = fmtLevel(slider.value);
+
+  function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
+  function setWalletLine(html){ walletLine.innerHTML = html; }
+
+  function loadLog(){ try { return JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); } catch(e){ return []; } }
+  function saveLog(log){ localStorage.setItem(STORE_KEY, JSON.stringify(log)); }
+
+  function renderLadderList(entries, title){
+    if (!entries.length){ ladder.hidden = true; return; }
+    ladder.hidden = false; ladderTitle.textContent = title; ladderList.innerHTML = "";
+    entries.slice(0, 10).forEach(function(e){
+      var li = document.createElement("li");
+      var left = document.createElement("span"); left.textContent = shortAddr(e.address) + " · " + String(e.date).slice(0,10);
+      var right = document.createElement("span"); right.className = "lv"; right.textContent = fmtLevel(e.level);
+      li.appendChild(left); li.appendChild(right); ladderList.appendChild(li);
+    });
+  }
+  function renderLadder(){ renderLadderList(loadLog().slice().reverse(), "The ladder — this newsstand (local)"); }
+  function loadGlobalLadder(){
+    fetch("/api/ladder").then(function(r){ if (!r.ok) throw new Error("wire down"); return r.json(); })
+      .then(function(d){ if (d.ladder && d.ladder.length){ renderLadderList(d.ladder, "The ladder — global, signed (" + d.count + " filed)"); } else { renderLadder(); } })
+      .catch(renderLadder);
+  }
+  function fileToGlobalLadder(entry){ return fetch("/api/ladder", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(entry) }).then(function(r){ return r.json(); }); }
+
+  function renderCard(e){
+    ratingCard.innerHTML = "";
+    var mast = document.createElement("div"); mast.className = "rc-mast"; mast.textContent = "THAS HER · RATING CARD";
+    var lvl = document.createElement("div"); lvl.className = "rc-lvl"; lvl.textContent = fmtLevel(e.level);
+    var meta = document.createElement("div"); meta.className = "rc-meta";
+    meta.innerHTML = "SELF-RATED &amp; SIGNED<br>" + e.address + "<br>" + e.date + "<br><span class='rc-sig'>SIG " + e.signature.slice(0, 24) + "…</span>";
+    ratingCard.appendChild(mast); ratingCard.appendChild(lvl); ratingCard.appendChild(meta);
+  }
+
+  function setConnectedUI(){ btnConnect.hidden = true; btnDisconnect.hidden = false; btnSign.disabled = false; walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> CONNECTED — " + account; }
+  function setDisconnectedUI(){ btnConnect.hidden = false; btnDisconnect.hidden = true; btnSign.disabled = true; setWalletLine("<span class='dot'>●</span> NOT CONNECTED — THE DESK AWAITS HER KEY"); }
+
+  function hexEncode(s){ var b = new TextEncoder().encode(s), o = ""; for (var i=0;i<b.length;i++) o += b[i].toString(16).padStart(2,"0"); return o; }
+  function michelinePayload(msg){ var b = hexEncode(msg); var len = (b.length/2).toString(16).padStart(8,"0"); return "05" + "01" + len + b; }
+
+  function getClient(){
+    if (!window.beacon){ setWalletLine("<span class='dot'>●</span> BEACON SDK DIDN'T LOAD — CHECK THE WIRE (CDN) AND REFRESH"); return null; }
+    if (!client){ client = new beacon.DAppClient({ name: "THAS HER", network: { type: beacon.NetworkType.MAINNET }, featuredWallets: ["kukai","temple","umami"] }); }
+    return client;
+  }
+
+  btnConnect.addEventListener("click", function(){
+    var c = getClient(); if (!c) return;
+    setWalletLine("<span class='dot'>●</span> OPENING THE WALLET MODAL…");
+    c.requestPermissions().then(function(perm){
+      account = perm.address || (perm.accountInfo && perm.accountInfo.address);
+      publicKey = perm.publicKey || (perm.accountInfo && perm.accountInfo.publicKey) || null;
+      setConnectedUI();
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SHE DECLINED. RESPECT.")); });
+  });
+
+  btnDisconnect.addEventListener("click", function(){ var c = getClient(); if (!c) return; c.clearActiveAccount().then(function(){ account = null; setDisconnectedUI(); }); });
+
+  btnSign.addEventListener("click", function(){
+    var c = getClient(); if (!c || !account) return;
+    var level = fmtLevel(slider.value);
+    var now = new Date().toISOString();
+    var msg = "Tezos Signed Message: thasher.press " + now + " I set her level: " + level + ". THAS HER.";
+    setWalletLine("<span class='dot'>●</span> SIGNATURE PENDING — CHECK HER WALLET…");
+    c.requestSignPayload({ signingType: beacon.SigningType.MICHELINE, payload: michelinePayload(msg) }).then(function(res){
+      var entry = { address: account, level: level, date: now, message: msg, signature: res.signature, publicKey: publicKey };
+      var log = loadLog(); log.push(entry); saveLog(log);
+      renderCard(entry);
+      walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED — " + shortAddr(account) + " IS A " + level + ". THAS HER.";
+      fileToGlobalLadder(entry).then(function(d){
+        if (d && d.ok){ walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED TO THE GLOBAL LADDER (Nº " + d.count + ") — " + shortAddr(account) + " IS A " + level + ". THAS HER."; }
+        loadGlobalLadder();
+      }).catch(loadGlobalLadder);
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SIGNATURE DECLINED — HER PREROGATIVE.")); });
+  });
+
+  (function init(){
+    var log = loadLog(); if (log.length) renderCard(log[log.length - 1]);
+    loadGlobalLadder();
+    var c = getClient(); if (!c) return;
+    c.getActiveAccount().then(function(active){ if (active && active.address){ account = active.address; publicKey = active.publicKey || null; setConnectedUI(); } }).catch(function(){});
+  })();
+
+  // THE WIND REPORT — Hollyglen, live off the open-meteo wire
+  (function wind(){
+    var bar = document.getElementById("windBar"), reading = document.getElementById("windReading"), verdict = document.getElementById("windVerdict");
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=33.9164&longitude=-118.3526&current=wind_speed_10m,wind_gusts_10m&wind_speed_unit=mph&timezone=America%2FLos_Angeles")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var w = d && d.current && d.current.wind_speed_10m, g = d && d.current && d.current.wind_gusts_10m;
+        if (typeof w !== "number") return;
+        reading.textContent = Math.round(w) + " MPH" + (typeof g === "number" ? " · GUSTS " + Math.round(g) : "");
+        verdict.textContent = w < 8 ? "LOB FREELY" : w < 14 ? "LOB AT HER OWN RISK" : "THE WIND IS A BANGER — RESET AND LIVE";
+        bar.hidden = false;
+      }).catch(function(){});
+  })();
+
+  /* ============ THE PLAY WINDOW — almanac instrument Nº 1 ============ */
+  (function playWindow(){
+    var TEAL="#5F9EAE", DEEP="#33646F", ACID="#DCCE52", CORAL="#D94F38", PAPER="#F2E8D0", INK="#1C1B17", PINK="#D96A8A";
+    var cv = document.getElementById("pwCv"), ctx = cv.getContext("2d");
+    var W = cv.width, H = cv.height;
+    var bestEl = document.getElementById("pwBest"), bestWhy = document.getElementById("pwBestWhy");
+    var verEl = document.getElementById("pwVerdict"), verWhy = document.getElementById("pwVerdictWhy");
+    var wire = null, day = 0, pref = "mild";
+    var H0 = 6, H1 = 20; // the almanac's day: six to eight
+
+    function fmtHour(h){ var hh = ((h + 11) % 12) + 1; return hh + (h < 12 ? " AM" : " PM"); }
+    function fmtClock(f){ var h = Math.floor(f), m = Math.round((f - h) * 60); if (m === 60){ h++; m = 0; } var hh = ((h + 11) % 12) + 1; return hh + ":" + (m < 10 ? "0" : "") + m + (h < 12 ? " AM" : " PM"); }
+    function clamp(v, a, b){ return Math.max(a, Math.min(b, v)); }
+
+    // dinkability, 0..100 — the almanac's opinion, not science
+    function score(x){
+      var s = 100;
+      var ideal = pref === "hot" ? 78 : pref === "cold" ? 62 : 70;
+      var dT = Math.abs(x.temp - ideal);
+      s -= dT <= 6 ? 0 : (dT - 6) * 3;                          // comfort band ±6°F, then 3 pts a degree
+      s -= Math.max(0, x.wind - 6) * 3.2;                       // wind: free to 6, then the lob dies
+      s -= Math.max(0, x.gust - 14) * 1.2;                      // gusts: a banger past 14
+      s -= x.rain * 0.9;                                        // rain chance: the court is not a pool
+      if (x.cloud > 80) s -= (x.isDay && x.hour < 11) ? 10 : 4; // marine layer: slow court, not no court
+      if (x.glare) s -= 8;                                      // sun low over the net: the sundial's problem
+      if (!x.isDay) s -= 60;                                    // the lights on court 3 do not exist
+      return clamp(Math.round(s), 0, 100);
+    }
+
+    function hoursFor(dayIndex){
+      if (!wire) return null;
+      var d = wire.daily, h = wire.hourly;
+      var date = d.time[dayIndex]; if (!date) return null;
+      var sr = parseInt(d.sunrise[dayIndex].slice(11,13),10) + parseInt(d.sunrise[dayIndex].slice(14,16),10)/60;
+      var ss = parseInt(d.sunset[dayIndex].slice(11,13),10) + parseInt(d.sunset[dayIndex].slice(14,16),10)/60;
+      var out = [];
+      for (var i = 0; i < h.time.length; i++){
+        if (h.time[i].slice(0,10) !== date) continue;
+        var hour = parseInt(h.time[i].slice(11,13), 10);
+        if (hour < H0 || hour > H1) continue;
+        var x = {
+          hour: hour, temp: h.temperature_2m[i], wind: h.wind_speed_10m[i], gust: h.wind_gusts_10m[i],
+          cloud: h.cloud_cover[i], rain: h.precipitation_probability[i] || 0, isDay: h.is_day[i] === 1,
+          glare: (Math.abs(hour + 0.5 - sr) < 1.25 || Math.abs(hour + 0.5 - ss) < 1.25)
+        };
+        x.score = score(x); out.push(x);
+      }
+      return { date: date, sunrise: sr, sunset: ss, hours: out };
+    }
+
+    function bestWindow(hours){
+      var best = null;
+      for (var i = 0; i + 1 < hours.length; i++){
+        var s = hours[i].score + hours[i+1].score;
+        if (!best || s > best.sum) best = { i: i, sum: s };
+      }
+      return best;
+    }
+
+    function draw(dayData, best){
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = PAPER; ctx.fillRect(0, 0, W, H);
+      var padL = 54, padR = 22, top = 72, base = H - 58;
+      var n = dayData ? dayData.hours.length : (H1 - H0 + 1);
+      var colW = (W - padL - padR) / n;
+
+      // the marine layer, drawn as a band where cloud > 80
+      if (dayData){
+        dayData.hours.forEach(function(x, i){
+          if (x.cloud > 80){ ctx.fillStyle = "rgba(95,158,174,.22)"; ctx.fillRect(padL + i*colW, top - 30, colW, base - top + 30); }
+        });
+        // night shading
+        dayData.hours.forEach(function(x, i){
+          if (!x.isDay){ ctx.fillStyle = "rgba(28,27,23,.12)"; ctx.fillRect(padL + i*colW, top - 30, colW, base - top + 30); }
+        });
+      }
+
+      // grid
+      ctx.strokeStyle = "rgba(51,100,111,.35)"; ctx.lineWidth = 1;
+      [25, 50, 75, 100].forEach(function(v){
+        var y = base - (base - top) * v / 100;
+        ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W - padR, y); ctx.stroke();
+        ctx.fillStyle = DEEP; ctx.font = "700 10px Menlo, monospace"; ctx.textAlign = "right"; ctx.fillText(String(v), padL - 8, y + 4);
+      });
+
+      // bars
+      if (dayData){
+        dayData.hours.forEach(function(x, i){
+          var hgt = (base - top) * x.score / 100;
+          var inBest = best && (i === best.i || i === best.i + 1);
+          ctx.fillStyle = inBest ? ACID : (x.score >= 70 ? TEAL : x.score >= 40 ? DEEP : "rgba(51,100,111,.45)");
+          ctx.fillRect(padL + i*colW + 4, base - hgt, colW - 8, hgt);
+          ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.strokeRect(padL + i*colW + 4, base - hgt, colW - 8, hgt);
+          if (x.glare){ ctx.fillStyle = CORAL; ctx.beginPath(); ctx.arc(padL + i*colW + colW/2, base - hgt - 10, 4, 0, 7); ctx.fill(); }
+          ctx.fillStyle = INK; ctx.font = "700 10px Menlo, monospace"; ctx.textAlign = "center";
+          ctx.fillText(fmtHour(x.hour).replace(" ", ""), padL + i*colW + colW/2, base + 16);
+          ctx.fillStyle = DEEP; ctx.font = "10px Menlo, monospace";
+          ctx.fillText(Math.round(x.temp) + "°", padL + i*colW + colW/2, base + 30);
+          ctx.fillText(Math.round(x.wind) + "mph", padL + i*colW + colW/2, base + 42);
+        });
+        // the circle around her best two hours
+        if (best){
+          var x0 = padL + best.i*colW, x1 = padL + (best.i+2)*colW;
+          ctx.strokeStyle = CORAL; ctx.lineWidth = 4; ctx.setLineDash([]);
+          ctx.beginPath(); ctx.ellipse((x0+x1)/2, (top + base)/2 - 6, (x1-x0)/2 + 10, (base - top)/2 + 26, 0, 0, 7); ctx.stroke();
+          ctx.fillStyle = CORAL; ctx.font = "16px Anton, Impact, sans-serif"; ctx.textAlign = "center";
+          ctx.fillText("THE WINDOW", (x0+x1)/2, top - 14);
+        }
+      }
+
+      // axis
+      ctx.strokeStyle = INK; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(padL, base); ctx.lineTo(W - padR, base); ctx.stroke();
+
+      // title plate
+      ctx.textAlign = "left"; ctx.fillStyle = INK;
+      ctx.font = "20px Anton, Impact, sans-serif";
+      ctx.fillText(dayData ? ("DINKABILITY · " + dayData.date + " · HOLLYGLEN") : "DINKABILITY · HOLLYGLEN", padL, 24);
+      ctx.font = "700 10px Menlo, monospace"; ctx.fillStyle = DEEP;
+      if (dayData){
+        ctx.textAlign = "right";
+        ctx.fillText("SUNRISE " + fmtClock(dayData.sunrise) + " · SUNSET " + fmtClock(dayData.sunset) + " · ● GLARE HOUR · SHADED = MARINE LAYER", W - padR, 24);
+      }
+      ctx.textAlign = "left";
+    }
+
+    function narrate(dayData, best){
+      if (!dayData || !dayData.hours.length){
+        bestEl.innerHTML = "THE WIRE IS <em>DOWN</em>"; bestWhy.textContent = "Assume 9:40. It's always 9:40. Bring the thermos regardless.";
+        verEl.textContent = "PLAY ANYWAY"; verWhy.textContent = "The almanac has never once cancelled for a missing forecast.";
+        return;
+      }
+      var a = dayData.hours[best.i], b = dayData.hours[best.i+1];
+      var avg = Math.round(best.sum / 2);
+      bestEl.innerHTML = fmtHour(a.hour) + " – <em>" + fmtHour(b.hour + 1) + "</em>";
+      var why = [];
+      why.push(Math.round((a.temp + b.temp)/2) + "°");
+      why.push(Math.round((a.wind + b.wind)/2) + " mph");
+      if (a.cloud > 80 || b.cloud > 80) why.push("marine layer, slow court"); else if ((a.cloud + b.cloud)/2 < 30) why.push("clear"); else why.push("some sky");
+      if (a.rain > 30 || b.rain > 30) why.push("rain chance " + Math.max(a.rain, b.rain) + "%");
+      bestWhy.textContent = "Scores " + avg + "/100 — " + why.join(", ") + ". " + (avg >= 75 ? "Keep score. Don't waste it on drills." : avg >= 50 ? "Playable. Dinks first, lobs after the lift." : "Marginal. The Sweeper would still go.");
+
+      // the lift: first daylight hour with cloud <= 60 after a foggy morning
+      var lift = null, foggy = false;
+      dayData.hours.forEach(function(x){ if (x.hour < 12 && x.cloud > 80) foggy = true; if (foggy && lift === null && x.cloud <= 60 && x.hour >= 8) lift = x.hour; });
+      var windy = dayData.hours.filter(function(x){ return x.isDay && x.wind >= 12; }).map(function(x){ return x.hour; });
+      var v = [];
+      if (foggy && lift !== null) v.push("THE LIFT: " + fmtHour(lift));
+      else if (foggy) v.push("FOG ALL MORNING");
+      else v.push("NO MARINE LAYER");
+      verEl.textContent = v[0];
+      var w2 = [];
+      w2.push("Sunrise " + fmtClock(dayData.sunrise) + ", sunset " + fmtClock(dayData.sunset) + ".");
+      if (windy.length) w2.push("The onshore wind remembers its job around " + fmtHour(windy[0]) + " — reset and live.");
+      else w2.push("The wind forgot to show. Lob freely, all day.");
+      if (foggy && lift !== null) w2.push("Dinks only until the lift; a small cheer is permitted after.");
+      verWhy.textContent = w2.join(" ");
+    }
+
+    function render(){
+      var d = hoursFor(day);
+      var best = d && d.hours.length ? bestWindow(d.hours) : null;
+      draw(d, best); narrate(d, best);
+    }
+
+    function chipsWire(groupId, attr, cb){
+      var g = document.getElementById(groupId);
+      g.addEventListener("click", function(ev){
+        var b = ev.target.closest(".chip"); if (!b) return;
+        g.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+        cb(b.getAttribute(attr)); render();
+      });
+    }
+    chipsWire("pwDay", "data-day", function(v){ day = parseInt(v, 10) || 0; });
+    chipsWire("pwPref", "data-pref", function(v){ pref = v; });
+
+    draw(null, null);
+    ctx.textAlign = "center"; ctx.fillStyle = DEEP; ctx.font = "26px Anton, Impact, sans-serif";
+    ctx.fillText("READING THE HOLLYGLEN WIRE…", W/2, H/2);
+
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=33.9164&longitude=-118.3526&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,cloud_cover,precipitation_probability,is_day&daily=sunrise,sunset&wind_speed_unit=mph&temperature_unit=fahrenheit&timezone=America%2FLos_Angeles&forecast_days=2")
+      .then(function(r){ if (!r.ok) throw 0; return r.json(); })
+      .then(function(d){ wire = d; render(); })
+      .catch(function(){ wire = null; render(); });
+  })();
+})();
+</script>
+</body>
+</html>
