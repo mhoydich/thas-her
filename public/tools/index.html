@@ -398,7 +398,7 @@
   .dr-board.fresh .dr-match:nth-child(2){ animation-delay:.12s; } .dr-board.fresh .dr-match:nth-child(3){ animation-delay:.24s; }
   .dr-board.fresh .dr-match:nth-child(4){ animation-delay:.36s; } .dr-board.fresh .dr-match:nth-child(n+5){ animation-delay:.48s; }
   @keyframes slip{ from{ opacity:0; transform:translateY(-22px) rotate(-3deg); } }
-  .dr-after{ display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin-top:22px; }
+  .dr-after{ display:grid; grid-template-columns:repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap:18px; margin-top:22px; }
   .dr-champ{ grid-column:1 / -1; background:var(--pink); border:4px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:20px 22px; margin-bottom:8px; }
   .dr-champ small{ font-family:var(--mono); font-size:12px; text-transform:uppercase; }
   .dr-champ b{ display:block; font-family:var(--display); font-weight:400; font-size:clamp(30px, 5vw, 52px); line-height:1; text-transform:uppercase; margin:6px 0; overflow-wrap:anywhere; }
@@ -408,6 +408,7 @@
   .dr-foot{ display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
   .dr-foot .btn{ font-size:15px; padding:11px 16px; box-shadow:3px 3px 0 var(--ink); }
   .dr-credit{ font-size:14px; margin-top:20px; } .dr-credit a{ color:var(--teal-deep); }
+  #draw .btn[disabled]{ opacity:.45; cursor:not-allowed; }
   #drPlateWrap{ margin-top:22px; }
   #drCv{ display:block; width:100%; max-width:900px; height:auto; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--pink); }
   .dr-hat textarea:focus-visible, .dr-apart input:focus-visible, .dr-team:focus-visible, #draw .btn:focus-visible{ outline:4px solid var(--coral); outline-offset:2px; }
@@ -1236,10 +1237,10 @@
             <textarea id="drHatB" spellcheck="false" autocomplete="off" aria-describedby="drHint"></textarea>
           </div>
         </div>
-        <p class="dr-hint" id="drHint">One name per line, two to sixteen in each hat. Every pair gets one name from each. Came together? Put them on the same line, one in each hat. Leave a blank line across from anybody who came alone.</p>
+        <p class="dr-hint" id="drHint">One name per line, two to sixteen in each hat; past 28 letters a name gets trimmed. Every pair gets one name from each. Came together? Put them on the same line, one in each hat. Leave a blank line across from anybody who came alone.</p>
         <label class="dr-apart"><input type="checkbox" id="drApart" checked> Keep people on the same line apart. They came together; they can drive home together.</label>
         <div class="dr-go">
-          <button type="button" class="btn pink" id="drGo">Draw the names</button>
+          <button type="button" class="btn rt-pink" id="drGo">Draw the names</button>
           <div class="dr-say" aria-live="polite"><b id="drVerdictBig"></b><p id="drVerdictWhy"></p></div>
         </div>
         <div class="dr-board" id="drBoard"></div>
@@ -1297,6 +1298,9 @@
   "use strict";
   var TEAL="#5F9EAE", DEEP="#33646F", ACID="#DCCE52", CORAL="#D94F38", PAPER="#F2E8D0", INK="#1C1B17", PINK="#D96A8A";
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  // a browser that blocks storage loses the house record, not the whole shop
+  function readBest(key){ try { return Number(localStorage.getItem(key) || 0); } catch(e){ return 0; } }
+  function saveBest(key, best){ try { localStorage.setItem(key, String(best)); } catch(e){} }
   function fmtLevel(v){ return Number(v).toFixed(2); }
   function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
 
@@ -1308,7 +1312,7 @@
     var cv = document.getElementById("ff"), ctx = cv.getContext("2d");
     var scoreEl = document.getElementById("ffScore"), bestEl = document.getElementById("ffBest");
     var startBtn = document.getElementById("ffStart"), resultRow = document.getElementById("ffResult"), verdictEl = document.getElementById("ffVerdict");
-    var state = "idle", score = 0, best = Number(localStorage.getItem(BEST_KEY) || 0);
+    var state = "idle", score = 0, best = readBest(BEST_KEY);
     var ball = null, gapT = 0, lastT = 0, overReason = "", suggested = "2.50", flash = 0, raf = null;
     bestEl.textContent = best;
     function speed(){ return 300 + score * 24; }
@@ -1325,7 +1329,7 @@
     }
     function over(reason){
       state = "over"; overReason = reason; suggested = toLevel(score);
-      if (score > best){ best = score; localStorage.setItem(BEST_KEY, String(best)); bestEl.textContent = best; }
+      if (score > best){ best = score; saveBest(BEST_KEY, best); bestEl.textContent = best; }
       startBtn.textContent = "Run it back"; startBtn.disabled = false;
       verdictEl.innerHTML = "RALLY OF " + score + " — THE TRAINER MAKES HER A <em>" + suggested + "</em>";
       resultRow.classList.add("show");
@@ -1520,7 +1524,7 @@
     var Z_NET = 40, Z_DEEP_LO = 64, Z_DEEP_HI = 88;
     var cv = document.getElementById("sjCv"), ctx = cv.getContext("2d");
     var holdEl = document.getElementById("sjHold"), bestEl = document.getElementById("sjBest"), startBtn = document.getElementById("sjStart");
-    var state = "idle", hold = 0, best = Number(localStorage.getItem(BEST_KEY) || 0);
+    var state = "idle", hold = 0, best = readBest(BEST_KEY);
     var t0 = 0, pos = 0, lastResult = "", lockTimer = 0, raf = null, lastT = 0;
     bestEl.textContent = best;
     function sweepMs(){ return Math.max(560, 1300 - hold * 28); }
@@ -1539,7 +1543,7 @@
     }
     function endHold(reason){
       state = "over"; lastResult = reason;
-      if (hold > best){ best = hold; localStorage.setItem(BEST_KEY, String(best)); bestEl.textContent = best; }
+      if (hold > best){ best = hold; saveBest(BEST_KEY, best); bestEl.textContent = best; }
       startBtn.textContent = "Serve again"; startBtn.disabled = false;
     }
     function act(){
@@ -1988,7 +1992,7 @@
     var scoreEl = document.getElementById("pqScore"), bestEl = document.getElementById("pqBest"), livesEl = document.getElementById("pqLives");
     var startBtn = document.getElementById("pqStart");
     var state = "idle", score = 0, lives = 3, wave = 0;
-    var best = Number(localStorage.getItem(BEST_KEY) || 0);
+    var best = readBest(BEST_KEY);
     var paddle = { x: W/2, w: 120 };
     var ball = null, bricks = [], keysL = false, keysR = false, raf = null, lastT = 0;
     var COLS = 10, ROWS = 4;
@@ -2012,7 +2016,7 @@
     }
     function gameOver(){
       state = "over";
-      if (score > best){ best = score; localStorage.setItem(BEST_KEY, String(best)); bestEl.textContent = best; }
+      if (score > best){ best = score; saveBest(BEST_KEY, best); bestEl.textContent = best; }
       startBtn.textContent = "Insert coin"; startBtn.disabled = false;
     }
     function loop(t){
@@ -2970,13 +2974,16 @@
     function shuffle(arr, below){ for (var i = arr.length - 1; i > 0; i--){ var j = below(i + 1), t = arr[i]; arr[i] = arr[j]; arr[j] = t; } return arr; }
     // one name per line; the line number is kept, because the same line in both hats means "came together"
     function parseHat(txt){
-      var out = [], seen = {};
+      var out = [], typed = new Set(), used = new Set();
       String(txt).split(/\r?\n/).forEach(function(l, row){
-        var who = l.trim().replace(/\s+/g, " ").slice(0, 28);
-        if (!who) return;
-        var k = who.toLowerCase();
-        seen[k] = (seen[k] || 0) + 1;
-        out.push({ name: seen[k] > 1 ? who + " " + seen[k] : who, who: k, row: row });
+        var full = l.trim().replace(/\s+/g, " ");
+        if (full) out.push({ name: Array.from(full).slice(0, 28).join("").trim(), who: full.toLowerCase(), row: row });
+      });
+      out.forEach(function(x){ typed.add(x.name.toLowerCase()); });
+      out.forEach(function(x){ // two Sarahs are Sarah and Sarah 2
+        var name = x.name, n = 2;
+        if (used.has(name.toLowerCase())) do name = x.name + " " + n++; while (used.has(name.toLowerCase()) || typed.has(name.toLowerCase()));
+        used.add(name.toLowerCase()); x.name = name;
       });
       return out;
     }
@@ -3028,16 +3035,24 @@
     }
     // the lemonade matches: teams that lost their first match, in the order they lost
     function lemonade(br, log){
-      var out = [], at = {};
+      var out = [], at = Object.create(null);
       br.rounds.forEach(function(ms, r){ ms.forEach(function(m){ at[m.k] = { m: m, r: r }; }); });
       log.forEach(function(k){
-        var x = at[k]; if (!x || x.m.w === null) return;
+        var x = at[k]; if (!x || x.m.bye || x.m.w === null) return;
         var lost = x.m.w === x.m.a ? x.m.b : x.m.a;
         for (var r = 0; r < x.r; r++) if (br.rounds[r].some(function(m){ return !m.bye && m.w === lost; })) return;
         out.push(lost);
       });
       return out;
     }
+    // what is really decided: drops results that point nowhere, and anything after a changed result
+    function settle(n, wins, log){
+      var live = Object.create(null), kept = [];
+      bracket(n, wins).rounds.forEach(function(ms){ ms.forEach(function(m){ if (!m.bye && m.w !== null) live[m.k] = m.w; }); });
+      log.concat(Object.keys(live)).forEach(function(k){ if (k in live && kept.indexOf(k) < 0) kept.push(k); });
+      return { wins: live, log: kept };
+    }
+    function allPlayed(br, n){ var p = {}; br.rounds.forEach(function(ms){ ms.forEach(function(m){ if (!m.bye && m.w !== null) p[m.a] = p[m.b] = 1; }); }); return Object.keys(p).length === n; }
     /* draw engine: end */
 
     function $(id){ return document.getElementById(id); }
@@ -3064,6 +3079,7 @@
         if (!s || typeof s.a !== "string" || typeof s.b !== "string") return null;
         var names = function(x){ return Array.isArray(x) && x.every(function(y){ return typeof y === "string"; }); };
         var ok = Array.isArray(s.teams) && s.teams.length !== 1 && s.teams.length <= MAX && s.teams.every(function(t){ return names(t) && t.length === 2; }) && names(s.left) && names(s.log) && s.wins && typeof s.wins === "object";
+        if (ok && s.teams.length){ var real = settle(s.teams.length, s.wins, s.log); s.wins = real.wins; s.log = real.log; s.at = String(s.at || ""); }
         return ok ? s : { a: s.a, b: s.b, apart: s.apart !== false, teams: [], left: [], leftHat: 2, wins: {}, log: [], at: "" };
       } catch(e){ return null; }
     }
@@ -3084,7 +3100,7 @@
     }
     function render(){
       wrap.hidden = true; saveBtn.hidden = true;
-      printBtn.disabled = clearBtn.disabled = !drawn();
+      printBtn.disabled = !drawn(); clearBtn.disabled = !drawn() || !state.log.length;
       drawBtn.textContent = drawn() ? "Draw again" : "Draw the names";
       if (!drawn()){
         board.innerHTML = '<p class="dr-empty">Nothing drawn yet. The slips are folded. Somebody neutral should hold the hats.</p>';
@@ -3103,7 +3119,7 @@
       if (br.champ !== null) html += '<div class="dr-champ"><small>The hat was right</small><b>' + esc(team(br.champ)) + '</b><p>Strangers on paper this morning. Winners by lunch.</p></div>';
       var lost = lemonade(br, state.log), pairs = [];
       for (var i = 0; i + 1 < lost.length; i += 2) pairs.push('<li>' + esc(team(lost[i])) + ' <i>play</i> ' + esc(team(lost[i + 1])) + '</li>');
-      if (lost.length % 2) pairs.push('<li>' + esc(team(lost[lost.length - 1])) + ' <i>' + (br.champ === null ? "wait for the next pair out" : "have the lemonade to themselves") + '</i></li>');
+      if (lost.length % 2) pairs.push('<li>' + esc(team(lost[lost.length - 1])) + ' <i>' + (!allPlayed(br, n) ? "wait for the next pair out" : "have the lemonade to themselves") + '</i></li>');
       if (pairs.length) html += '<div class="dr-lemon"><h4>The lemonade matches</h4><p>Out in the first match? Find each other and play one more.</p><ul>' + pairs.join("") + '</ul></div>';
       if (state.left.length) html += '<div class="dr-lemon"><h4>Still in hat ' + (state.leftHat === 1 ? "one" : "two") + '</h4><p>' + state.left.map(esc).join(", ") + '. First call if somebody’s knee goes. Until then, they keep score.</p></div>';
       after.innerHTML = html;
@@ -3119,7 +3135,7 @@
     }
     function disarm(){ clearTimeout(armedTimer); if (armed){ armed.textContent = armed.getAttribute("data-was"); armed = null; } }
 
-    function keep(){ state = state || { teams: [], left: [], leftHat: 2, wins: {}, log: [], at: "" }; state.a = hatA.value; state.b = hatB.value; }
+    function keep(){ state = state || { teams: [], left: [], leftHat: 2, wins: {}, log: [], at: "" }; state.a = hatA.value; state.b = hatB.value; state.apartNext = apartEl.checked; }
     function draw(){
       var A = parseHat(hatA.value), B = parseHat(hatB.value), apart = apartEl.checked;
       if (A.length > MAX || B.length > MAX) return say("That's a big hat", "Sixteen slips to a hat is the most one bracket holds. Run two brackets and let the winners meet.");
@@ -3138,6 +3154,7 @@
     clearBtn.addEventListener("click", function(){
       if (!drawn() || !state.log.length || !sure(clearBtn, "Clear every result?")) return;
       state.wins = {}; state.log = []; save(); render();
+      var first = board.querySelector("button"); if (first) first.focus({ preventScroll: true });
     });
     board.addEventListener("click", function(ev){
       var b = ev.target.closest("button[data-k]"); if (!b) return;
@@ -3146,17 +3163,30 @@
       if (state.wins[k] === t) delete state.wins[k]; else state.wins[k] = t;
       if (state.log.indexOf(k) < 0) state.log.push(k);
       // a changed result takes back anything later that depended on it
-      var live = {}; current().rounds.forEach(function(ms){ ms.forEach(function(m){ if (!m.bye && m.w !== null) live[m.k] = m.w; }); });
-      state.wins = live; state.log = state.log.filter(function(x){ return x in live; });
+      var real = settle(state.teams.length, state.wins, state.log); state.wins = real.wins; state.log = real.log;
       save(); render();
       var again = board.querySelector('button[data-k="' + k + '"][data-t="' + t + '"]'); if (again) again.focus({ preventScroll: true });
     });
     [hatA, hatB].forEach(function(el){ el.addEventListener("input", function(){ disarm(); keep(); save(); count(); }); });
+    apartEl.addEventListener("change", function(){ disarm(); keep(); save(); });
 
-    function fit(text, maxW){ var s = String(text); if (ctx.measureText(s).width <= maxW) return s; while (s.length > 1 && ctx.measureText(s + "…").width > maxW) s = s.slice(0, -1); return s + "…"; }
+    function fit(text, maxW){ var s = Array.from(String(text)), end = ""; while (s.length > 1 && ctx.measureText(s.join("") + end).width > maxW){ s.pop(); end = "…"; } return s.join("") + end; }
+    function wrapped(words, maxW){
+      var out = [];
+      words.forEach(function(w){ var last = out.length - 1, next = last < 0 ? w : out[last] + ", " + w; if (last < 0 || ctx.measureText(next).width > maxW) out.push(w); else out[last] = next; });
+      return out;
+    }
+    // both partners always show: a smaller size first, then one name to a line
+    function pairIn(t, x, y, w){
+      for (var size = 16; size >= 13; size--){ ctx.font = size + "px Georgia, serif"; if (ctx.measureText(team(t)).width <= w) return ctx.fillText(team(t), x, y + 24); }
+      ctx.fillText(fit(state.teams[t][0] + " &", w), x, y + 15); ctx.fillText(fit(state.teams[t][1], w), x, y + 30);
+    }
     function plate(){
       var br = current(), R = br.rounds.length, first = br.rounds[0].length, W = 1200, gap = 26;
-      var colW = Math.min(420, (W - 60 - gap * (R - 1)) / R), slot = 96, top = 214, foot = 150 + (state.left.length ? 26 : 0), H = top + Math.max(first * slot, 200) + foot;
+      var colW = Math.min(420, (W - 60 - gap * (R - 1)) / R), slot = 96, top = 214;
+      ctx.font = "700 13px Menlo, monospace";
+      var more = state.left.length ? wrapped(["STILL IN THE HAT: " + state.left[0]].concat(state.left.slice(1)).map(function(x){ return x.toUpperCase(); }), W - 60) : [];
+      var foot = 150 + more.length * 22, H = top + Math.max(first * slot, 200) + foot;
       cv.width = W; cv.height = H;
       ctx.fillStyle = PAPER; ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = DEEP; ctx.fillRect(0, 0, W, 150); ctx.fillStyle = INK; ctx.fillRect(0, 150, W, 4);
@@ -3179,8 +3209,8 @@
           [m.a, m.b].forEach(function(t, s){
             var won = t !== null && t !== -1 && m.w === t && !m.bye;
             ctx.fillStyle = won ? ACID : PAPER; ctx.fillRect(x, y + s * 36, colW, 36); ctx.strokeRect(x, y + s * 36, colW, 36);
-            ctx.fillStyle = t === -1 ? CORAL : INK; ctx.font = t === -1 ? "700 12px Menlo, monospace" : "16px Georgia, serif";
-            ctx.fillText(t === -1 ? "BYE" : t === null ? "" : fit(team(t), colW - 18), x + 9, y + s * 36 + 24);
+            ctx.fillStyle = t === -1 ? CORAL : INK; ctx.font = "700 12px Menlo, monospace";
+            if (t === -1) ctx.fillText("BYE", x + 9, y + s * 36 + 24); else if (t !== null) pairIn(t, x + 9, y + s * 36, colW - 18);
           });
         });
       });
@@ -3189,7 +3219,7 @@
       ctx.fillText(fit(br.champ === null ? "THE HAT WAS RIGHT ABOUT:" : "THE HAT WAS RIGHT: " + team(br.champ).toUpperCase(), W - 60), 30, y);
       if (br.champ === null) ctx.fillRect(330, y, W - 360, 2);
       ctx.font = "700 13px Menlo, monospace"; ctx.fillStyle = DEEP;
-      if (state.left.length){ y += 26; ctx.fillText(fit("STILL IN THE HAT: " + state.left.join(", ").toUpperCase(), W - 60), 30, y); }
+      more.forEach(function(l){ y += 22; ctx.fillText(l, 30, y); });
       ctx.fillText("FIRST-MATCH LOSERS: FIND EACH OTHER AND PLAY ONE MORE.", 30, y + 28);
       ctx.fillStyle = INK; ctx.fillRect(0, H - 48, W, 48);
       ctx.fillStyle = ACID; ctx.font = "700 14px Menlo, monospace"; ctx.fillText("SPONSORED BY OFFICE NOUN (OFFICENOUN.XYZ). SAME OWNER AS THAS HER.", 30, H - 19);
@@ -3205,13 +3235,19 @@
       });
     });
 
-    state = load();
-    if (state){ hatA.value = state.a; hatB.value = state.b; apartEl.checked = state.apart !== false; }
-    else {
-      hatA.value = ["The Sweeper", "The Lister", "The Nine Seed", "The Snowbird", "The Editrix", "The Switcher"].join("\n");
-      hatB.value = ["Mr. Sweeper", "Lister's Sister", "Gary", "Other Snowbird", "The Apologizer", "The Loaner"].join("\n");
+    function restore(){
+      state = load();
+      if (state){ hatA.value = state.a; hatB.value = state.b; apartEl.checked = (state.apartNext === undefined ? state.apart : state.apartNext) !== false; }
+      else {
+        hatA.value = ["The Sweeper", "The Lister", "The Nine Seed", "The Snowbird", "The Editrix", "The Switcher"].join("\n");
+        hatB.value = ["Mr. Sweeper", "Lister's Sister", "Gary", "Other Snowbird", "The Apologizer", "The Loaner"].join("\n");
+      }
+      disarm(); count(); render();
     }
-    count(); render();
+    // the front page and the Pro Shop share one draw; keep two open tabs in step
+    window.addEventListener("storage", function(ev){ if (ev.key === KEY) restore(); });
+    window.addEventListener("pageshow", function(ev){ if (ev.persisted) restore(); });
+    restore();
   })();
 
   (function review(){

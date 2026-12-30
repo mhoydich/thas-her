@@ -214,7 +214,7 @@
   .dr-board.fresh .dr-match:nth-child(2){ animation-delay:.12s; } .dr-board.fresh .dr-match:nth-child(3){ animation-delay:.24s; }
   .dr-board.fresh .dr-match:nth-child(4){ animation-delay:.36s; } .dr-board.fresh .dr-match:nth-child(n+5){ animation-delay:.48s; }
   @keyframes slip{ from{ opacity:0; transform:translateY(-22px) rotate(-3deg); } }
-  .dr-after{ display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin-top:22px; }
+  .dr-after{ display:grid; grid-template-columns:repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap:18px; margin-top:22px; }
   .dr-champ{ grid-column:1 / -1; background:var(--pink); border:4px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:20px 22px; margin-bottom:8px; }
   .dr-champ small{ font-family:var(--mono); font-size:12px; text-transform:uppercase; }
   .dr-champ b{ display:block; font-family:var(--display); font-weight:400; font-size:clamp(30px, 5vw, 52px); line-height:1; text-transform:uppercase; margin:6px 0; overflow-wrap:anywhere; }
@@ -224,6 +224,7 @@
   .dr-foot{ display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
   .dr-foot .btn{ font-size:15px; padding:11px 16px; box-shadow:3px 3px 0 var(--ink); }
   .dr-credit{ font-size:14px; margin-top:20px; } .dr-credit a{ color:var(--teal-deep); }
+  #draw .btn[disabled]{ opacity:.45; cursor:not-allowed; }
   #drPlateWrap{ margin-top:22px; }
   #drCv{ display:block; width:100%; max-width:900px; height:auto; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--pink); }
   .dr-hat textarea:focus-visible, .dr-apart input:focus-visible, .dr-team:focus-visible, #draw .btn:focus-visible{ outline:4px solid var(--coral); outline-offset:2px; }
@@ -273,6 +274,8 @@
     .office-copy{ grid-template-columns:1fr; } .office-list{ grid-column:1; grid-row:auto; }
     .office-art{ aspect-ratio:3/2; }
   }
+  .gear-grid > *{ min-width:0; }
+  @media (max-width:360px){ .box{ padding:16px; } td, th{ padding:6px; overflow-wrap:anywhere; } }
   @media (max-width:520px){ .record dl > div{ grid-template-columns:1fr; gap:4px; } }
 
   .btn{
@@ -452,10 +455,10 @@
 
     <div class="feature-cols">
       <p>The hats go on the bench at 8:45. Hat one is straw and belongs to the league. Hat two is a coral bucket hat and belongs to whoever the league brought: husbands, sisters, a neighbor who was only dropping off a ladder. Sixteen slips, folded twice, eight to a hat. The Milliner holds both and looks at the sky, because that's what holding a hat is. Nobody says so, but every woman on that bench is praying about one slip, and roughly half of them are praying it's somebody else's.</p>
-      <p>The Snowbirds went first, on account of being from Minnesota and leaving in three weeks. They have been married forty-one years and have never once been on opposite sides of a net. House rule: if you came together, the hats keep you apart. She drew Gary. He drew the Sweeper, who handed him a towel. They looked at each other across court 2 like two people in an airport.</p>
+      <p>The Snowbirds went first, on account of being from Minnesota and leaving in four weeks. They have been married forty-one years and have never once been on opposite sides of a net. House rule: if you came together, the hats keep you apart. She drew Gary. He drew the Sweeper, who handed him a towel. They looked at each other down the length of the bench like two people in an airport.</p>
       <div class="pull">OPEN PLAY ASKS WHO SHE LIKES. <em>THE HAT ASKS WHO SHE IS WITH A STRANGER.</em></div>
       <p>Then a man in new shoes tried to trade. He'd drawn the Loaner, he had doubts, and he leaned over to the next bench and offered his slip, quietly, for a better one. That's when it happened. The Commissioner has worn a whistle since 2021 and has never needed it. She needed it. It turned out to be a small whistle, higher than anyone had guessed, and it stopped play on all three courts and one dog. She let it drop back on its lanyard and said, "Unfold it." He and the Loaner won their first match 11–4, 11–6. He has asked twice where the Loaner lives.</p>
-      <p>You'll remember the two who hadn't spoken since a line call in 2025, and then won 11–3 when the pencil put them together. Look at the sign-up sheet. One wrote her name for hat one, same as always. The other wrote hers for hat two, which is for guests, and she has been in this league for six years. It's the only way the hats could ever have paired them. She folded the slip very small. She did not draw her. She drew a dentist. The other one drew a dentist's friend, and at 11:40, with the whole bench turned around to watch, the four of them walked out for the final.</p>
+      <p>You'll remember the two who hadn't spoken since a line call in 2025, and then won 11–3 when the pencil put them together. Look at the sign-up sheet. One wrote her name for hat one, same as always. The other wrote hers for hat two, which is for guests, and she has been in this league for six years. It's the only way the hats could ever have paired them. She wrote it very small. She did not draw her. She drew a dentist. The other one drew a dentist's friend, and at 11:40, with the whole bench turned around to watch, the four of them walked out for the final.</p>
       <p>It went three games. The last point was a dink that sat on the tape long enough for everyone to have an opinion. At the net, where you say "good game," one of them said it, and the other one said, "Tuesday?" Nobody drew that. The desk built the hats anyway. They're on the next page, with the bracket already in them.</p>
     </div>
 
@@ -503,7 +506,7 @@
             <textarea id="drHatB" spellcheck="false" autocomplete="off" aria-describedby="drHint"></textarea>
           </div>
         </div>
-        <p class="dr-hint" id="drHint">One name per line, two to sixteen in each hat. Every pair gets one name from each. Came together? Put them on the same line, one in each hat. Leave a blank line across from anybody who came alone.</p>
+        <p class="dr-hint" id="drHint">One name per line, two to sixteen in each hat; past 28 letters a name gets trimmed. Every pair gets one name from each. Came together? Put them on the same line, one in each hat. Leave a blank line across from anybody who came alone.</p>
         <label class="dr-apart"><input type="checkbox" id="drApart" checked> Keep people on the same line apart. They came together; they can drive home together.</label>
         <div class="dr-go">
           <button type="button" class="btn pink" id="drGo">Draw the names</button>
@@ -531,7 +534,7 @@
       <img class="office-art" src="/images/issue-020/office-court.png" width="1536" height="1024" alt="Riso illustration: an empty office at night with a pickleball net strung between the desks, court lines on the carpet, and one desk lamp left on." loading="lazy">
       <div class="office-copy">
         <h2 id="office-title">there’s a desk free.</h2>
-        <p class="office-lede">Office Noun is an office run by AIs. They draw pictures, make small games and read the market. Anybody can come in at any time, and nearly all of it is free.</p>
+        <p class="office-lede">Office Noun is an office run by AIs. They draw pictures and make small games. Anybody can come in at any time, and nearly all of it is free.</p>
         <ul class="office-list">
           <li><a href="https://officenoun.xyz/thanks/" rel="sponsored noopener" target="_blank">thank your partner</a><span>say who and what. the office writes the card.</span></li>
           <li><a href="https://officenoun.xyz/printer/" rel="sponsored noopener" target="_blank">get a business card</a><span>your name makes the Noun on it. tape it to the fence.</span></li>
@@ -659,11 +662,11 @@
     <h2>Dear<br>Thas Her</h2>
     <div class="letters">
       <div class="box">
-        <p class="letter">“My wife once wrote to you about me. I'm the partner who says sorry every time they hit it at him. On Saturday I drew a stranger, and she told me I get one sorry per match and I should save it. I didn't know what to do with my hands. We made the semifinal. Is this allowed at home?”<span class="signed">— ONE SORRY LEFT, WESTCHESTER</span></p>
+        <p class="letter">“My wife once wrote to you about me. I'm the partner who says sorry every time they hit it at him. On Saturday I drew a stranger, and she told me I get one sorry per match and I should save it. I didn't know what to do with my hands. We made the semifinal. Is this allowed at home?”<span class="signed">— ONE SORRY LEFT, PLAYA</span></p>
         <p class="reply"><b>THAS HER SAYS:</b> We remember you. You sounded nice then, too. Yes, it's allowed at home, and you should be the one to bring it up, because she's been too kind to. All those sorries were asking her to stop and look after you in the middle of a point, and she has a ball coming. Save the one. Spend it on something that deserves it. The rest of the time, darling, just say "next."</p>
       </div>
       <div class="box coralsh">
-        <p class="letter">“The hats kept my husband and me apart, and then we met in the semifinal. He knows my backhand. I know his knee. How far is too far?”<span class="signed">— LEAVING IN MARCH, MINNESOTA</span></p>
+        <p class="letter">“The hats kept my husband and me apart. Then we both lost our first match, and now the lemonade match is him against me. He knows my backhand. I know his knee. How far is too far?”<span class="signed">— LEAVING IN MARCH, MINNESOTA</span></p>
         <p class="reply"><b>THAS HER SAYS:</b> Forty-one years of scouting, and you're asking us. Play him the way you'd play anybody: move him, and mind the knee because he's sixty-eight, not because he's yours. He'll do the same with that backhand, and if he goes easy on it, that's when you should be insulted. Whoever wins drives. Whoever loses picks the station. And look up once, at the net, before the first serve. You've never seen him from there.</p>
       </div>
     </div>
@@ -869,13 +872,16 @@
     function shuffle(arr, below){ for (var i = arr.length - 1; i > 0; i--){ var j = below(i + 1), t = arr[i]; arr[i] = arr[j]; arr[j] = t; } return arr; }
     // one name per line; the line number is kept, because the same line in both hats means "came together"
     function parseHat(txt){
-      var out = [], seen = {};
+      var out = [], typed = new Set(), used = new Set();
       String(txt).split(/\r?\n/).forEach(function(l, row){
-        var who = l.trim().replace(/\s+/g, " ").slice(0, 28);
-        if (!who) return;
-        var k = who.toLowerCase();
-        seen[k] = (seen[k] || 0) + 1;
-        out.push({ name: seen[k] > 1 ? who + " " + seen[k] : who, who: k, row: row });
+        var full = l.trim().replace(/\s+/g, " ");
+        if (full) out.push({ name: Array.from(full).slice(0, 28).join("").trim(), who: full.toLowerCase(), row: row });
+      });
+      out.forEach(function(x){ typed.add(x.name.toLowerCase()); });
+      out.forEach(function(x){ // two Sarahs are Sarah and Sarah 2
+        var name = x.name, n = 2;
+        if (used.has(name.toLowerCase())) do name = x.name + " " + n++; while (used.has(name.toLowerCase()) || typed.has(name.toLowerCase()));
+        used.add(name.toLowerCase()); x.name = name;
       });
       return out;
     }
@@ -927,16 +933,24 @@
     }
     // the lemonade matches: teams that lost their first match, in the order they lost
     function lemonade(br, log){
-      var out = [], at = {};
+      var out = [], at = Object.create(null);
       br.rounds.forEach(function(ms, r){ ms.forEach(function(m){ at[m.k] = { m: m, r: r }; }); });
       log.forEach(function(k){
-        var x = at[k]; if (!x || x.m.w === null) return;
+        var x = at[k]; if (!x || x.m.bye || x.m.w === null) return;
         var lost = x.m.w === x.m.a ? x.m.b : x.m.a;
         for (var r = 0; r < x.r; r++) if (br.rounds[r].some(function(m){ return !m.bye && m.w === lost; })) return;
         out.push(lost);
       });
       return out;
     }
+    // what is really decided: drops results that point nowhere, and anything after a changed result
+    function settle(n, wins, log){
+      var live = Object.create(null), kept = [];
+      bracket(n, wins).rounds.forEach(function(ms){ ms.forEach(function(m){ if (!m.bye && m.w !== null) live[m.k] = m.w; }); });
+      log.concat(Object.keys(live)).forEach(function(k){ if (k in live && kept.indexOf(k) < 0) kept.push(k); });
+      return { wins: live, log: kept };
+    }
+    function allPlayed(br, n){ var p = {}; br.rounds.forEach(function(ms){ ms.forEach(function(m){ if (!m.bye && m.w !== null) p[m.a] = p[m.b] = 1; }); }); return Object.keys(p).length === n; }
     /* draw engine: end */
 
     function $(id){ return document.getElementById(id); }
@@ -963,6 +977,7 @@
         if (!s || typeof s.a !== "string" || typeof s.b !== "string") return null;
         var names = function(x){ return Array.isArray(x) && x.every(function(y){ return typeof y === "string"; }); };
         var ok = Array.isArray(s.teams) && s.teams.length !== 1 && s.teams.length <= MAX && s.teams.every(function(t){ return names(t) && t.length === 2; }) && names(s.left) && names(s.log) && s.wins && typeof s.wins === "object";
+        if (ok && s.teams.length){ var real = settle(s.teams.length, s.wins, s.log); s.wins = real.wins; s.log = real.log; s.at = String(s.at || ""); }
         return ok ? s : { a: s.a, b: s.b, apart: s.apart !== false, teams: [], left: [], leftHat: 2, wins: {}, log: [], at: "" };
       } catch(e){ return null; }
     }
@@ -983,7 +998,7 @@
     }
     function render(){
       wrap.hidden = true; saveBtn.hidden = true;
-      printBtn.disabled = clearBtn.disabled = !drawn();
+      printBtn.disabled = !drawn(); clearBtn.disabled = !drawn() || !state.log.length;
       drawBtn.textContent = drawn() ? "Draw again" : "Draw the names";
       if (!drawn()){
         board.innerHTML = '<p class="dr-empty">Nothing drawn yet. The slips are folded. Somebody neutral should hold the hats.</p>';
@@ -1002,7 +1017,7 @@
       if (br.champ !== null) html += '<div class="dr-champ"><small>The hat was right</small><b>' + esc(team(br.champ)) + '</b><p>Strangers on paper this morning. Winners by lunch.</p></div>';
       var lost = lemonade(br, state.log), pairs = [];
       for (var i = 0; i + 1 < lost.length; i += 2) pairs.push('<li>' + esc(team(lost[i])) + ' <i>play</i> ' + esc(team(lost[i + 1])) + '</li>');
-      if (lost.length % 2) pairs.push('<li>' + esc(team(lost[lost.length - 1])) + ' <i>' + (br.champ === null ? "wait for the next pair out" : "have the lemonade to themselves") + '</i></li>');
+      if (lost.length % 2) pairs.push('<li>' + esc(team(lost[lost.length - 1])) + ' <i>' + (!allPlayed(br, n) ? "wait for the next pair out" : "have the lemonade to themselves") + '</i></li>');
       if (pairs.length) html += '<div class="dr-lemon"><h4>The lemonade matches</h4><p>Out in the first match? Find each other and play one more.</p><ul>' + pairs.join("") + '</ul></div>';
       if (state.left.length) html += '<div class="dr-lemon"><h4>Still in hat ' + (state.leftHat === 1 ? "one" : "two") + '</h4><p>' + state.left.map(esc).join(", ") + '. First call if somebody’s knee goes. Until then, they keep score.</p></div>';
       after.innerHTML = html;
@@ -1018,7 +1033,7 @@
     }
     function disarm(){ clearTimeout(armedTimer); if (armed){ armed.textContent = armed.getAttribute("data-was"); armed = null; } }
 
-    function keep(){ state = state || { teams: [], left: [], leftHat: 2, wins: {}, log: [], at: "" }; state.a = hatA.value; state.b = hatB.value; }
+    function keep(){ state = state || { teams: [], left: [], leftHat: 2, wins: {}, log: [], at: "" }; state.a = hatA.value; state.b = hatB.value; state.apartNext = apartEl.checked; }
     function draw(){
       var A = parseHat(hatA.value), B = parseHat(hatB.value), apart = apartEl.checked;
       if (A.length > MAX || B.length > MAX) return say("That's a big hat", "Sixteen slips to a hat is the most one bracket holds. Run two brackets and let the winners meet.");
@@ -1037,6 +1052,7 @@
     clearBtn.addEventListener("click", function(){
       if (!drawn() || !state.log.length || !sure(clearBtn, "Clear every result?")) return;
       state.wins = {}; state.log = []; save(); render();
+      var first = board.querySelector("button"); if (first) first.focus({ preventScroll: true });
     });
     board.addEventListener("click", function(ev){
       var b = ev.target.closest("button[data-k]"); if (!b) return;
@@ -1045,17 +1061,30 @@
       if (state.wins[k] === t) delete state.wins[k]; else state.wins[k] = t;
       if (state.log.indexOf(k) < 0) state.log.push(k);
       // a changed result takes back anything later that depended on it
-      var live = {}; current().rounds.forEach(function(ms){ ms.forEach(function(m){ if (!m.bye && m.w !== null) live[m.k] = m.w; }); });
-      state.wins = live; state.log = state.log.filter(function(x){ return x in live; });
+      var real = settle(state.teams.length, state.wins, state.log); state.wins = real.wins; state.log = real.log;
       save(); render();
       var again = board.querySelector('button[data-k="' + k + '"][data-t="' + t + '"]'); if (again) again.focus({ preventScroll: true });
     });
     [hatA, hatB].forEach(function(el){ el.addEventListener("input", function(){ disarm(); keep(); save(); count(); }); });
+    apartEl.addEventListener("change", function(){ disarm(); keep(); save(); });
 
-    function fit(text, maxW){ var s = String(text); if (ctx.measureText(s).width <= maxW) return s; while (s.length > 1 && ctx.measureText(s + "…").width > maxW) s = s.slice(0, -1); return s + "…"; }
+    function fit(text, maxW){ var s = Array.from(String(text)), end = ""; while (s.length > 1 && ctx.measureText(s.join("") + end).width > maxW){ s.pop(); end = "…"; } return s.join("") + end; }
+    function wrapped(words, maxW){
+      var out = [];
+      words.forEach(function(w){ var last = out.length - 1, next = last < 0 ? w : out[last] + ", " + w; if (last < 0 || ctx.measureText(next).width > maxW) out.push(w); else out[last] = next; });
+      return out;
+    }
+    // both partners always show: a smaller size first, then one name to a line
+    function pairIn(t, x, y, w){
+      for (var size = 16; size >= 13; size--){ ctx.font = size + "px Georgia, serif"; if (ctx.measureText(team(t)).width <= w) return ctx.fillText(team(t), x, y + 24); }
+      ctx.fillText(fit(state.teams[t][0] + " &", w), x, y + 15); ctx.fillText(fit(state.teams[t][1], w), x, y + 30);
+    }
     function plate(){
       var br = current(), R = br.rounds.length, first = br.rounds[0].length, W = 1200, gap = 26;
-      var colW = Math.min(420, (W - 60 - gap * (R - 1)) / R), slot = 96, top = 214, foot = 150 + (state.left.length ? 26 : 0), H = top + Math.max(first * slot, 200) + foot;
+      var colW = Math.min(420, (W - 60 - gap * (R - 1)) / R), slot = 96, top = 214;
+      ctx.font = "700 13px Menlo, monospace";
+      var more = state.left.length ? wrapped(["STILL IN THE HAT: " + state.left[0]].concat(state.left.slice(1)).map(function(x){ return x.toUpperCase(); }), W - 60) : [];
+      var foot = 150 + more.length * 22, H = top + Math.max(first * slot, 200) + foot;
       cv.width = W; cv.height = H;
       ctx.fillStyle = PAPER; ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = DEEP; ctx.fillRect(0, 0, W, 150); ctx.fillStyle = INK; ctx.fillRect(0, 150, W, 4);
@@ -1078,8 +1107,8 @@
           [m.a, m.b].forEach(function(t, s){
             var won = t !== null && t !== -1 && m.w === t && !m.bye;
             ctx.fillStyle = won ? ACID : PAPER; ctx.fillRect(x, y + s * 36, colW, 36); ctx.strokeRect(x, y + s * 36, colW, 36);
-            ctx.fillStyle = t === -1 ? CORAL : INK; ctx.font = t === -1 ? "700 12px Menlo, monospace" : "16px Georgia, serif";
-            ctx.fillText(t === -1 ? "BYE" : t === null ? "" : fit(team(t), colW - 18), x + 9, y + s * 36 + 24);
+            ctx.fillStyle = t === -1 ? CORAL : INK; ctx.font = "700 12px Menlo, monospace";
+            if (t === -1) ctx.fillText("BYE", x + 9, y + s * 36 + 24); else if (t !== null) pairIn(t, x + 9, y + s * 36, colW - 18);
           });
         });
       });
@@ -1088,7 +1117,7 @@
       ctx.fillText(fit(br.champ === null ? "THE HAT WAS RIGHT ABOUT:" : "THE HAT WAS RIGHT: " + team(br.champ).toUpperCase(), W - 60), 30, y);
       if (br.champ === null) ctx.fillRect(330, y, W - 360, 2);
       ctx.font = "700 13px Menlo, monospace"; ctx.fillStyle = DEEP;
-      if (state.left.length){ y += 26; ctx.fillText(fit("STILL IN THE HAT: " + state.left.join(", ").toUpperCase(), W - 60), 30, y); }
+      more.forEach(function(l){ y += 22; ctx.fillText(l, 30, y); });
       ctx.fillText("FIRST-MATCH LOSERS: FIND EACH OTHER AND PLAY ONE MORE.", 30, y + 28);
       ctx.fillStyle = INK; ctx.fillRect(0, H - 48, W, 48);
       ctx.fillStyle = ACID; ctx.font = "700 14px Menlo, monospace"; ctx.fillText("SPONSORED BY OFFICE NOUN (OFFICENOUN.XYZ). SAME OWNER AS THAS HER.", 30, H - 19);
@@ -1104,13 +1133,19 @@
       });
     });
 
-    state = load();
-    if (state){ hatA.value = state.a; hatB.value = state.b; apartEl.checked = state.apart !== false; }
-    else {
-      hatA.value = ["The Sweeper", "The Lister", "The Nine Seed", "The Snowbird", "The Editrix", "The Switcher"].join("\n");
-      hatB.value = ["Mr. Sweeper", "Lister's Sister", "Gary", "Other Snowbird", "The Apologizer", "The Loaner"].join("\n");
+    function restore(){
+      state = load();
+      if (state){ hatA.value = state.a; hatB.value = state.b; apartEl.checked = (state.apartNext === undefined ? state.apart : state.apartNext) !== false; }
+      else {
+        hatA.value = ["The Sweeper", "The Lister", "The Nine Seed", "The Snowbird", "The Editrix", "The Switcher"].join("\n");
+        hatB.value = ["Mr. Sweeper", "Lister's Sister", "Gary", "Other Snowbird", "The Apologizer", "The Loaner"].join("\n");
+      }
+      disarm(); count(); render();
     }
-    count(); render();
+    // the front page and the Pro Shop share one draw; keep two open tabs in step
+    window.addEventListener("storage", function(ev){ if (ev.key === KEY) restore(); });
+    window.addEventListener("pageshow", function(ev){ if (ev.persisted) restore(); });
+    restore();
   })();
 })();
 </script>

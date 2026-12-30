@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 const read = (path) => readFileSync(new URL(`../public/${path}`, import.meta.url), "utf8");
 const between = (s, a, b) => { const i = s.indexOf(a); assert.ok(i >= 0, a); return s.slice(i, s.indexOf(b, i)); };
 const shop = read("tools/index.html"), copies = [read("index.html"), read("issue-020/index.html"), shop];
-const engine = new Function(`${between(shop, "/* draw engine: start", "/* draw engine: end")}; return { parseHat, pairUp, bracket, lemonade };`)();
+const engine = new Function(`${between(shop, "/* draw engine: start", "/* draw engine: end")}; return { parseHat, pairUp, bracket, lemonade, settle };`)();
 const below = (n) => Math.floor(Math.random() * n), hat = (...names) => engine.parseHat(names.join("\n"));
 
 test("every copy of The Draw is the same script", () => {
@@ -23,6 +23,8 @@ test("couples are kept apart, nobody draws themselves, and nobody is lost", () =
   }
   assert.equal(engine.pairUp(hat("Ann"), hat("Al"), true, below), null);
   assert.deepEqual(hat("Sarah", "sarah").map((x) => x.name), ["Sarah", "sarah 2"]);
+  assert.deepEqual(hat("Sarah", "sarah", "sarah 2").map((x) => x.name), ["Sarah", "sarah 3", "sarah 2"]);
+  assert.equal(hat("abcdefghijklmnopqrstuvwxyz1🎾x")[0].name.at(-1), "\udfbe");
 });
 
 test("every bracket from 2 to 16 pairs plays to one winner", () => {
@@ -41,8 +43,15 @@ test("every bracket from 2 to 16 pairs plays to one winner", () => {
   }
 });
 
+test("a damaged save can't break the page", () => {
+  const { wins, log } = engine.settle(3, { "0-0": 0, "0-1": 1, "9-9": 4, "1-0": 7 }, ["constructor", "0-0", "0-1", "0-1", "__proto__"]);
+  assert.deepEqual([{ ...wins }, log], [{ "0-1": 1 }, ["0-1"]]);
+  assert.deepEqual(engine.lemonade(engine.bracket(3, wins), ["toString", "0-0", ...log]), [2]);
+});
+
 test("the sponsor is named with its owner wherever it appears", () => {
   for (const html of copies) {
+    if (!html.includes("(function theDraw(){") && !html.includes("officenoun.xyz")) continue; // a later front page has its own sponsor, or none
     assert.match(html, /Sponsored by[\s\S]{0,140}?Office Noun[\s\S]{0,30}?Same owner as this zine/i);
     for (const [a] of html.matchAll(/<a [^>]*officenoun\.xyz[^>]*>/g)) assert.match(a, /rel="sponsored noopener"/);
   }
