@@ -2,7 +2,7 @@
 
 > THAS HER is the ladies pickleball monthly from El Segundo, California: a free web zine with 19 issues, sixteen tools and games that work in the browser, and two shelves of playlists.
 
-The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº 019 says January 2028 and came out on September 22, 2026. "Her" is whoever is playing. The tools are free and need no account. Signing the ladder takes a Tezos wallet.
+The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº 019 says January 2028 and came out on September 22, 2026. "Her" is whoever is playing. The tools are free and need no account. Players sign with a Tezos wallet. This site keeps the ratings in its own list.
 
 ## Start here
 
@@ -12,7 +12,7 @@ The stories are fiction and the tools are real. Cover dates run ahead of the cal
 ## Tools
 
 - [The Rotation](https://thasher.xyz/tools/#rotation): Draws a doubles round robin from her list of names: who plays, who partners whom and who sits. It keeps scores and standings.
-- [The Play Window](https://thasher.xyz/tools/#playwindow): Scores each daylight hour in Hollyglen, El Segundo, for wind, fog, rain and glare, and circles the best two hours to play.
+- [The Play Window](https://thasher.xyz/tools/#playwindow): Scores each daylight hour at Hollyglen Park in Hawthorne for wind, fog, rain and glare, and circles the best two hours to play.
 - [The Sundial](https://thasher.xyz/tools/#sundial): Shows where the sun sits over the court at any date and minute, and which end squints.
 - [The Stack Planner](https://thasher.xyz/tools/#planner): Draws the doubles formation that keeps both forehands in the middle.
 - [The Scout Desk](https://thasher.xyz/tools/#scout): Writes a match plan from four answers about the opponent, the court, the wind and the paddle.

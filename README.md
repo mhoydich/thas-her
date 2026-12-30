@@ -78,8 +78,9 @@ wedges intermittently — verify by driving the DOM and pixel-sampling
 ## Publishing a new issue
 
 1. `cp public/index.html public/issue-NNN/index.html`, then stamp the copy:
-   back-issue banner strip after `</header>`, title/og:title "(Back Issue)",
-   canonical + og:url → `/issue-NNN/`.
+   back-issue banner strip after `</header>`, canonical + og:url → `/issue-NNN/`.
+   Then give it a line in `discovery.json` (name, title, what it says, its tool, the day it went out)
+   and run `npm run discovery`, which writes its title, description and JSON-LD.
 2. Rewrite `public/index.html` with the new issue. Keep the reader services
    (SLSaaS desk + ladder script, wind report) — they carry across issues.
    Swap one plate ink per issue (Nº 002 put the rose plate on h2/pull/stamps).

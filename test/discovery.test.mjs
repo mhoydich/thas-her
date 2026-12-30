@@ -19,9 +19,10 @@ test("every page says what it is, once, at its own address", () => {
   for (const { path, html } of open) {
     const title = one(html, /<title>([^<]*)<\/title>/), description = one(html, /<meta name="description" content="([^"]*)"/);
     assert.ok(title.includes("THAS HER") && title.length <= 75, `${path}: ${title}`);
-    assert.ok(description.length >= 50, path);
+    assert.ok(description.length >= 50 && (path.startsWith("/thursday/") || description.length <= 170), `${path}: ${description.length}`);
+    assert.doesNotMatch(html.replace(/On-chain is the next rung\./g, ""), /on-chain|signed on tezos/i, `${path} says a rating is on the chain`);
     assert.ok(!titles.has(title), `two pages are called ${title}`); titles.add(title);
-    if (path !== "/issue-019/") { assert.ok(!descriptions.has(description), `${path} repeats a description`); descriptions.add(description); }
+    assert.ok(!descriptions.has(description), `${path} repeats a description`); descriptions.add(description);
     assert.equal(one(html, /<link rel="canonical" href="([^"]*)"/), `https://thasher.xyz${path}`);
     assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1, path);
   }
@@ -47,4 +48,6 @@ test("robots.txt lets everyone in and llms.txt stays short", () => {
   assert.match(read("public/robots.txt"), /^User-agent: \*\nAllow: \/$/m);
   assert.doesNotMatch(read("public/robots.txt"), /^Disallow: \/$/m);
   assert.ok(read("public/llms.txt").length < 9000);
+  assert.ok(read("public/index.html").includes('rel="describedby" href="/llms.txt"'));
+  assert.ok(read("public/llms.txt").includes("Hollyglen Park in Hawthorne"));
 });
