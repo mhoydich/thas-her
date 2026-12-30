@@ -3,7 +3,8 @@
 //   node scripts/discovery.mjs           writes titles, JSON-LD, sitemap.xml, robots.txt and llms.txt into public/
 //   node scripts/discovery.mjs --check   changes nothing; fails if something in public/ is out of date
 //
-// For a new issue: add its line to discovery.json, then run this.
+// For a new issue: add its line to discovery.json, then run this. The newest issue needs "cover" (the month printed on it) and "out".
+// The tool count is written in words below, and leaves out the ladder, which is a list and not a tool.
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
@@ -52,8 +53,8 @@ page("/", {
 });
 for (const i of issues) page(`/issue-${i.n}/`, { title: i.title, description: i.says, graph: [issue(i), magazine, trail(`Nº ${i.n}, ${i.name}`, `/issue-${i.n}/`)] });
 page("/tools/", {
-  title: "The Pro Shop: 16 free pickleball tools and games | THAS HER",
-  description: "Sixteen free browser tools from the THAS HER zine: a round robin maker, stacking planner, dink metronome, sun and forecast checks, games and a cover maker.",
+  title: "The Pro Shop: 17 free pickleball tools and games | THAS HER",
+  description: "Seventeen free browser tools from the THAS HER zine: a mixed doubles draw, round robin maker, stacking planner, dink metronome, sun and forecast checks, and games.",
   graph: [{ "@type": "CollectionPage", "@id": at("/tools/"), url: at("/tools/"), name: "The Pro Shop", inLanguage: "en-US", dateModified: site.changed, isPartOf: { "@id": magazine["@id"] },
     mainEntity: { "@type": "ItemList", numberOfItems: tools.length, itemListElement: listed(tools.map((t) => ({
       "@type": "WebApplication", name: t.name, url: at(`/tools/#${t.id}`), description: t.does, applicationCategory: `${t.kind ?? "Sports"}Application`, operatingSystem: "Any, in a web browser", isAccessibleForFree: true }))) } },
@@ -88,9 +89,9 @@ Sitemap: ${at("/sitemap.xml")}
 
 save("public/llms.txt", `# ${site.name}
 
-> ${site.name} is ${site.line}: a free web zine with ${issues.length} issues, sixteen tools and games that work in the browser, and two shelves of playlists.
+> ${site.name} is ${site.line}: a free web zine with ${issues.length} issues, seventeen tools and games that work in the browser, and two shelves of playlists.
 
-The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº ${latest.n} says January 2028 and came out on September 22, 2026. "Her" is whoever is playing. The tools are free and need no account. Players sign with a Tezos wallet. This site keeps the ratings in its own list.
+The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº ${latest.n} says ${latest.cover} and came out on ${new Date(latest.out).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}. "Her" is whoever is playing. The tools are free and need no account. Players sign with a Tezos wallet. This site keeps the ratings in its own list.
 
 ## Start here
 

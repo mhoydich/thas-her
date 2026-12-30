@@ -1,10 +1,10 @@
 # THAS HER
 
-The ladies pickleball monthly. El Segundo, CA. Nineteen issues so far.
+The ladies pickleball monthly. El Segundo, CA. Twenty issues so far.
 **LIVE at https://thasher.xyz** (Cloudflare Pages project `thasher`,
 DNS at Namecheap — see Deploy notes).
 
-`public/` is the live site. Notes on issues 016 to 019 are in `docs/ISSUES.md`.
+`public/` is the live site. Notes on issues 016 to 020 are in `docs/ISSUES.md`.
 
 ## Put a change live
 
