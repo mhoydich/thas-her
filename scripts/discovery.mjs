@@ -36,7 +36,10 @@ function page(path, { title, description, graph, icon }) {
   const swap = (pattern, to) => { if (!pattern.test(html)) throw new Error(`${file} has no ${pattern}`); html = html.replace(pattern, () => to); };
   if (title) { swap(/<title>[^<]*<\/title>/, `<title>${text(title)}</title>`); swap(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${quoted(title)}">`); }
   if (description) swap(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${quoted(description)}">`);
-  if (icon) swap(/<link rel="icon" href="[^"]*"[^>]*>/, `<link rel="icon" href="${icon}" type="image/svg+xml">`);
+  if (path === "/" && !html.includes('rel="describedby"')) {
+    swap(/<\/head>/, '<link rel="describedby" href="/llms.txt" type="text/plain">\n</head>');
+  }
+  if (icon) swap(/<link rel="icon" href="[^"]*"[^>]*>/, `<link rel="icon" href="${icon}" type="image/png" sizes="144x144">`);
   const block = `<script type="application/ld+json" id="about-this-page">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>`;
   const old = /<script type="application\/ld\+json" id="about-this-page">[\s\S]*?<\/script>/;
   if (old.test(html)) html = html.replace(old, () => block); else swap(/(<link rel="canonical" href="[^"]*">)/, `${html.match(/<link rel="canonical" href="[^"]*">/)[0]}\n${block}`);
@@ -44,12 +47,13 @@ function page(path, { title, description, graph, icon }) {
 }
 
 page("/", {
-  description: site.description, icon: "/favicon.svg",
+  description: site.description, icon: "/favicon.png",
   graph: [{ "@type": "WebSite", "@id": at("/#website"), name: site.name, url: at("/"), description: site.description, inLanguage: "en-US" }, magazine, issue(latest)],
 });
-for (const i of issues) page(`/issue-${i.n}/`, { title: i.title, graph: [issue(i), magazine, trail(`Nº ${i.n}, ${i.name}`, `/issue-${i.n}/`)] });
+for (const i of issues) page(`/issue-${i.n}/`, { title: i.title, description: i.says, graph: [issue(i), magazine, trail(`Nº ${i.n}, ${i.name}`, `/issue-${i.n}/`)] });
 page("/tools/", {
   title: "The Pro Shop: 16 free pickleball tools and games | THAS HER",
+  description: "Sixteen free browser tools from the THAS HER zine: a round robin maker, stacking planner, dink metronome, sun and forecast checks, games and a cover maker.",
   graph: [{ "@type": "CollectionPage", "@id": at("/tools/"), url: at("/tools/"), name: "The Pro Shop", inLanguage: "en-US", dateModified: site.changed, isPartOf: { "@id": magazine["@id"] },
     mainEntity: { "@type": "ItemList", numberOfItems: tools.length, itemListElement: listed(tools.map((t) => ({
       "@type": "WebApplication", name: t.name, url: at(`/tools/#${t.id}`), description: t.does, applicationCategory: `${t.kind ?? "Sports"}Application`, operatingSystem: "Any, in a web browser", isAccessibleForFree: true }))) } },
@@ -57,6 +61,7 @@ page("/tools/", {
 });
 page("/listening-rooms/", {
   title: "Listening Rooms: four playlists for pickleball days | THAS HER",
+  description: "Four THAS HER playlists for pickleball days. Open Play, Kitchen Fire, “Third Game, Deuce” and Prom Night at the Rec Center each have a board of 40 pins.",
   graph: [{ "@type": "CollectionPage", "@id": at("/listening-rooms/"), url: at("/listening-rooms/"), name: "Listening Rooms", inLanguage: "en-US", isPartOf: { "@id": magazine["@id"] },
     mainEntity: { "@type": "ItemList", numberOfItems: rooms.length, itemListElement: listed(rooms.map((r) => ({ "@type": "MusicPlaylist", name: r.name, url: r.spotify }))) } },
   magazine, trail("Listening Rooms", "/listening-rooms/")],
@@ -85,7 +90,7 @@ save("public/llms.txt", `# ${site.name}
 
 > ${site.name} is ${site.line}: a free web zine with ${issues.length} issues, sixteen tools and games that work in the browser, and two shelves of playlists.
 
-The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº ${latest.n} says January 2028 and came out on September 22, 2026. "Her" is whoever is playing. The tools are free and need no account. Signing the ladder takes a Tezos wallet.
+The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº ${latest.n} says January 2028 and came out on September 22, 2026. "Her" is whoever is playing. The tools are free and need no account. Players sign with a Tezos wallet. This site keeps the ratings in its own list.
 
 ## Start here
 
