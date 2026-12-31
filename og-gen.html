@@ -31,10 +31,6 @@ async function draw(){
   x.restore();
   x.fillStyle = INK; x.fillRect(0,436,1200,4); x.fillRect(0,520,1200,4);
 
-  // floral riso dots upper right
-  const dots=[[1050,110,64,PINK],[1140,190,42,ACID],[1105,60,26,CORAL],[990,205,30,PAPER]];
-  for(const [dx,dy,r,col] of dots){ x.fillStyle=col; x.beginPath(); x.arc(dx,dy,r,0,7); x.fill(); }
-
   // masthead — cropped, bleeding off both edges like the cover
   x.font = "300px Anton";
   x.textBaseline = "alphabetic";
@@ -48,10 +44,10 @@ async function draw(){
   x.fillStyle = PAPER;
   x.fillText("THE LADIES PICKLEBALL MONTHLY", 36, 396);
   x.fillStyle = ACID;
-  x.fillText("ISSUE Nº 015 — THE PROM ISSUE, THE PARTY FINALE — EL SEGUNDO, CALIF.", 36, 428);
+  x.fillText("ISSUE Nº 020 — THE MIXED DRAW ISSUE — SPONSORED BY OFFICE NOUN, SAME OWNER", 36, 428);
 
   // tag chip
-  const tag = "LASERS ON. HAIR UP. DINK TO THE SLOW ONE.";
+  const tag = "TWO HATS. ONE NAME. NO PUTTING IT BACK.";
   x.font = "700 21px Menlo, monospace";
   const tw = x.measureText(tag).width;
   x.fillStyle = INK; x.fillRect(1200-tw-56, 545, tw+36, 44);
@@ -64,6 +60,15 @@ async function draw(){
   for(const [hx,hy] of [[104,546],[136,542],[118,572],[142,570],[100,570]]){
     x.beginPath(); x.arc(hx,hy,5.5,0,7); x.fill();
   }
+
+  // two hats, upside down and full of slips (swap this drawing each issue)
+  const hat=(cx,y,col,brim)=>{
+    x.lineWidth=5; x.strokeStyle=INK;
+    for(const [dx,dy,a] of [[-34,-26,-.3],[4,-38,.15],[38,-24,.4],[-12,-18,.1]]){ x.save(); x.translate(cx+dx,y+dy); x.rotate(a); x.fillStyle=PAPER; x.fillRect(-19,-13,38,26); x.strokeRect(-19,-13,38,26); x.restore(); }
+    x.fillStyle=col; x.beginPath(); x.moveTo(cx-62,y); x.lineTo(cx-48,y+72); x.lineTo(cx+48,y+72); x.lineTo(cx+62,y); x.closePath(); x.fill(); x.stroke();
+    x.fillRect(cx-brim,y-8,brim*2,18); x.strokeRect(cx-brim,y-8,brim*2,18);
+  };
+  hat(296,542,ACID,104); hat(522,542,CORAL,84);
 
   // riso grain
   x.globalAlpha = .05; x.fillStyle = INK;

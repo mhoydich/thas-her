@@ -35,6 +35,25 @@ route.
   superseded by this directory; the OG-card generator used for 016-018 lives in
   the session scratchpad and is reproducible from `~/thas-her/og-gen.html`.
 
+## Issue 020 — THE MIXED DRAW ISSUE (February 2028)
+
+The zine's first sponsored issue. Two-hats plate (deep-teal h2, pink shadow,
+coral em). New cast: the Milliner. The Commissioner blew the whistle, once.
+Next month teased: March, the hour she loses.
+
+- **THE DRAW**: two lists (2 to 16 names each) → random mixed pairs → knockout
+  bracket. The same line in both hats means "came together", and those two are
+  never drawn as partners (they can still meet as opponents). Every legal set
+  of pairs is equally likely. Byes go by luck. First-match losers are paired
+  for a lemonade match. State in localStorage `thasher-draw-v1`, shared with
+  `/tools/#draw`. The script is the same in all three pages, and
+  `test/draw.test.mjs` checks that and the bracket.
+- **Sponsor**: Office Noun has the same owner as the zine, so every credit says
+  so: under the masthead, on the ad, on the tool and on the printed card. Links
+  use `rel="sponsored"`. The ad sits on its own paper and starts with the word
+  Advertisement. No coin talk. Whether money changed hands isn't stated.
+- "The hat, on the record" is fact, with sources. The rest of the league isn't.
+
 ## Issue 019 — THE ROUND ROBIN ISSUE (shipped 2026-09-22)
 
 January 2028, after the almanac. Clipboard plate (pink h2, ink shadow,
