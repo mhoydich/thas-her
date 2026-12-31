@@ -5,7 +5,7 @@
     "name": "THAS HER",
     "line": "the ladies pickleball monthly from El Segundo, California",
     "description": "THAS HER is the ladies pickleball monthly from El Segundo, California: court stories, free tools to play with and playlists. In hand: Nº 020, The Mixed Draw Issue.",
-    "changed": "2026-12-30"
+    "changed": "2026-12-31"
   },
   "issues": [
     {"n": "001", "name": "The Kitchen Is Hers", "title": "The Kitchen Is Hers | THAS HER Nº 001, ladies pickleball monthly", "says": "The first THAS HER: who decides the weak side in mixed doubles, a foam-core paddle check, courts around El Segundo, and a rating she signs herself.", "tool": "Self Level Setting, a rating she gives herself", "changed": "2026-12-30"},
@@ -27,7 +27,7 @@
     {"n": "017", "name": "The Field Notes Issue", "title": "The Field Notes Issue: a pickleball life list | THAS HER Nº 017", "says": "THAS HER for November 2027: snowbird season on the courts, and a life list of twelve species of the Tuesday league to log and print.", "tool": "The Life List, twelve species of the Tuesday league", "out": "2026-09-11", "changed": "2026-12-30"},
     {"n": "018", "name": "The Golden Hour Issue", "title": "The Golden Hour Issue: sun and shade on court | THAS HER Nº 018", "says": "THAS HER for December 2027: the low winter sun, a sundial that shows which end of the court is squinting, and when to switch sides.", "tool": "The Sundial, where the sun sits over the court", "out": "2026-09-11", "changed": "2026-12-30"},
     {"n": "019", "name": "The Round Robin Issue", "title": "The Round Robin Issue, with a doubles draw | THAS HER Nº 019", "says": "THAS HER for January 2028: a round robin maker for 4 to 24 players on 1 to 4 courts. It keeps repeat partners down and byes fair, and adds up the standings.", "tool": "The Rotation, a doubles round robin schedule", "out": "2026-09-22", "changed": "2026-12-30"},
-    {"n": "020", "name": "The Mixed Draw Issue", "title": "The Mixed Draw Issue, with a bracket from two hats | THAS HER Nº 020", "says": "THAS HER for February 2028: a mixed doubles draw from two hats. Random pairs, couples kept apart, and a bracket. Sponsored by Office Noun; same owner.", "tool": "The Draw, random mixed partners and a knockout bracket", "cover": "February 2028", "out": "2026-12-30", "changed": "2026-12-30"}
+    {"n": "020", "name": "The Mixed Draw Issue", "title": "The Mixed Draw Issue, with a bracket from two hats | THAS HER Nº 020", "says": "THAS HER for February 2028: a mixed doubles draw from two hats. Random pairs, couples kept apart, and a bracket. Sponsored by Office Noun; same owner.", "tool": "The Draw, random mixed partners and a knockout bracket", "cover": "February 2028", "out": "2026-12-31", "changed": "2026-12-31"}
   ],
   "tools": [
     {"id": "draw", "name": "The Draw", "does": "Pulls random mixed doubles partners from two lists of names, keeps couples apart if she likes, and builds a knockout bracket for up to 16 pairs.", "issue": "020"},

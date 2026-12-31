@@ -2,7 +2,7 @@
 
 > THAS HER is the ladies pickleball monthly from El Segundo, California: a free web zine with 20 issues, seventeen tools and games that work in the browser, and two shelves of playlists.
 
-The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº 020 says February 2028 and came out on December 30, 2026. "Her" is whoever is playing. The tools are free and need no account. Players sign with a Tezos wallet. This site keeps the ratings in its own list.
+The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº 020 says February 2028 and came out on December 31, 2026. "Her" is whoever is playing. The tools are free and need no account. Players sign with a Tezos wallet. This site keeps the ratings in its own list.
 
 ## Start here
 
