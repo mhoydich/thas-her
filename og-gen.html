@@ -44,10 +44,10 @@ async function draw(){
   x.fillStyle = PAPER;
   x.fillText("THE LADIES PICKLEBALL MONTHLY", 36, 396);
   x.fillStyle = ACID;
-  x.fillText("ISSUE Nº 020 — THE MIXED DRAW ISSUE — SPONSORED BY OFFICE NOUN, SAME OWNER", 36, 428);
+  x.fillText("ISSUE Nº 021 — THE LATE LIGHT ISSUE — SPONSORED BY OFFICE NOUN, SAME OWNER", 36, 428);
 
   // tag chip
-  const tag = "TWO HATS. ONE NAME. NO PUTTING IT BACK.";
+  const tag = "SHE GETS IT BACK AT SIX.";
   x.font = "700 21px Menlo, monospace";
   const tw = x.measureText(tag).width;
   x.fillStyle = INK; x.fillRect(1200-tw-56, 545, tw+36, 44);
@@ -61,14 +61,11 @@ async function draw(){
     x.beginPath(); x.arc(hx,hy,5.5,0,7); x.fill();
   }
 
-  // two hats, upside down and full of slips (swap this drawing each issue)
-  const hat=(cx,y,col,brim)=>{
-    x.lineWidth=5; x.strokeStyle=INK;
-    for(const [dx,dy,a] of [[-34,-26,-.3],[4,-38,.15],[38,-24,.4],[-12,-18,.1]]){ x.save(); x.translate(cx+dx,y+dy); x.rotate(a); x.fillStyle=PAPER; x.fillRect(-19,-13,38,26); x.strokeRect(-19,-13,38,26); x.restore(); }
-    x.fillStyle=col; x.beginPath(); x.moveTo(cx-62,y); x.lineTo(cx-48,y+72); x.lineTo(cx+48,y+72); x.lineTo(cx+62,y); x.closePath(); x.fill(); x.stroke();
-    x.fillRect(cx-brim,y-8,brim*2,18); x.strokeRect(cx-brim,y-8,brim*2,18);
-  };
-  hat(296,542,ACID,104); hat(522,542,CORAL,84);
+  // a late sun on the horizon and a clock an hour behind it (swap this drawing each issue)
+  x.lineWidth=5; x.strokeStyle=INK; x.fillStyle=CORAL; x.beginPath(); x.arc(410,626,88,Math.PI,0); x.closePath(); x.fill(); x.stroke();
+  for(let a=1;a<8;a++){ const t=Math.PI+a*Math.PI/8; x.beginPath(); x.moveTo(410+Math.cos(t)*98,622+Math.sin(t)*98); x.lineTo(410+Math.cos(t)*112,622+Math.sin(t)*112<530?530:622+Math.sin(t)*112); x.stroke(); }
+  x.fillStyle=PAPER; x.beginPath(); x.arc(640,577,42,0,7); x.fill(); x.stroke();
+  x.beginPath(); x.moveTo(640,548); x.lineTo(640,577); x.lineTo(651,596); x.stroke();
 
   // riso grain
   x.globalAlpha = .05; x.fillStyle = INK;

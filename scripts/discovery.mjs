@@ -53,8 +53,8 @@ page("/", {
 });
 for (const i of issues) page(`/issue-${i.n}/`, { title: i.title, description: i.says, graph: [issue(i), magazine, trail(`Nº ${i.n}, ${i.name}`, `/issue-${i.n}/`)] });
 page("/tools/", {
-  title: "The Pro Shop: 17 free pickleball tools and games | THAS HER",
-  description: "Seventeen free browser tools from the THAS HER zine: a mixed doubles draw, round robin maker, stacking planner, dink metronome, sun and forecast checks, and games.",
+  title: "The Pro Shop: 18 free pickleball tools and games | THAS HER",
+  description: "Eighteen free browser tools from the THAS HER zine: sunset and forecast checks, a mixed doubles draw, round robin maker, stacking planner, dink metronome, and games.",
   graph: [{ "@type": "CollectionPage", "@id": at("/tools/"), url: at("/tools/"), name: "The Pro Shop", inLanguage: "en-US", dateModified: site.changed, isPartOf: { "@id": magazine["@id"] },
     mainEntity: { "@type": "ItemList", numberOfItems: tools.length, itemListElement: listed(tools.map((t) => ({
       "@type": "WebApplication", name: t.name, url: at(`/tools/#${t.id}`), description: t.does, applicationCategory: `${t.kind ?? "Sports"}Application`, operatingSystem: "Any, in a web browser", isAccessibleForFree: true }))) } },
@@ -89,7 +89,7 @@ Sitemap: ${at("/sitemap.xml")}
 
 save("public/llms.txt", `# ${site.name}
 
-> ${site.name} is ${site.line}: a free web zine with ${issues.length} issues, seventeen tools and games that work in the browser, and two shelves of playlists.
+> ${site.name} is ${site.line}: a free web zine with ${issues.length} issues, eighteen tools and games that work in the browser, and two shelves of playlists.
 
 The stories are fiction and the tools are real. Cover dates run ahead of the calendar: Nº ${latest.n} says ${latest.cover} and came out on ${new Date(latest.out).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}. "Her" is whoever is playing. The tools are free and need no account. Players sign with a Tezos wallet. This site keeps the ratings in its own list.
 

@@ -35,6 +35,25 @@ route.
   superseded by this directory; the OG-card generator used for 016-018 lives in
   the session scratchpad and is reproducible from `~/thas-her/og-gen.html`.
 
+## Issue 021 — THE LATE LIGHT ISSUE (March 2028)
+
+Second issue sponsored by Office Noun; same rules as 020. Late-light plate (ink
+h2, acid shadow, coral em). New cast: the Arizonan, whose Phoenix watch is an
+hour early all winter and right from March. The Snowbirds went home and left a
+visor. Next month teased: April, rain delay.
+
+- **THE LATE LIGHT**: city (or her own spot, rounded to a tenth of a degree and
+  kept in the browser), when work ends, the trip, minutes a game → games before
+  sunset (or the end of civil twilight) on the last weekday before the clocks go
+  forward and the first one after. Also a chart of the year and the 15th of each
+  month. NOAA solar equations; checked against the US Naval Observatory in
+  `test/latelight.test.mjs`. No network.
+- Change dates come from the browser's own time zone data, never from a rule in
+  the code. Congress was still arguing about ending the change when this went
+  out. Phoenix and Honolulu get their own answer.
+- State in localStorage `thasher-late-light-v1`, shared with `/tools/#latelight`.
+- "The hour, on the record" is fact, with sources.
+
 ## Issue 020 — THE MIXED DRAW ISSUE (February 2028)
 
 The zine's first sponsored issue. Two-hats plate (deep-teal h2, pink shadow,
