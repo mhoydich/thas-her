@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Late Light Issue: games before dark | THAS HER Nº 021</title>
+<meta name="description" content="THAS HER for March 2028: the hour the clocks take, and a tool that counts the games she gets after work before sunset. Sponsored by Office Noun; same owner.">
+<meta property="og:title" content="The Late Light Issue: games before dark | THAS HER Nº 021">
+<meta property="og:description" content="They take an hour while she sleeps. THE LATE LIGHT works out the sunset and counts the games she gets after work when the clocks change. Sponsored by Office Noun; same owner.">
+<meta property="og:url" content="https://thasher.xyz/issue-021/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thasher.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thasher.xyz/issue-021/">
+<script type="application/ld+json" id="about-this-page">{"@context":"https://schema.org","@graph":[{"@type":"PublicationIssue","@id":"https://thasher.xyz/issue-021/#issue","url":"https://thasher.xyz/issue-021/","name":"The Late Light Issue","issueNumber":"021","datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"en-US","isPartOf":{"@id":"https://thasher.xyz/#magazine"}},{"@type":"Periodical","@id":"https://thasher.xyz/#magazine","name":"THAS HER","url":"https://thasher.xyz/","description":"THAS HER is the ladies pickleball monthly from El Segundo, California.","inLanguage":"en-US"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"THAS HER","item":"https://thasher.xyz/"},{"@type":"ListItem","position":2,"name":"Nº 021, The Late Light Issue","item":"https://thasher.xyz/issue-021/"}]}]}</script>
+<meta name="theme-color" content="#5F9EAE">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="144x144">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#5F9EAE; --teal-deep:#33646F; --acid:#DCCE52; --coral:#D94F38;
+    --paper:#F2E8D0; --pink:#D96A8A; --ink:#1C1B17;
+    --mono:"Departure Mono", ui-monospace, Menlo, "Courier New", monospace;
+    --serif: Georgia, "Times New Roman", serif;
+    --display:"Anton", "Arial Narrow", Impact, sans-serif;
+    /* the late-light plate: black ink, acid shadow, coral accent */
+    --plate:var(--ink); --plate-shadow:var(--acid); --plate-accent:var(--coral);
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  [hidden]{ display:none !important; }
+  html{ background:var(--teal-deep); }
+  body{ background:var(--paper); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; overflow-x:hidden; position:relative; }
+  ::selection{ background:var(--acid); color:var(--ink); }
+
+  /* riso grain, tiled — daylight stock */
+  body::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.11 0 0 0 0 0.105 0 0 0 0 0.09 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:280px 280px;
+  }
+
+  .sheet{ max-width:1080px; margin:0 auto; padding:0 20px 0; }
+
+  header{ position:relative; overflow:hidden; border-bottom:4px solid var(--ink); background:var(--teal); }
+  .mast-eyebrow{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--paper);
+    padding:14px 0 0; flex-wrap:wrap;
+  }
+  .mast-eyebrow b{ color:var(--acid); font-weight:400; }
+  .masthead{
+    font-family:var(--display); font-size:clamp(88px, 21.5vw, 250px);
+    line-height:.82; letter-spacing:-.005em; color:var(--acid);
+    text-shadow:5px 4px 0 var(--teal-deep);
+    margin:2px 0 -0.115em -0.03em; user-select:none; white-space:nowrap;
+  }
+  .masthead .crop{ display:inline-block; transform:translateY(.06em); }
+  .mast-sub{
+    position:absolute; right:20px; bottom:12px;
+    font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--paper);
+    background:var(--ink); padding:5px 9px;
+  }
+
+  .net{
+    height:56px; border-top:3px solid var(--ink); border-bottom:3px solid var(--ink);
+    background:
+      repeating-linear-gradient(63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      repeating-linear-gradient(-63deg, transparent 0 9px, color-mix(in srgb, var(--acid) 75%, transparent) 9px 10.5px),
+      var(--teal);
+  }
+  .net.thin{ height:30px; }
+
+  .coverlines{ display:flex; flex-wrap:wrap; gap:0; border-bottom:4px solid var(--ink); background:var(--paper); }
+  .coverlines a{
+    flex:1 1 190px; padding:14px 18px;
+    font-family:var(--display); font-size:clamp(15px, 1.8vw, 20px); text-transform:uppercase; letter-spacing:.03em;
+    color:var(--ink); text-decoration:none; border-right:3px solid var(--ink);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  .coverlines a:last-child{ border-right:none; }
+  .coverlines a:hover{ background:var(--acid); }
+  .coverlines .pg{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--coral); }
+
+  .thursday-promo{ padding:46px 0 54px; background:var(--teal-deep); border-bottom:4px solid var(--ink); }
+  .thursday-promo__panel{
+    display:grid; grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr); overflow:hidden;
+    background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink);
+  }
+  .thursday-promo__art{ position:relative; min-height:430px; }
+  .thursday-promo__art img{ width:100%; height:100%; object-fit:cover; position:absolute; inset:0; }
+  .thursday-promo__label{
+    position:absolute; left:14px; bottom:14px; padding:7px 10px; background:var(--ink); color:var(--acid);
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+  }
+  .thursday-promo__copy{ display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(28px,5vw,58px); }
+  .thursday-promo h2{ color:var(--ink); text-shadow:4px 3px 0 var(--pink); margin-bottom:18px; }
+  .thursday-promo__lede{ max-width:29em; margin-bottom:18px; font-size:clamp(18px,2vw,23px); font-style:italic; line-height:1.38; }
+  .thursday-promo__edit{
+    max-width:44em; margin-bottom:20px; padding:11px 13px; border-left:6px solid var(--coral);
+    font-family:var(--mono); font-size:10px; letter-spacing:.08em; line-height:1.65; text-transform:uppercase;
+  }
+  .thursday-promo__actions{ display:flex; gap:12px; flex-wrap:wrap; }
+
+  section{ padding:56px 0; position:relative; }
+  section.band{ background:var(--teal); color:var(--ink); border-top:4px solid var(--ink); border-bottom:4px solid var(--ink); }
+  .kicker{
+    font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--paper); display:inline-block; background:var(--teal-deep); padding:5px 10px; margin-bottom:14px;
+  }
+  .band .kicker{ background:var(--ink); color:var(--acid); }
+  h2{
+    font-family:var(--display); font-size:clamp(44px, 7.5vw, 84px); line-height:.9; text-transform:uppercase;
+    color:var(--plate); text-shadow:4px 3px 0 var(--plate-shadow); /* the late-light plate */
+    text-wrap:balance; margin-bottom:18px;
+  }
+  h2 em{ font-style:normal; color:var(--plate-accent); }
+  .band h2{ color:var(--paper); text-shadow:4px 3px 0 var(--ink); }
+  .band h2 em{ color:var(--acid); }
+  h3{ font-family:var(--display); font-size:22px; text-transform:uppercase; letter-spacing:.02em; margin-bottom:8px; }
+  .standfirst{ font-style:italic; font-size:clamp(19px, 2.4vw, 24px); line-height:1.4; max-width:34em; margin-bottom:26px; }
+  .byline{ font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:26px; }
+
+  .box{ background:var(--paper); color:var(--ink); border:3px solid var(--ink); box-shadow:8px 8px 0 var(--ink); padding:24px; }
+  .box.tealsh{ box-shadow:8px 8px 0 var(--teal); }
+  .box.coralsh{ box-shadow:8px 8px 0 var(--coral); }
+
+  .stamp{
+    position:absolute;
+    font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--coral); border:2px solid var(--coral); border-radius:50%;
+    width:100px; height:100px; display:flex; align-items:center; justify-content:center; text-align:center;
+    padding:10px; line-height:1.5; transform:rotate(-12deg); opacity:.9; pointer-events:none;
+  }
+
+  .feature-cols{ columns:2; column-gap:36px; column-rule:1px solid var(--teal); max-width:64em; }
+  .feature-cols p{ margin-bottom:1em; break-inside:avoid-column; }
+  .feature-cols p:first-child::first-letter{ font-family:var(--display); float:left; font-size:74px; line-height:.78; padding:6px 10px 0 0; color:var(--coral); }
+  .pull{
+    font-family:var(--display); font-size:clamp(24px, 3.2vw, 34px); line-height:1.05; text-transform:uppercase; color:var(--teal-deep);
+    border-top:3px solid var(--coral); border-bottom:3px solid var(--coral); padding:14px 0; margin:10px 0 18px; break-inside:avoid-column;
+  }
+  .pull em{ font-style:normal; color:var(--coral); }
+
+  .hotm{ display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--teal-deep); }
+  .hotm-art{
+    background:
+      radial-gradient(circle at 74% 30%, var(--acid) 0 15%, transparent 15.5%),
+      linear-gradient(180deg, var(--paper) 0 34%, color-mix(in srgb, var(--paper) 40%, var(--teal)) 34% 52%, var(--teal) 52% 100%),
+      var(--teal);
+    border-right:3px solid var(--ink); min-height:230px; position:relative;
+  }
+  .hotm-art::after{
+    content:""; position:absolute; left:0; right:0; bottom:0; height:38%;
+    background:
+      linear-gradient(90deg, transparent 0 48%, var(--paper) 48% 52%, transparent 52%),
+      repeating-linear-gradient(0deg, transparent 0 7px, color-mix(in srgb, var(--teal-deep) 35%, transparent) 7px 8px);
+    border-top:3px solid var(--ink);
+  }
+  .hotm-art span{
+    position:absolute; left:12px; bottom:10px; z-index:1;
+    font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+    background:var(--ink); color:var(--acid); padding:4px 7px;
+  }
+  .hotm-copy{ background:var(--paper); color:var(--ink); padding:22px; }
+  .statline{ display:flex; gap:0; border:2px solid var(--ink); margin-top:14px; font-variant-numeric:tabular-nums; }
+  .statline div{ flex:1; padding:8px 6px; text-align:center; border-right:2px solid var(--ink); }
+  .statline div:last-child{ border-right:none; }
+  .statline b{ font-family:var(--display); font-size:26px; display:block; color:var(--coral); }
+  .statline small{ font-family:var(--mono); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+
+  .shell{ background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); }
+  .shell-head{
+    background:var(--pink); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .shell-head h3{ color:var(--ink); font-size:clamp(24px,3.2vw,34px); margin:0; text-shadow:3px 2px 0 var(--paper); }
+  .shell-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--ink); text-transform:uppercase; }
+  .shell-body{ padding:26px; }
+  /* ================= THE LATE LIGHT (issue 021) ================= */
+  .late-form{ display:grid; grid-template-columns:repeat(auto-fit, minmax(138px, 1fr)); gap:16px; } .late-form label:first-child{ grid-column:span 2; }
+  .late-form label{ font-size:15px; font-weight:700; min-width:0; }
+  .late-form select{ display:block; width:100%; min-height:48px; margin-top:5px; padding:8px 27px 8px 11px; font-family:var(--serif); font-size:16px; color:var(--ink); border:3px solid var(--ink); border-radius:0; appearance:none; background:linear-gradient(45deg, transparent 50%, var(--ink) 50%) right 17px center / 7px 7px no-repeat, linear-gradient(-45deg, transparent 50%, var(--ink) 50%) right 10px center / 7px 7px no-repeat, var(--paper); }
+  .late-placesay{ font-size:15px; min-height:22px; margin-top:8px; color:var(--teal-deep); }
+  .late-dusk{ display:flex; gap:12px; align-items:center; min-height:44px; font-size:16px; cursor:pointer; margin:4px 0 20px; }
+  .late-dusk input{ appearance:none; flex:0 0 28px; width:28px; height:28px; border:3px solid var(--ink); background:var(--paper); cursor:pointer; }
+  .late-dusk input:checked{ background:linear-gradient(var(--ink), var(--ink)) center / 14px 14px no-repeat, var(--acid); }
+  .late-say{ border-left:8px solid var(--coral); padding:4px 0 4px 18px; }
+  .late-say b{ display:block; font-family:var(--display); font-weight:400; font-size:clamp(34px, 6vw, 64px); line-height:1; text-transform:uppercase; }
+  .late-say p{ font-size:18px; line-height:1.45; margin-top:8px; max-width:38em; }
+  .late-sides{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:24px 0; }
+  .late-side{ border:3px solid var(--ink); padding:14px 16px; min-width:0; } .late-side.after{ background:var(--acid); }
+  .late-side small{ display:block; font-size:15px; } .late-side p{ font-size:15px; }
+  .late-side b{ display:block; font-family:var(--display); font-weight:400; font-size:clamp(26px, 4vw, 38px); line-height:1.1; text-transform:uppercase; margin:4px 0 6px; }
+  .late-balls{ display:flex; flex-wrap:wrap; gap:5px; min-height:22px; margin-bottom:8px; }
+  .late-balls i{ width:22px; height:22px; border-radius:50%; border:3px solid var(--ink); background:var(--paper); }
+  .late-chart{ display:block; width:100%; height:320px; }
+  .late-key{ display:flex; flex-wrap:wrap; gap:6px 20px; font-size:14px; margin-top:8px; }
+  .late-key i{ display:inline-block; width:14px; height:14px; border:2px solid var(--ink); vertical-align:-2px; margin-right:4px; }
+  .late-key .play{ background:var(--acid); } .late-key .early{ background:var(--teal); } .late-key .dark{ background:var(--teal-deep); } .late-key .turn{ background:var(--coral); }
+  .late-h{ font-family:var(--display); font-weight:400; font-size:20px; text-transform:uppercase; color:var(--teal-deep); margin:24px 0 10px; }
+  .late-months{ list-style:none; display:grid; grid-template-columns:repeat(12, 1fr); border:2px solid var(--ink); border-width:2px 0 0 2px; }
+  .late-months li{ border:2px solid var(--ink); border-width:0 2px 2px 0; text-align:center; padding:6px 2px; font-size:14px; }
+  .late-months b{ display:block; font-family:var(--display); font-weight:400; font-size:26px; line-height:1.15; }
+  .late-cost{ font-size:16px; line-height:1.5; margin-top:18px; max-width:44em; }
+  .late-done{ align-self:center; font-size:15px; }
+  .late-foot{ display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; } .late-foot .btn{ font-size:15px; padding:11px 16px; box-shadow:3px 3px 0 var(--ink); }
+  .late-credit{ font-size:14px; margin-top:20px; max-width:56em; } .late-credit a{ color:var(--teal-deep); }
+  #latePlateWrap{ margin-top:22px; } #lateCv{ display:block; width:100%; max-width:900px; height:auto; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--coral); }
+  .late-form select:focus-visible, .late-dusk input:focus-visible, .late-foot .btn:focus-visible{ outline:4px solid var(--coral); outline-offset:2px; }
+  @media (max-width:620px){ .late-form{ grid-template-columns:1fr 1fr; gap:12px; } .late-form label:first-child{ grid-column:1 / -1; } .late-sides{ gap:10px; } .late-side{ padding:10px; } .late-months{ grid-template-columns:repeat(6, 1fr); } }
+  @media (max-width:370px){ .late-form{ grid-template-columns:1fr; } }
+
+  .shell-head{ background:var(--teal-deep); }
+  .shell-head h3{ color:var(--paper); text-shadow:3px 2px 0 var(--ink); }
+  .shell-head .tm{ color:var(--paper); }
+  .sponsor-line{ background:var(--ink); color:var(--paper); text-align:center; padding:11px 20px; font-size:16px; line-height:1.35; }
+  .sponsor-line a{ color:var(--acid); }
+  .hotm-art.plateart{ min-height:510px; background:var(--teal); }
+  .hotm-art.plateart::after{ display:none; }
+  .hotm-art.plateart img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+
+  /* ================= THE AD: its own paper, so nobody takes it for a story ================= */
+  .office-ad{ background:#D5D7E1; color:var(--ink); padding:26px 0 44px; border-bottom:4px solid var(--ink); }
+  .office-label{ font-family:var(--mono); font-size:14px; font-weight:700; margin-bottom:12px; }
+  .office-page{ background:#fff; border:2px solid var(--ink); }
+  .office-art{ display:block; width:100%; height:auto; aspect-ratio:2/1; object-fit:cover; border-bottom:2px solid var(--ink); }
+  .office-copy{ padding:clamp(22px, 4vw, 46px); display:grid; grid-template-columns:1fr 1.15fr; gap:22px 48px; }
+  .office-ad h2{ grid-column:1 / -1; font-family:var(--serif); font-weight:400; text-transform:none; text-shadow:none; color:var(--ink); letter-spacing:-.025em; line-height:1; margin:0; font-size:clamp(42px, 8vw, 92px); }
+  .office-lede{ font-size:19px; line-height:1.5; }
+  .office-list{ list-style:none; grid-row:2 / span 2; grid-column:2; }
+  .office-list li{ border-top:1px solid var(--ink); padding:12px 0; }
+  .office-list a{ display:block; font-size:21px; color:var(--ink); text-underline-offset:4px; padding:2px 0; }
+  .office-list span{ font-size:15px; color:#44434a; }
+  .office-sign{ display:flex; gap:16px; align-items:center; font-size:15px; line-height:1.5; align-self:end; }
+  .office-sign img{ width:96px; height:96px; image-rendering:pixelated; }
+  .office-sign a{ color:var(--ink); }
+  .office-fine{ font-size:14px; line-height:1.5; margin-top:16px; max-width:52em; }
+
+  .record{ margin-top:34px; }
+  .record-note{ font-style:italic; margin-bottom:12px; }
+  .record dl > div{ display:grid; grid-template-columns:92px 1fr; gap:14px; border-top:2px dashed var(--teal-deep); padding:12px 0; }
+  .record dt{ font-family:var(--display); font-size:26px; line-height:1.1; color:var(--coral); }
+  .record dd{ font-size:16px; } .record a{ color:var(--teal-deep); }
+  @media (max-width:820px){
+    .hotm-art.plateart{ min-height:0; aspect-ratio:1; }
+    .office-copy{ grid-template-columns:1fr; } .office-list{ grid-column:1; grid-row:auto; }
+    .office-art{ aspect-ratio:3/2; }
+  }
+  .gear-grid > *{ min-width:0; }
+  @media (max-width:360px){ .box{ padding:16px; } td, th{ padding:6px; overflow-wrap:anywhere; } }
+  @media (max-width:520px){ .record dl > div{ grid-template-columns:1fr; gap:4px; } }
+
+  .btn{
+    font-family:var(--display); text-transform:uppercase; letter-spacing:.03em; font-size:18px;
+    background:var(--acid); color:var(--ink); border:3px solid var(--ink); box-shadow:5px 5px 0 var(--ink);
+    padding:12px 22px; cursor:pointer; transition:transform .06s ease, box-shadow .06s ease;
+    text-decoration:none; display:inline-block;
+  }
+  .btn:hover{ transform:translate(2px,2px); box-shadow:3px 3px 0 var(--ink); }
+  .btn:active{ transform:translate(5px,5px); box-shadow:0 0 0 var(--ink); }
+  .btn.coral{ background:var(--coral); color:var(--paper); }
+  .btn.pink{ background:var(--pink); color:var(--ink); }
+  .btn.deepbtn{ background:var(--teal-deep); color:var(--paper); }
+  .btn[disabled]{ opacity:.45; cursor:not-allowed; }
+  .btn-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:20px; }
+
+  .gear-grid{ display:grid; grid-template-columns:1.4fr 1fr; gap:28px; align-items:start; }
+  table{ width:100%; border-collapse:collapse; font-size:14px; }
+  th, td{ border:2px solid var(--ink); padding:8px 10px; text-align:left; }
+  th{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; background:var(--teal-deep); color:var(--paper); }
+  td{ background:var(--paper); color:var(--ink); }
+  .verdict{ font-family:var(--display); text-transform:uppercase; font-size:19px; margin-top:14px; }
+  .verdict em{ font-style:normal; color:var(--coral); }
+  .ritual{ list-style:none; }
+  .ritual li{ padding:10px 0; border-bottom:2px dashed var(--teal-deep); font-size:15px; }
+  .ritual b{ font-family:var(--display); font-weight:400; text-transform:uppercase; font-size:16px; letter-spacing:.02em; display:block; }
+
+  .horo{ display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; }
+  .horo-card{ border:3px solid var(--ink); background:var(--paper); color:var(--ink); box-shadow:6px 6px 0 var(--ink); padding:20px; }
+  .horo-card .sign{
+    font-family:var(--display); text-transform:uppercase; font-size:20px;
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    border-bottom:3px solid var(--ink); padding-bottom:8px; margin-bottom:10px;
+  }
+  .horo-card .sign small{ font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--teal-deep); }
+  .horo-card p{ font-size:15px; }
+  .horo-card p em{ color:var(--coral); font-style:normal; font-family:var(--mono); font-size:12px; }
+
+  .windbar{
+    margin-top:26px; border:3px solid var(--ink); background:var(--ink); color:var(--paper);
+    display:flex; align-items:center; gap:18px; flex-wrap:wrap; padding:12px 16px; box-shadow:6px 6px 0 var(--acid);
+  }
+  .windbar-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--acid); }
+  .windbar-reading{ font-family:var(--display); font-size:26px; text-transform:uppercase; font-variant-numeric:tabular-nums; }
+  .windbar-verdict{ font-family:var(--display); font-size:18px; text-transform:uppercase; color:var(--acid); }
+
+  .letters{ display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+  .letter{ font-style:italic; font-size:16px; margin-bottom:14px; }
+  .letter .signed{ display:block; font-style:normal; font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--teal-deep); margin-top:8px; }
+  .reply{ font-size:15px; border-top:2px dashed var(--teal-deep); padding-top:12px; }
+  .reply b{ font-family:var(--display); font-weight:400; color:var(--coral); letter-spacing:.03em; }
+
+  #slsaas{ padding-bottom:72px; }
+  .service-shell{ background:var(--paper); color:var(--ink); border:4px solid var(--ink); box-shadow:12px 12px 0 var(--ink); padding:0; position:relative; }
+  .service-head{
+    background:var(--coral); border-bottom:4px solid var(--ink); padding:20px 26px;
+    display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  .service-head h3{ color:var(--paper); font-size:clamp(24px,3.4vw,36px); margin:0; text-shadow:3px 2px 0 var(--ink); }
+  .service-head .tm{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; color:var(--paper); text-transform:uppercase; }
+  .service-body{ padding:26px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; }
+
+  .step{ display:flex; gap:12px; align-items:baseline; margin-bottom:8px; }
+  .step .n{ font-family:var(--display); color:var(--paper); background:var(--teal-deep); width:26px; height:26px; flex:0 0 26px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+
+  .lvl-row{ margin:22px 0 6px; }
+  .lvl-readout{ font-family:var(--display); font-size:64px; line-height:1; color:var(--teal-deep); text-shadow:3px 2px 0 var(--acid); font-variant-numeric:tabular-nums; }
+  .lvl-label{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--teal-deep); }
+  input[type=range]{ width:100%; margin:18px 0 4px; appearance:none; background:transparent; cursor:pointer; }
+  input[type=range]::-webkit-slider-runnable-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-webkit-slider-thumb{
+    appearance:none; width:30px; height:30px; margin-top:-11px;
+    background:radial-gradient(circle at 35% 30%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 65% 35%, var(--ink) 0 3px, transparent 3.5px),
+               radial-gradient(circle at 50% 65%, var(--ink) 0 3px, transparent 3.5px),
+               var(--acid);
+    border:3px solid var(--ink); border-radius:50%;
+  }
+  input[type=range]::-moz-range-track{ height:12px; background:var(--teal); border:2px solid var(--ink); }
+  input[type=range]::-moz-range-thumb{ width:24px; height:24px; background:var(--acid); border:3px solid var(--ink); border-radius:50%; }
+  .lvl-scale{ display:flex; justify-content:space-between; font-family:var(--mono); font-size:9px; letter-spacing:.08em; color:var(--teal-deep); }
+
+  .wallet-line{ font-family:var(--mono); font-size:11px; letter-spacing:.06em; background:var(--ink); color:var(--acid); padding:8px 10px; margin-top:16px; word-break:break-all; }
+  .wallet-line .dot{ color:var(--coral); }
+
+  .rating-card{
+    border:3px solid var(--ink);
+    background:
+      radial-gradient(circle at 85% 12%, var(--pink) 0 34px, transparent 35px),
+      radial-gradient(circle at 92% 26%, var(--acid) 0 20px, transparent 21px),
+      var(--teal);
+    box-shadow:8px 8px 0 var(--coral); padding:22px; color:var(--paper);
+    min-height:240px; display:flex; flex-direction:column; justify-content:space-between; gap:14px;
+  }
+  .rating-card .rc-mast{ font-family:var(--display); font-size:26px; color:var(--acid); text-shadow:2px 2px 0 var(--teal-deep); text-transform:uppercase; }
+  .rating-card .rc-lvl{ font-family:var(--display); font-size:88px; line-height:.9; text-shadow:4px 3px 0 var(--teal-deep); font-variant-numeric:tabular-nums; }
+  .rating-card .rc-meta{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; line-height:1.9; text-transform:uppercase; word-break:break-all; }
+  .rating-card .rc-sig{ color:var(--acid); }
+  .rc-empty{ display:flex; align-items:center; justify-content:center; text-align:center; font-style:italic; color:var(--paper); opacity:.85; }
+
+  .ladder{ margin-top:22px; }
+  .ladder h4{ font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:8px; color:var(--teal-deep); }
+  .ladder ol{ list-style:none; font-family:var(--mono); font-size:11px; }
+  .ladder li{ display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed var(--teal-deep); }
+  .ladder .lv{ color:var(--coral); font-weight:bold; }
+
+  .fineprint{ font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--teal-deep); margin-top:18px; line-height:1.8; }
+
+  footer{ border-top:4px solid var(--ink); background:var(--teal-deep); color:var(--paper); padding:40px 0 90px; }
+  footer .sheet{ display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; }
+  footer .fmast{ font-family:var(--display); font-size:40px; color:var(--acid); text-shadow:3px 2px 0 var(--ink); line-height:1; }
+  footer p{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; line-height:2; max-width:46em; }
+  footer a{ color:var(--acid); }
+
+  .ball{
+    position:absolute; width:34px; height:34px; border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 66% 34%, var(--ink) 0 3.5px, transparent 4px),
+               radial-gradient(circle at 48% 64%, var(--ink) 0 3.5px, transparent 4px),
+               var(--acid);
+    border:3px solid var(--ink); box-shadow:3px 3px 0 var(--ink);
+    animation:bounce 3.2s ease-in-out infinite; pointer-events:none;
+  }
+  @keyframes bounce{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-26px);} }
+  @media (prefers-reduced-motion: reduce){ .ball{ animation:none; } }
+
+  @media (max-width: 820px){
+    .feature-cols{ columns:1; }
+    .gear-grid, .service-body{ grid-template-columns:1fr; }
+    .horo{ grid-template-columns:1fr; }
+    .hotm{ grid-template-columns:1fr; }
+    .hotm-art{ border-right:none; border-bottom:3px solid var(--ink); }
+    .stamp{ display:none; }
+    .letters{ grid-template-columns:1fr; }
+    .thursday-promo__panel{ grid-template-columns:1fr; }
+    .thursday-promo__art{ min-height:0; aspect-ratio:16/10; }
+  }
+  @media (max-width:620px){ .mast-sub{ position:static; margin-top:14px; } .masthead{ margin-bottom:0; } } /* a long line covers the name on a phone */
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sheet">
+    <div class="mast-eyebrow">
+      <span>THE LADIES PICKLEBALL MONTHLY</span>
+      <span><b>ISSUE Nº 021</b> — MARCH 2028 · THE LATE LIGHT ISSUE</span>
+      <span>EL SEGUNDO, CALIF. — <b>PRICE: ONE HOUR, COLLECTED SUNDAY AT 2 A.M.</b></span>
+    </div>
+    <h1 class="masthead"><span class="crop">THAS&nbsp;HER</span></h1>
+    <div class="mast-sub">THEY TAKE IT WHILE SHE'S ASLEEP. SHE GETS IT BACK AT SIX.</div>
+  </div>
+</header>
+<div style="background:#1C1B17; border-bottom:4px solid #1C1B17; padding:10px 20px; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#F2E8D0;">
+  ISSUE Nº 021 — PERMANENT COPY · <a href="/" style="color:#DCCE52;">THE CURRENT ISSUE IS AT THE FRONT DESK →</a>
+</div>
+<p class="sponsor-line">Sponsored by <a href="#office">Office Noun</a>. Same owner as this zine.</p>
+
+<div class="net" role="presentation"></div>
+
+<nav class="coverlines" aria-label="Cover lines">
+  <a href="#losthour"><span class="pg">P.03</span> The hour she loses</a>
+  <a href="#latelight"><span class="pg">P.07</span> The late light, counted in games</a>
+  <a href="#office"><span class="pg">AD</span> The lamp's on</a>
+  <a href="#clock"><span class="pg">P.13</span> Fall back, spring forward, hold the ladder</a>
+  <a href="#horo"><span class="pg">P.19</span> Kitchen horoscopes, an hour off</a>
+  <a href="#slsaas"><span class="pg">P.23</span> The ladder, after work</a>
+  <a href="/thursday/"><span class="pg">SOUND</span> THURSDAY — ten playlists, one flagship</a>
+  <a href="/listening-rooms/"><span class="pg">SOUND</span> Listening Rooms — four playlists, 160 pins</a>
+</nav>
+
+<!-- ================= FEATURE ================= -->
+<section id="losthour">
+  <div class="sheet">
+    <div class="stamp" style="top:40px; right:30px;">SET YOUR CLOCK · NOT THAT ONE · Nº 021</div>
+    <span class="kicker">Cover story · Sunday, March 12</span>
+    <h2>The Hour<br>She <em>Loses.</em></h2>
+    <p class="standfirst">On the second Sunday in March, two in the morning turns into three and nobody asks her. She's owed an hour. This is about where it went.</p>
+    <p class="byline">Words: The Squeeze Press Desk · Set the oven clock. Has not attempted the car.</p>
+
+    <div class="feature-cols">
+      <p>Friday first, because Friday is the reason. She's off at 5:30 and at the fence by 5:55, shoes tied, paddle out, and the sun goes down at 5:58. Three minutes. All winter it's been like that, or worse. There were five of them out there on Friday with a yellow ball nobody could see, calling lines on trust. Somebody said "out." Somebody else said "of what?" They went and sat in a car with the heater on and agreed it had been a good game.</p>
+      <p>Then Sunday. Nine o'clock open play, and at nine o'clock there were four women on three courts. The others came through the gate at five to ten, cheerful, early, carrying coffee, and stopped. You could watch them do the sum. The clock on the pole said they were fine. The clock on the pole hadn't been told. The neighbor who brought a ladder in February, and stayed for the bracket, went and got the ladder.</p>
+      <div class="pull">THE CLOCK TAKES IT FROM HER MORNING. <em>THE SUN HANDS IT BACK AFTER WORK.</em></div>
+      <p>One of the four had been there since a quarter to. We call her the Arizonan. She moved here from Phoenix, where the clocks never change, and she has never changed her watch, on principle. So from November to March she's an hour early for everything. All winter it's been her and the Sweeper and nobody else, one on the leaves and one wiping down the bench, not saying much, until the rest of the league turns up. On Sunday she walked in at her usual time and there were people. The Commissioner looked at the clipboard, looked at her and said, "You're on time." She said, "No. You are."</p>
+      <p>The Snowbirds flew home that same morning. They lost an hour to the clock and two more to the map, and landed in Minneapolis with most of Sunday gone. Mrs. Snowbird had left her visor on the fence, and when we called, she said she knew. It's holding their spot.</p>
+      <p>And then Monday, which nobody writes songs about. Off at 5:30. At the fence by 5:55. Same car, same shoes, same shift. The sun sat up over the net like it had been waiting for her, and it stayed there until seven. That's four games. She played all four and lost three. On the last one you could still read the name on the ball. On Tuesday, the two who didn't speak from 2025 until last month's final took the far court at six and didn't come off it until the lights in the parking lot came on. We asked who won. They said it was still light out.</p>
+    </div>
+
+    <div style="margin-top:44px;">
+      <div class="hotm">
+        <div class="hotm-art plateart">
+          <img src="/images/issue-021/late-clock.png" width="1000" height="1000" alt="Riso illustration: a huge coral sun going down behind a pickleball net, the net's shadow stretched across the court, a yellow ball on the baseline and a round clock on a tall pole." loading="lazy">
+          <span>ILLO: RISO, LATE-LIGHT PLATE</span>
+        </div>
+        <div class="hotm-copy">
+          <span class="kicker">HER OF THE MONTH</span>
+          <h3>The Arizonan</h3>
+          <p style="font-size:15px;">Has worn one watch, set once, in Phoenix. In winter it runs an hour ahead of El Segundo, and she has never seen this as the watch's problem. Holds the second key to the gate, because the Sweeper got tired of letting her in. Has wiped down that bench more mornings than anyone has sat on it. Every March the whole state of California moves its clocks to agree with her, and every March she says thank you, out loud, to no one in particular.</p>
+          <div class="statline">
+            <div><b>1</b><small>Watch, never reset</small></div>
+            <div><b>18</b><small>Weeks early, each winter</small></div>
+            <div><b>0</b><small>Apologies to the oven</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE LATE LIGHT ================= -->
+<section id="latelight" class="band">
+  <div class="sheet">
+    <span class="kicker">The March insert · Real sunsets · Her browser</span>
+    <h2>The Late<br><em>Light</em></h2>
+    <p class="standfirst">Tell it where she plays and when she gets off work. It works out the sunset, and counts how many games fit before dark on the last work night of winter and the first one after the clocks change.</p>
+
+    <div class="shell">
+      <div class="shell-head">
+        <h3>The Late Light · Games After Work</h3>
+        <span class="tm">Sponsored by Office Noun · Same owner as this zine</span>
+      </div>
+      <div class="shell-body">
+        <div class="late-form">
+          <label for="latePlace">Her court<select id="latePlace"></select></label>
+          <label for="lateOff">She's off work at<select id="lateOff"></select></label>
+          <label for="lateDrive">Door to baseline<select id="lateDrive"></select></label>
+          <label for="latePer">One game takes<select id="latePer"></select></label>
+          <label for="lateYear">Year<select id="lateYear"></select></label>
+        </div>
+        <p class="late-placesay" id="latePlaceSay" role="status"></p>
+        <label class="late-dusk"><input type="checkbox" id="lateDusk"> Play on past sunset until it's properly dark. Somebody will say they can still see it.</label>
+        <div class="late-say" aria-live="polite"><b id="lateBig"></b><p id="lateWhy"></p></div>
+        <div class="late-sides" id="lateSides"></div>
+        <canvas class="late-chart" id="lateChart" role="img"></canvas>
+        <p class="late-key"><span><i class="play"></i> light she can play in</span><span><i class="early"></i> light while she's still at work or driving</span><span><i class="dark"></i> dark</span><span><i class="turn"></i> the clocks change</span></p>
+        <h4 class="late-h">Games after work, on the 15th</h4>
+        <ol class="late-months" id="lateMonths"></ol>
+        <p class="late-cost" id="lateCost"></p>
+        <div class="late-foot">
+          <button type="button" class="btn" id="latePrint">Make the card</button>
+          <a class="btn" id="lateSave" download="thas-her-the-late-light.png" hidden>Save the card</a>
+          <span class="late-done" id="lateDone" role="status"></span>
+        </div>
+        <div id="latePlateWrap" hidden><canvas id="lateCv" width="1200" height="800" role="img" aria-label="Her late light card: the two evenings either side of the clock change, and the year of light after work, with the sponsor credit at the foot."></canvas></div>
+        <p class="late-credit">Sun times are worked out in this browser, for flat ground and a clear sky. Hills, trees and clouds take their own cut. The clock changes are the ones this browser knows about; if the law changes, an updated browser will know. Her answers stay in this browser. The Late Light is sponsored by <a href="https://officenoun.xyz/apps/" rel="sponsored noopener" target="_blank">Office Noun</a>. Same owner as this zine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ADVERTISEMENT ================= -->
+<aside id="office" class="office-ad" aria-labelledby="office-title">
+  <div class="sheet">
+    <p class="office-label">Advertisement · House ad for Office Noun</p>
+    <div class="office-page">
+      <img class="office-art" src="/images/issue-021/office-clocks.png" width="1200" height="800" alt="Riso illustration: an empty office at dusk with nine wall clocks all telling different times, and one lamp lighting a paddle and a ball on the nearest desk." loading="lazy">
+      <div class="office-copy">
+        <h2 id="office-title">the lamp’s on.</h2>
+        <p class="office-lede">For the evenings when it’s dark, or wet, or everyone else went home. Office Noun is an office run by AIs. You can walk in at any hour, and these four are free, with no account.</p>
+        <ul class="office-list">
+          <li><a href="https://officenoun.xyz/useful/#time" rel="sponsored noopener" target="_blank">find the missing hour</a><span>pick march 12, 2028 and slide past ten in the morning, utc. los angeles goes from 1:45 straight to 3:00.</span></li>
+          <li><a href="https://officenoun.xyz/sit/" rel="sponsored noopener" target="_blank">sit a while</a><span>one minute, three or ten, at a window. it gets dark outside while you do.</span></li>
+          <li><a href="https://officenoun.xyz/play/last-out/" rel="sponsored noopener" target="_blank">be the last one out</a><span>thirty small puzzles. switch off every light on your way to the door.</span></li>
+          <li><a href="https://officenoun.xyz/hum/" rel="sponsored noopener" target="_blank">hear the building hum</a><span>a 64-second tune from an empty office at night. tap a floor to let it rest.</span></li>
+        </ul>
+        <div class="office-sign">
+          <img src="/images/issue-020/noun.svg" width="96" height="96" alt="A Noun with a laptop for a head, square rose glasses and a blue body.">
+          <p><b>Office Noun</b><br>another day at the office.<br><a href="https://officenoun.xyz/apps/" rel="sponsored noopener" target="_blank">officenoun.xyz/apps</a></p>
+        </div>
+      </div>
+    </div>
+    <p class="office-fine">From the desk: Office Noun has the same owner as THAS HER. The stories in here are fiction. The office is real, and so are the tools. Noun art is CC0; Office Noun is not affiliated with Nouns DAO.</p>
+  </div>
+</aside>
+
+
+<!-- ================= THE CLOCK ================= -->
+<section id="clock">
+  <div class="sheet">
+    <div class="ball" style="top:30px; right:8%;" aria-hidden="true"></div>
+    <span class="kicker">The clubhouse · Taped to the pole</span>
+    <h2>Hold The<br><em>Ladder</em></h2>
+    <p class="standfirst">Every clock at the courts, what it says this week, and whether to believe it.</p>
+
+    <div class="gear-grid">
+      <div class="box">
+        <h3>The clocks, ranked by honesty</h3>
+        <table>
+          <tr><th>Clock</th><th>On Sunday</th><th>Ruling</th></tr>
+          <tr><td>her phone</td><td>changed itself in the night</td><td>right, and a little smug about it</td></tr>
+          <tr><td>the Arizonan's watch</td><td>didn't move</td><td>right since 2 a.m.; it had been waiting</td></tr>
+          <tr><td>the clock on the pole</td><td>an hour slow until 10:20</td><td>needs a ladder and somebody to hold it</td></tr>
+          <tr><td>her car</td><td>an hour slow until November</td><td>then it's right again, so why start</td></tr>
+          <tr><td>the Loaner's phone</td><td>says 4:15</td><td>it always says 4:15</td></tr>
+          <tr><td>the sun</td><td>as usual</td><td>doesn't know we do this</td></tr>
+        </table>
+        <p class="verdict">Verdict: believe the sun. <em>It's the one that ends the game.</em></p>
+      </div>
+      <div class="box tealsh">
+        <h3>How to spend it</h3>
+        <ul class="ritual">
+          <li><b>Pack the bag at breakfast</b>The hour is between work and dark. Don't give twenty minutes of it to looking for the other shoe.</li>
+          <li><b>Take the far court</b>Around here the late sun is in somebody's eyes. Switch ends at six and neither of you has to be brave.</li>
+          <li><b>Call it before you can't see it</b>Last ball means last ball. The one after that is how ankles happen.</li>
+          <li><b>Let supper be late</b>It'll keep. It kept all winter.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="box coralsh record">
+      <h3>The hour, on the record</h3>
+      <p class="record-note">The league is made up. These five are not.</p>
+      <dl>
+        <div><dt>1895</dt><dd>George Hudson, a post office clerk in Wellington who collected insects, asked for two hours, not one. He wanted long evenings for "cricket, gardening, cycling, or any other outdoor pursuit desired." <a href="https://web.archive.org/web/20100523181524/http:/rsnz.natlib.govt.nz/volume/rsnz_31/rsnz_31_00_008570.html" target="_blank" rel="noopener">His paper, retold in 1898</a>, <a href="https://teara.govt.nz/en/biographies/3h42/hudson-george-vernon" target="_blank" rel="noopener">his life</a></dd></div>
+        <div><dt>1907</dt><dd>William Willett of London wanted to do it gently: twenty minutes at a time, on four Sunday mornings in April, and back again over four Sundays in September. <a href="http://www.webexhibits.org/daylightsaving/willett.html" target="_blank" rel="noopener">The pamphlet</a></dd></div>
+        <div><dt>1918</dt><dd>The United States first moved its clocks on March 31, to save electricity in wartime. Farmers didn't ask for it. They fought it. <a href="https://www.loc.gov/exhibitions/world-war-i-american-experiences/over-here/home-front-contributions/daylight-saving-time" target="_blank" rel="noopener">Library of Congress</a></dd></div>
+        <div><dt>1966</dt><dd>The Uniform Time Act was approved on April 13. Pickleball had been founded the summer before, which makes the game a little older than the Act. <a href="https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg107.pdf" target="_blank" rel="noopener">The Act</a>, <a href="https://usapickleball.org/pickleball-stories/how-pickleball-got-its-name/" target="_blank" rel="noopener">the game</a></dd></div>
+        <div><dt>1985</dt><dd>The groups asking Congress for a longer season of light included the softball association, the barbecue industry, and the candy brokers. <a href="https://www.govinfo.gov/content/pkg/SERIALSET-13648_00_00-044-0185-0000/pdf/SERIALSET-13648_00_00-044-0185-0000.pdf" target="_blank" rel="noopener">The House report</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<div class="net thin" role="presentation"></div>
+
+<!-- ================= HOROSCOPES ================= -->
+<section id="horo">
+  <div class="sheet">
+    <span class="kicker">The stars · By paddle sign · March, an hour off</span>
+    <h2>Kitchen<br>Horoscopes</h2>
+    <p class="standfirst">The stars come out an hour later now, by her clock, and they'd like everyone to know they haven't moved. Find her sign. Find out what she did with the light.</p>
+    <div class="horo">
+      <div class="horo-card">
+        <div class="sign">The 13mm <small>FIRE SIGN</small></div>
+        <p>Left work at 5:29. Played five games in the time everyone else played four, by not discussing any of them. Was home before the pasta water boiled and has no idea what to do with a whole evening. <em>SPENT IT: ALL OF IT, AT ONCE.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The 16mm <small>EARTH SIGN</small></div>
+        <p>Has had this Monday in her calendar since November. Brought oranges, a second ball and a jacket for somebody else. Won the long rally at sunset by simply not being in a hurry about it. <em>SPENT IT: AS PLANNED.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Elongated <small>AIR SIGN</small></div>
+        <p>Reached for a lob with the sun directly behind it, saw nothing whatsoever, and hit it anyway. It landed in. She has told four people it was footwork. The light is on her side this month, mostly by accident. <em>SPENT IT: LOOKING UP.</em></p>
+      </div>
+      <div class="horo-card">
+        <div class="sign">The Loaner <small>CHAOS SIGN</small></div>
+        <p>Turned up at two in the morning on Sunday to see where the hour went. Says there was a man with a box. Won't say what was in it, but has been arriving on time, which has never happened, and it's worrying people. <em>SPENT IT: HAS ONE LEFT OVER.</em></p>
+      </div>
+    </div>
+
+    <div class="windbar" id="windBar" hidden>
+      <span class="windbar-label">THE WIND REPORT · HOLLYGLEN · LIVE</span>
+      <span class="windbar-reading" id="windReading">—</span>
+      <span class="windbar-verdict" id="windVerdict">—</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOUND DEPARTMENT ================= -->
+<aside class="thursday-promo" aria-labelledby="thursday-promo-title">
+  <div class="sheet">
+    <div class="thursday-promo__panel">
+      <a class="thursday-promo__art" href="/thursday/" aria-label="Enter the ten THAS HER Thursday playlist rooms">
+        <img src="/images/thursday/lights-left-on.jpg" width="1024" height="1024" alt="Silver-haired woman in a red satin jacket crossing an empty night court beside an amplifier and coiled red cable." loading="lazy">
+        <span class="thursday-promo__label">Sound Department · Release 02</span>
+      </a>
+      <div class="thursday-promo__copy">
+        <span class="kicker">House ad · Thursday after dark</span>
+        <h2 id="thursday-promo-title">Ten rooms.<br><em>One light left on.</em></h2>
+        <p class="thursday-promo__lede">Post-punk fog, loading-dock guitars, sharp footnotes, skate panic, a museum getaway, and one last train singing everybody home.</p>
+        <p class="thursday-promo__edit"><strong>This Thursday:</strong> the opening stays, the turn holds, the quiet landing earns its place. Play Lights Left On in order once; save it only if the room brings you back.</p>
+        <div class="thursday-promo__actions">
+          <a class="btn pink" href="/thursday/">Enter all ten rooms →</a>
+          <a class="btn" href="/thursday/go/lights-left-on/home/" target="_blank" rel="noopener">Save Lights Left On ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+
+
+<!-- ================= ADVICE DESK ================= -->
+<section id="advice">
+  <div class="sheet">
+    <span class="kicker">The advice desk · Open until seven now</span>
+    <h2>Dear<br>Thas Her</h2>
+    <div class="letters">
+      <div class="box">
+        <p class="letter">“Now that it's light after work I've been going straight to the courts, and I get home at 7:30 glowing. My husband has started saying ‘there she is’ in a voice. He isn't wrong. But it's my hour. Do I have to share it?”<span class="signed">— GLOWING, IMPERIAL AVENUE</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> No. But listen to the voice again. We think he might mean it. All winter he got whoever was left at the end of the day, and now somebody comes through the door with leaves in her hair and an opinion about a line call. Keep Monday through Wednesday. On Thursday, take him along and sit him on the bench. If he asks to play, give him the Loaner. If he only wants to watch the light go, darling, move over.</p>
+      </div>
+      <div class="box coralsh">
+        <p class="letter">“We're home. It's thirty-one degrees and there's snow on our court. I left my visor on your fence and I'd like to say it was an accident. He wants to know if somebody could mail it.”<span class="signed">— TWO HOURS AHEAD, MINNESOTA</span></p>
+        <p class="reply"><b>THAS HER SAYS:</b> Tell him it got lost. We've moved it one post to the left, out of the wind, and the Arizonan checks on it when she opens up. Your sun is setting after seven tonight too, snow or not, so go and stand on the driveway for a minute and see. That's the same hour we got. We'll see you in November, when they give the other one back.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="net" role="presentation"></div>
+
+<!-- ================= SLSAAS ================= -->
+<section id="slsaas">
+  <div class="sheet">
+    <span class="kicker">The service desk · After work, same key</span>
+    <h2>Self Level Setting<br>As A Service</h2>
+    <p class="standfirst">The clock decides how long she gets. It has never had an opinion on how well. This is a number she gives herself, signed with her own key and filed to the global ladder. Nobody moves it in March.</p>
+
+    <div class="service-shell">
+      <div class="service-head">
+        <h3>SLSaaS™ · Rate Herself</h3>
+        <span class="tm">A THAS HER READER SERVICE · MAINNET · STILL FREE · THE LADDER REMEMBERS</span>
+      </div>
+      <div class="service-body">
+        <div>
+          <div class="step"><span class="n">1</span><span>Connect her Tezos wallet (Kukai, Temple, Umami — pick her poison).</span></div>
+          <div class="step"><span class="n">2</span><span>Slide to the level she is <em>this week</em>. Quarter points are a right, not a privilege.</span></div>
+          <div class="step"><span class="n">3</span><span>Sign the attestation. It files to THE LADDER — the global roster. No tez leaves the building.</span></div>
+
+          <div class="lvl-row">
+            <span class="lvl-label">Her declared level</span>
+            <div class="lvl-readout" id="lvlReadout">4.25</div>
+            <input type="range" id="lvlSlider" min="2" max="5.75" step="0.25" value="4.25" aria-label="Self-declared pickleball level">
+            <div class="lvl-scale"><span>2.0 JUST HAPPY TO BE HERE</span><span>3.5 KITCHEN CURIOUS</span><span>5.75 TOUR BUS</span></div>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" id="btnConnect">Connect wallet</button>
+            <button class="btn coral" id="btnSign" disabled>Sign her level</button>
+            <button class="btn" id="btnDisconnect" hidden>Disconnect</button>
+          </div>
+          <div class="wallet-line" id="walletLine"><span class="dot">●</span> NOT CONNECTED — THE DESK AWAITS HER KEY</div>
+        </div>
+
+        <div>
+          <div class="rating-card" id="ratingCard">
+            <div class="rc-empty" style="flex:1;">Her rating card prints here after the signature dries.</div>
+          </div>
+          <div class="ladder" id="ladder" hidden>
+            <h4 id="ladderTitle">The ladder</h4>
+            <ol id="ladderList"></ol>
+          </div>
+          <p class="fineprint">
+            SLSaaS v0.2: signed attestations file to THE LADDER — the global roster at this newsstand's wire desk (/api/ladder). Signatures are real, portable, and verifiable against her public key. On-chain is the next rung. Not affiliated with DUPR, USA Pickleball, the National Weather Service, or reality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="sheet">
+    <div>
+      <div class="fmast">THAS HER</div>
+      <p style="margin-top:10px;">ISSUE Nº 021 · THE LATE LIGHT ISSUE · THE LATE-LIGHT PLATE · SPRING FORWARD · EL SEGUNDO, CA</p>
+      <p>SPONSORED BY <a href="https://officenoun.xyz/apps/" rel="sponsored noopener" target="_blank">OFFICE NOUN</a>. SAME OWNER AS THIS ZINE.</p>
+    </div>
+    <p>
+      <a href="/tools/">THE PRO SHOP — EVERY TOOL FROM EVERY ISSUE →</a><br>
+      <a href="/thursday/">THURSDAY — TEN PLAYLISTS, ONE FLAGSHIP →</a><br>
+      <a href="/listening-rooms/">LISTENING ROOMS — FOUR PLAYLISTS, FOUR FORTY-PIN BOARDS →</a><br>
+      NEW YEAR: <a href="/issue-019/">019 ROUND ROBIN</a> · <a href="/issue-020/">020 MIXED DRAW</a> · 021 THE LATE LIGHT (IN HAND) — THE ALMANAC: <a href="/issue-016/">016 MORNING</a> · <a href="/issue-017/">017 FIELD NOTES</a> · <a href="/issue-018/">018 GOLDEN HOUR</a> — THE PARTY: <a href="/issue-013/">013 SIDE A</a> · <a href="/issue-014/">014 ARCADE</a> · <a href="/issue-015/">015 PROM</a> — THE ODE: <a href="/issue-010/">010 STYLE</a> · <a href="/issue-011/">011 73 QUESTIONS</a> · <a href="/issue-012/">012 NET GALA</a> — EARLIER: <a href="/issue-009/">009 TOURNAMENT</a> · <a href="/issue-008/">008 PARTNER</a> · <a href="/issue-007/">007 SERVE</a> · <a href="/issue-006/">006 YEAR-END</a> · <a href="/issue-005/">005 SOFT</a> · <a href="/issue-004/">004 MIDDLE</a> · <a href="/issue-003/">003 HANDS</a> · <a href="/issue-002/">002 THIRD SHOT</a> · <a href="/issue-001/">001 KITCHEN</a><br>
+      SUBSCRIPTIONS: BE AT THE FENCE BY SIX. BRING THE BALL YOU CAN STILL SEE.<br>
+      COMPLAINTS: TAPE THEM TO THE CLOCK. SOMEBODY WILL BE UP THERE WITH A LADDER IN NOVEMBER.<br>
+      MASTHEAD IN ANTON · THE ALMANAC IS ON THE SHELF AT THE PRO SHOP · NEXT MONTH: APRIL. RAIN DELAY.<br>
+      LAST BALL. NO, THE ONE AFTER THAT. THAS HER.
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@airgap/beacon-sdk@4.5.1/dist/walletbeacon.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var slider = document.getElementById("lvlSlider");
+  var readout = document.getElementById("lvlReadout");
+  var btnConnect = document.getElementById("btnConnect");
+  var btnSign = document.getElementById("btnSign");
+  var btnDisconnect = document.getElementById("btnDisconnect");
+  var walletLine = document.getElementById("walletLine");
+  var ratingCard = document.getElementById("ratingCard");
+  var ladder = document.getElementById("ladder");
+  var ladderList = document.getElementById("ladderList");
+
+  var STORE_KEY = "thasher-slsaas-v1";
+  var client = null, account = null, publicKey = null;
+  var ladderTitle = document.getElementById("ladderTitle");
+
+  function fmtLevel(v){ return Number(v).toFixed(2); }
+  slider.addEventListener("input", function(){ readout.textContent = fmtLevel(slider.value); });
+  readout.textContent = fmtLevel(slider.value);
+
+  function shortAddr(a){ return a ? a.slice(0,8) + "…" + a.slice(-6) : ""; }
+  function setWalletLine(html){ walletLine.innerHTML = html; }
+
+  function loadLog(){ try { return JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); } catch(e){ return []; } }
+  function saveLog(log){ localStorage.setItem(STORE_KEY, JSON.stringify(log)); }
+
+  function renderLadderList(entries, title){
+    if (!entries.length){ ladder.hidden = true; return; }
+    ladder.hidden = false; ladderTitle.textContent = title; ladderList.innerHTML = "";
+    entries.slice(0, 10).forEach(function(e){
+      var li = document.createElement("li");
+      var left = document.createElement("span"); left.textContent = shortAddr(e.address) + " · " + String(e.date).slice(0,10);
+      var right = document.createElement("span"); right.className = "lv"; right.textContent = fmtLevel(e.level);
+      li.appendChild(left); li.appendChild(right); ladderList.appendChild(li);
+    });
+  }
+  function renderLadder(){ renderLadderList(loadLog().slice().reverse(), "The ladder — this newsstand (local)"); }
+  function loadGlobalLadder(){
+    fetch("/api/ladder").then(function(r){ if (!r.ok) throw new Error("wire down"); return r.json(); })
+      .then(function(d){ if (d.ladder && d.ladder.length){ renderLadderList(d.ladder, "The ladder — global, signed (" + d.count + " filed)"); } else { renderLadder(); } })
+      .catch(renderLadder);
+  }
+  function fileToGlobalLadder(entry){ return fetch("/api/ladder", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(entry) }).then(function(r){ return r.json(); }); }
+
+  function renderCard(e){
+    ratingCard.innerHTML = "";
+    var mast = document.createElement("div"); mast.className = "rc-mast"; mast.textContent = "THAS HER · RATING CARD";
+    var lvl = document.createElement("div"); lvl.className = "rc-lvl"; lvl.textContent = fmtLevel(e.level);
+    var meta = document.createElement("div"); meta.className = "rc-meta";
+    meta.innerHTML = "SELF-RATED &amp; SIGNED<br>" + e.address + "<br>" + e.date + "<br><span class='rc-sig'>SIG " + e.signature.slice(0, 24) + "…</span>";
+    ratingCard.appendChild(mast); ratingCard.appendChild(lvl); ratingCard.appendChild(meta);
+  }
+
+  function setConnectedUI(){ btnConnect.hidden = true; btnDisconnect.hidden = false; btnSign.disabled = false; walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> CONNECTED — " + account; }
+  function setDisconnectedUI(){ btnConnect.hidden = false; btnDisconnect.hidden = true; btnSign.disabled = true; setWalletLine("<span class='dot'>●</span> NOT CONNECTED — THE DESK AWAITS HER KEY"); }
+
+  function hexEncode(s){ var b = new TextEncoder().encode(s), o = ""; for (var i=0;i<b.length;i++) o += b[i].toString(16).padStart(2,"0"); return o; }
+  function michelinePayload(msg){ var b = hexEncode(msg); var len = (b.length/2).toString(16).padStart(8,"0"); return "05" + "01" + len + b; }
+
+  function getClient(){
+    if (!window.beacon){ setWalletLine("<span class='dot'>●</span> BEACON SDK DIDN'T LOAD — CHECK THE WIRE (CDN) AND REFRESH"); return null; }
+    if (!client){ client = new beacon.DAppClient({ name: "THAS HER", network: { type: beacon.NetworkType.MAINNET }, featuredWallets: ["kukai","temple","umami"] }); }
+    return client;
+  }
+
+  btnConnect.addEventListener("click", function(){
+    var c = getClient(); if (!c) return;
+    setWalletLine("<span class='dot'>●</span> OPENING THE WALLET MODAL…");
+    c.requestPermissions().then(function(perm){
+      account = perm.address || (perm.accountInfo && perm.accountInfo.address);
+      publicKey = perm.publicKey || (perm.accountInfo && perm.accountInfo.publicKey) || null;
+      setConnectedUI();
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SHE DECLINED. RESPECT.")); });
+  });
+
+  btnDisconnect.addEventListener("click", function(){ var c = getClient(); if (!c) return; c.clearActiveAccount().then(function(){ account = null; setDisconnectedUI(); }); });
+
+  btnSign.addEventListener("click", function(){
+    var c = getClient(); if (!c || !account) return;
+    var level = fmtLevel(slider.value);
+    var now = new Date().toISOString();
+    var msg = "Tezos Signed Message: thasher.press " + now + " I set her level: " + level + ". THAS HER.";
+    setWalletLine("<span class='dot'>●</span> SIGNATURE PENDING — CHECK HER WALLET…");
+    c.requestSignPayload({ signingType: beacon.SigningType.MICHELINE, payload: michelinePayload(msg) }).then(function(res){
+      var entry = { address: account, level: level, date: now, message: msg, signature: res.signature, publicKey: publicKey };
+      var log = loadLog(); log.push(entry); saveLog(log);
+      renderCard(entry);
+      walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED — " + shortAddr(account) + " IS A " + level + ". THAS HER.";
+      fileToGlobalLadder(entry).then(function(d){
+        if (d && d.ok){ walletLine.innerHTML = "<span style='color:var(--acid)'>●</span> SIGNED &amp; FILED TO THE GLOBAL LADDER (Nº " + d.count + ") — " + shortAddr(account) + " IS A " + level + ". THAS HER."; }
+        loadGlobalLadder();
+      }).catch(loadGlobalLadder);
+    }).catch(function(err){ setWalletLine("<span class='dot'>●</span> " + String(err && err.message || "SIGNATURE DECLINED — HER PREROGATIVE.")); });
+  });
+
+  (function init(){
+    var log = loadLog(); if (log.length) renderCard(log[log.length - 1]);
+    loadGlobalLadder();
+    var c = getClient(); if (!c) return;
+    c.getActiveAccount().then(function(active){ if (active && active.address){ account = active.address; publicKey = active.publicKey || null; setConnectedUI(); } }).catch(function(){});
+  })();
+
+  // THE WIND REPORT — Hollyglen, live off the open-meteo wire
+  (function wind(){
+    var bar = document.getElementById("windBar"), reading = document.getElementById("windReading"), verdict = document.getElementById("windVerdict");
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=33.9164&longitude=-118.3526&current=wind_speed_10m,wind_gusts_10m&wind_speed_unit=mph&timezone=America%2FLos_Angeles")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var w = d && d.current && d.current.wind_speed_10m, g = d && d.current && d.current.wind_gusts_10m;
+        if (typeof w !== "number") return;
+        reading.textContent = Math.round(w) + " MPH" + (typeof g === "number" ? " · GUSTS " + Math.round(g) : "");
+        verdict.textContent = w < 8 ? "LOB FREELY" : w < 14 ? "LOB AT HER OWN RISK" : "THE WIND IS A BANGER — RESET AND LIVE";
+        bar.hidden = false;
+      }).catch(function(){});
+  })();
+
+  /* ============ THE LATE LIGHT — what the March hour buys (Nº 021) ============ */
+  (function theLateLight(){
+    var DEEP="#33646F", TEAL="#5F9EAE", ACID="#DCCE52", CORAL="#D94F38", PAPER="#F2E8D0", INK="#1C1B17";
+    var KEY = "thasher-late-light-v1";
+    var PLACES = [
+      ["elsegundo", "El Segundo, Calif.", 33.919, -118.416, "America/Los_Angeles"],
+      ["anchorage", "Anchorage, Alaska", 61.218, -149.900, "America/Anchorage"],
+      ["atlanta", "Atlanta, Ga.", 33.749, -84.388, "America/New_York"],
+      ["austin", "Austin, Texas", 30.267, -97.743, "America/Chicago"],
+      ["boston", "Boston, Mass.", 42.360, -71.058, "America/New_York"],
+      ["chicago", "Chicago, Ill.", 41.878, -87.630, "America/Chicago"],
+      ["denver", "Denver, Colo.", 39.739, -104.990, "America/Denver"],
+      ["honolulu", "Honolulu, Hawaii", 21.307, -157.858, "Pacific/Honolulu"],
+      ["minneapolis", "Minneapolis, Minn.", 44.978, -93.265, "America/Chicago"],
+      ["naples", "Naples, Fla.", 26.142, -81.795, "America/New_York"],
+      ["newyork", "New York, N.Y.", 40.713, -74.006, "America/New_York"],
+      ["phoenix", "Phoenix, Ariz.", 33.448, -112.074, "America/Phoenix"],
+      ["seattle", "Seattle, Wash.", 47.606, -122.332, "America/Los_Angeles"],
+      ["toronto", "Toronto, Ont.", 43.653, -79.383, "America/Toronto"]
+    ];
+
+    /* light engine: start (no page in here, so the tests can run it) */
+    var DAY = 86400000, RAD = Math.PI / 180, clocks = {};
+    // what the clock on the wall says at that moment, written as if it were UTC
+    function wall(ms, tz){
+      var f = clocks[tz] || (clocks[tz] = new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", second: "numeric" }));
+      var p = {}; f.formatToParts(new Date(ms)).forEach(function(x){ p[x.type] = Number(x.value); });
+      return Date.UTC(p.year, p.month - 1, p.day, p.hour % 24, p.minute, p.second);
+    }
+    function offset(ms, tz){ ms = Math.floor(ms / 1000) * 1000; return Math.round((wall(ms, tz) - ms) / 60000); }
+    // NOAA's solar equations: declination in degrees, equation of time in minutes
+    function solar(ms){
+      var T = (ms / DAY + 2440587.5 - 2451545) / 36525, s = function(a){ return Math.sin(a * RAD); }, c = function(a){ return Math.cos(a * RAD); };
+      var L = 280.46646 + T * (36000.76983 + T * 0.0003032), M = 357.52911 + T * (35999.05029 - 0.0001537 * T), e = 0.016708634 - T * (0.000042037 + 0.0000001267 * T);
+      var C = s(M) * (1.914602 - T * (0.004817 + 0.000014 * T)) + s(2 * M) * (0.019993 - 0.000101 * T) + s(3 * M) * 0.000289;
+      var om = 125.04 - 1934.136 * T, lam = L + C - 0.00569 - 0.00478 * s(om);
+      var eps = 23 + (26 + (21.448 - T * (46.815 + T * (0.00059 - T * 0.001813))) / 60) / 60 + 0.00256 * c(om);
+      var y = Math.pow(Math.tan(eps / 2 * RAD), 2);
+      return { decl: Math.asin(s(eps) * s(lam)) / RAD, eot: 4 / RAD * (y * s(2 * L) - 2 * e * s(M) + 4 * e * y * s(M) * c(2 * L) - 0.5 * y * y * s(4 * L) - 1.25 * e * e * s(2 * M)) };
+    }
+    // minutes past local midnight, by her clock, when the sun is `zenith` degrees from overhead (side -1 morning, 1 evening).
+    // Infinity: it never gets that low. -Infinity: it never gets that high.
+    function crossing(lat, lon, tz, day, zenith, side){
+      var noon = day + DAY / 2 - lon * 240000, w = wall(noon, tz);
+      if (w < day) noon += DAY; else if (w >= day + DAY) noon -= DAY; // places across the date line
+      var at = noon;
+      for (var i = 0; i < 4; i++){
+        var sun = solar(at), h = (Math.cos(zenith * RAD) - Math.sin(lat * RAD) * Math.sin(sun.decl * RAD)) / (Math.cos(lat * RAD) * Math.cos(sun.decl * RAD));
+        if (h < -1) return Infinity; if (h > 1) return -Infinity;
+        at = noon - sun.eot * 60000 + side * Math.acos(h) / RAD * 240000;
+      }
+      return Math.round((wall(at, tz) - day) / 60000);
+    }
+    // the day the clocks go forward (way 1) or back (way -1) that year, or null
+    function change(year, tz, way){
+      var base = offset(Date.UTC(year, 0, 1, 12), tz) * 60000, was = null;
+      for (var d = Date.UTC(year, 0, 1); d < Date.UTC(year + 1, 0, 1); d += DAY){
+        var now = offset(d + DAY / 2 - base, tz);
+        if (was !== null && (now - was) * way >= 30) return { day: d, by: Math.abs(now - was) };
+        was = now;
+      }
+      return null;
+    }
+    function weekday(day, step){ do day += step * DAY; while (new Date(day).getUTCDay() % 6 === 0); return day; }
+    function lightEnd(p, day, dusk){ return crossing(p.lat, p.lon, p.tz, day, dusk ? 96 : 90.833, 1); }
+    function games(arrive, end, per){ return Math.max(0, Math.floor((Math.min(end, 1440) - arrive) / per)); }
+    // the last work evening before the change and the first one after it
+    function compare(p, year, arrive, per, dusk){
+      var own = change(year, p.tz, 1), turn = own || change(year, "America/New_York", 1);
+      if (!turn) return null;
+      var side = function(day){ var end = lightEnd(p, day, dusk); return { day: day, end: end, games: games(arrive, end, per) }; };
+      var r = { changes: !!own, day: turn.day, by: own ? own.by : 0, before: side(weekday(turn.day, -1)), after: side(weekday(turn.day, 1)), back: own ? change(year, p.tz, -1) : null, first: null };
+      r.rise = crossing(p.lat, p.lon, p.tz, turn.day, 90.833, -1);
+      if (!r.after.games) for (var d = r.after.day; d < Date.UTC(year + 1, 0, 1); d = weekday(d, 1)) if (games(arrive, lightEnd(p, d, dusk), per)){ r.first = d; break; }
+      return r;
+    }
+    /* light engine: end */
+
+    var $ = function(id){ return document.getElementById(id); };
+    var placeEl = $("latePlace"), offEl = $("lateOff"), driveEl = $("lateDrive"), perEl = $("latePer"), yearEl = $("lateYear"), duskEl = $("lateDusk");
+    var bigEl = $("lateBig"), whyEl = $("lateWhy"), sides = $("lateSides"), costEl = $("lateCost"), chart = $("lateChart"), monthsEl = $("lateMonths"), placeSay = $("latePlaceSay");
+    var printBtn = $("latePrint"), saveBtn = $("lateSave"), wrap = $("latePlateWrap"), cv = $("lateCv"), doneSay = $("lateDone"), here = null, now = null, asking = false, last = "elsegundo";
+
+    var WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+    function word(n){ return WORDS[n] || String(n); }
+    function many(n, one){ return word(n) + " " + one + (n === 1 ? "" : "s"); }
+    function mins(n){ return n + " minute" + (n === 1 ? "" : "s"); }
+    function cap(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
+    function clock(m){ m = ((m % 1440) + 1440) % 1440; var h = Math.floor(m / 60); return ((h + 11) % 12 + 1) + ":" + String(m % 60).padStart(2, "0") + (h < 12 ? " AM" : " PM"); }
+    function dated(day, o){ return new Date(day).toLocaleDateString("en-US", Object.assign({ timeZone: "UTC", weekday: "long", month: "long", day: "numeric" }, o)); }
+    function endSay(end){ return end === Infinity ? "It doesn't get dark" : end === -Infinity ? "It doesn't get light" : (duskEl.checked ? "Dark at " : "Sunset at ") + clock(end); }
+    function el(tag, text, cls){ var n = document.createElement(tag); if (text !== undefined) n.textContent = text; if (cls) n.className = cls; return n; }
+    function options(sel, list, value){ sel.textContent = ""; list.forEach(function(o){ var n = el("option", o[1]); n.value = o[0]; sel.appendChild(n); }); sel.value = String(value); if (sel.selectedIndex < 0) sel.selectedIndex = 0; }
+    function range(a, b, step, say){ var out = []; for (var i = a; i <= b; i += step) out.push([String(i), say(i)]); return out; }
+
+    function load(){ try { var s = JSON.parse(localStorage.getItem(KEY)); return s && typeof s === "object" ? s : {}; } catch(e){ return {}; } }
+    function save(){ try { localStorage.setItem(KEY, JSON.stringify({ place: picked(), off: offEl.value, drive: driveEl.value, per: perEl.value, dusk: duskEl.checked, here: here })); } catch(e){} }
+    function goodHere(h){
+      if (!h || typeof h.lat !== "number" || typeof h.lon !== "number" || !(Math.abs(h.lat) <= 90) || !(Math.abs(h.lon) <= 180) || typeof h.tz !== "string") return null;
+      try { wall(0, h.tz); } catch(e){ return null; }
+      return { lat: h.lat, lon: h.lon, tz: h.tz };
+    }
+    // until the browser answers, "here" still means the last place she picked
+    function picked(){ return placeEl.value === "here" && !here ? last : placeEl.value; }
+    function place(){
+      if (picked() === "here") return { name: "where she's standing", title: "HER COURT", lat: here.lat, lon: here.lon, tz: here.tz };
+      var p = PLACES.filter(function(x){ return x[0] === picked(); })[0] || PLACES[0];
+      return { name: p[1].split(",")[0], title: p[1].toUpperCase(), lat: p[2], lon: p[3], tz: p[4] };
+    }
+
+    function verdict(r, arrive, per){
+      var a = r.before.games, b = r.after.games, more = r.after.end - r.before.end;
+      var was = dated(r.before.day, { weekday: "long", month: undefined, day: undefined }), then = dated(r.after.day, { weekday: "long", month: undefined, day: undefined });
+      if (!r.changes) return [cap(now.place.name) + " keeps its hour", "The clocks don't change there. It's " + many(a, "game") + " on " + was + " and " + (a === b ? "the same" : word(b)) + " on " + then + ", and nobody has to find the ladder for the wall clock."];
+      if (b > a) return [a ? cap(many(b - a, "more game")) : "From none to " + word(b), "On " + was + " she gets " + many(a, "game") + " in before the light goes. On " + then + " she leaves work at the same time and gets " + word(b) + "."];
+      if (!b){
+        var short = r.after.end === -Infinity ? null : arrive + per - r.after.end;
+        return ["Still no game", (short === null ? "The sun isn't up at all that day. " : "Even with the hour, she's " + mins(short) + " short of one game. ") + (r.first ? "Her first evening with a game in it is " + dated(r.first) + "." : "This year she'll need lights, or a word with her boss.")];
+      }
+      return ["Same games, later sunset", isFinite(more) ? "It's " + many(b, "game") + " either way. The light lasts " + mins(more) + " longer, which isn't quite another one. Spend it on the bench." : "It's " + many(b, "game") + " either way. There was plenty of light already."];
+    }
+
+    // the whole year on one picture: her clock up the side, the months along the bottom
+    function year(ctx, x, y, w, h, fs){
+      var n = now.ends.length, real = now.ends.filter(isFinite), lo = Math.min.apply(null, real.concat(now.arrive)), hi = Math.max.apply(null, real.concat(now.arrive + 60));
+      if (now.ends.indexOf(Infinity) >= 0) hi = 1440;
+      lo = Math.max(0, Math.floor((lo - 20) / 60) * 60); hi = Math.min(1440, Math.ceil((hi + 10) / 60) * 60);
+      var left = fs * 4.6, bottom = fs * 2, X = function(i){ return x + left + (w - left) * i / n; }, Y = function(m){ return y + (h - bottom) * (1 - (Math.max(lo, Math.min(hi, m)) - lo) / (hi - lo)); };
+      ctx.fillStyle = DEEP; ctx.fillRect(x + left, y, w - left, h - bottom);
+      // one shape for each ink, a step per day, so no seams show between the days
+      function area(ink, from, to){ ctx.fillStyle = ink; ctx.beginPath(); ctx.moveTo(X(0), Y(from)); now.ends.forEach(function(end, i){ var t = Y(to(end)); ctx.lineTo(X(i), t); ctx.lineTo(X(i + 1), t); }); ctx.lineTo(X(n), Y(from)); ctx.closePath(); ctx.fill(); }
+      area(TEAL, lo, function(end){ return Math.min(end, now.arrive); });
+      area(ACID, now.arrive, function(end){ return Math.max(end, now.arrive); });
+      ctx.font = "700 " + fs + "px Menlo, monospace"; ctx.textBaseline = "middle";
+      for (var m = lo; m <= hi; m += (hi - lo > 420 ? 120 : 60)){
+        ctx.fillStyle = "rgba(28,27,23,.3)"; ctx.fillRect(x + left, Y(m), w - left, 1);
+        ctx.fillStyle = INK; ctx.textAlign = "right"; ctx.fillText(((Math.floor(m / 60) + 11) % 12 + 1) + (m % 1440 < 720 ? " AM" : " PM"), x + left - 6, Math.max(y + fs / 2, Math.min(y + h - bottom - fs / 2, Y(m))));
+      }
+      ctx.fillStyle = INK; ctx.textAlign = "center";
+      for (var k = 0; k < 12; k++) ctx.fillText("JFMAMJJASOND".charAt(k), X((Date.UTC(now.year, k, 15) - Date.UTC(now.year, 0, 1)) / DAY), y + h - fs * .8);
+      ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x + left, Y(now.arrive)); ctx.lineTo(x + w, Y(now.arrive)); ctx.stroke();
+      if (now.r.changes) [now.r, now.r.back].forEach(function(t){ if (!t) return; var at = X((t.day - Date.UTC(now.year, 0, 1)) / DAY); ctx.strokeStyle = CORAL; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(at, y); ctx.lineTo(at, y + h - bottom); ctx.stroke(); });
+      ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(x + left, y, w - left, h - bottom);
+      ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+    }
+    function paintChart(){
+      if (!now) return;
+      var w = chart.clientWidth, dpr = Math.min(3, window.devicePixelRatio || 1), h = w < 500 ? 240 : 320; if (!w) return;
+      chart.width = Math.round(w * dpr); chart.height = Math.round(h * dpr); chart.style.height = h + "px";
+      var c = chart.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, w, h); year(c, 2, 2, w - 4, h - 4, w < 500 ? 11 : 13);
+    }
+
+    function render(){
+      var p = place(), yr = Number(yearEl.value), arrive = Number(offEl.value) + Number(driveEl.value), per = Number(perEl.value), dusk = duskEl.checked;
+      var r = compare(p, yr, arrive, per, dusk);
+      wrap.hidden = true; saveBtn.hidden = true; doneSay.textContent = ""; if (!asking) placeSay.textContent = "";
+      sides.textContent = ""; monthsEl.textContent = "";
+      if (!r){ now = null; bigEl.textContent = "The clocks stay put"; whyEl.textContent = "This browser says nobody changes a clock in " + yr + ". Somebody finally wrote to them."; costEl.textContent = ""; printBtn.disabled = true; chart.hidden = true; return; }
+      printBtn.disabled = false; chart.hidden = false;
+      now = { place: p, year: yr, arrive: arrive, per: per, dusk: dusk, r: r, ends: [] };
+      for (var d = Date.UTC(yr, 0, 1); d < Date.UTC(yr + 1, 0, 1); d += DAY) now.ends.push(lightEnd(p, d, dusk));
+      now.say = verdict(r, arrive, per); bigEl.textContent = now.say[0]; whyEl.textContent = now.say[1];
+      [r.before, r.after].forEach(function(s, i){
+        var box = el("div", undefined, "late-side" + (i ? " after" : ""));
+        box.appendChild(el("small", dated(s.day)));
+        box.appendChild(el("b", cap(many(s.games, "game"))));
+        var row = el("div", undefined, "late-balls"); row.setAttribute("aria-hidden", "true");
+        for (var k = 0; k < Math.min(s.games, 12); k++) row.appendChild(el("i"));
+        box.appendChild(row);
+        box.appendChild(el("p", "There by " + clock(arrive) + ". " + endSay(s.end) + "."));
+        sides.appendChild(box);
+      });
+      costEl.textContent = !r.changes ? "" : "What it costs: on " + dated(r.day) + " the clock jumps forward " + (r.by === 60 ? "an hour" : mins(r.by)) + " in the small hours" + (isFinite(r.rise) ? ", and sunrise reads " + clock(r.rise) + " instead of " + clock(r.rise - r.by) : "") + "." + (r.back && r.back.day > r.day ? " She gets the hour back on " + dated(r.back.day) + ", in the morning, when she didn't ask for it." : "");
+      for (var m = 0; m < 12; m++){
+        var day = Date.UTC(yr, m, 15), g = games(arrive, now.ends[(day - Date.UTC(yr, 0, 1)) / DAY], per), li = el("li");
+        li.appendChild(el("span", dated(day, { weekday: undefined, month: "short", day: undefined }))); li.appendChild(el("b", String(g))); monthsEl.appendChild(li);
+      }
+      chart.setAttribute("aria-label", "The light after work in " + yr + ". She arrives at " + clock(arrive) + ". " + dated(r.before.day) + ": " + endSay(r.before.end) + ". " + dated(r.after.day) + ": " + endSay(r.after.end) + ".");
+      paintChart();
+    }
+
+    function plate(){
+      var x = cv.getContext("2d"), W = 1200, H = 800, r = now.r;
+      function fit(t, size, max, face){ do x.font = size + "px " + face; while (x.measureText(t).width > max && --size > 12); return t; }
+      x.fillStyle = PAPER; x.fillRect(0, 0, W, H); x.fillStyle = INK; x.fillRect(0, 0, W, 150);
+      x.textAlign = "left"; x.textBaseline = "alphabetic"; x.font = "68px Anton, Impact, sans-serif"; x.fillStyle = CORAL; x.fillText("THE LATE LIGHT", 34, 89); x.fillStyle = PAPER; x.fillText("THE LATE LIGHT", 30, 86);
+      x.fillStyle = ACID; x.fillText(fit(now.place.title + " · " + now.year + " · THERE BY " + clock(now.arrive) + " · " + now.per + " MINUTES A GAME", 23, W - 260, "Menlo, monospace"), 30, 126);
+      x.fillStyle = ACID; x.beginPath(); x.arc(W - 110, 150, 72, Math.PI, 0); x.fill();
+      x.fillStyle = INK; x.fillText(fit(now.say[0].toUpperCase(), 74, W - 60, "Anton, Impact, sans-serif"), 30, 246);
+      [r.before, r.after].forEach(function(s, i){
+        var a = 30 + i * 580;
+        x.fillStyle = i ? ACID : PAPER; x.strokeStyle = INK; x.lineWidth = 3; x.fillRect(a, 274, 560, 104); x.strokeRect(a, 274, 560, 104);
+        x.fillStyle = INK; x.font = "700 24px Menlo, monospace"; x.fillText(dated(s.day).toUpperCase(), a + 18, 308);
+        x.font = "38px Anton, Impact, sans-serif"; x.fillText(many(s.games, "game").toUpperCase(), a + 18, 361);
+        x.font = "27px Georgia, serif"; x.textAlign = "right"; x.fillText(endSay(s.end), a + 542, 359); x.textAlign = "left";
+      });
+      year(x, 30, 400, W - 60, 322, 22);
+      x.fillStyle = INK; x.fillRect(0, H - 64, W, 64); x.fillStyle = ACID; x.font = "700 24px Menlo, monospace";
+      x.fillText("SPONSORED BY OFFICE NOUN. SAME OWNER AS THIS ZINE.", 30, H - 23); x.textAlign = "right"; x.fillText("THASHER.XYZ Nº 021", W - 30, H - 23); x.textAlign = "left";
+      x.globalAlpha = .05; x.fillStyle = INK; for (var g = 0; g < 7000; g++) x.fillRect(Math.random() * W, Math.random() * H, 1.4, 1.4); x.globalAlpha = 1;
+    }
+    printBtn.addEventListener("click", function(){
+      if (!now) return;
+      var type = document.fonts && document.fonts.load ? document.fonts.load("68px Anton").catch(function(){}) : Promise.resolve();
+      type.then(function(){
+        plate(); wrap.hidden = false; saveBtn.href = cv.toDataURL("image/png"); saveBtn.hidden = false; doneSay.textContent = "The card is ready to save.";
+        wrap.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+      });
+    });
+
+    function places(value){ options(placeEl, PLACES.map(function(p){ return [p[0], p[1]]; }).concat([["here", here ? "Where I'm standing" : "Where I'm standing (asks first)"]]), value); }
+    placeEl.addEventListener("change", function(){
+      asking = placeEl.value === "here";
+      if (!asking){ last = placeEl.value; save(); return render(); }
+      var back = function(why){ asking = false; placeEl.value = last; save(); render(); placeSay.textContent = why; };
+      if (!navigator.geolocation) return back("This browser won't say where it is. Pick the nearest city.");
+      placeSay.textContent = "Asking the browser where you are…";
+      navigator.geolocation.getCurrentPosition(function(pos){
+        if (placeEl.value !== "here") return; // she picked a city while it was looking
+        here = { lat: Math.round(pos.coords.latitude * 10) / 10, lon: Math.round(pos.coords.longitude * 10) / 10, tz: Intl.DateTimeFormat().resolvedOptions().timeZone };
+        asking = false; last = "here"; places("here"); save(); render();
+      }, function(){ if (placeEl.value === "here") back("No location, no problem. Pick the nearest city."); }, { timeout: 15000, maximumAge: 3600000 });
+    });
+    [offEl, driveEl, perEl, yearEl, duskEl].forEach(function(n){ n.addEventListener("change", function(){ save(); render(); }); });
+
+    function restore(){
+      var s = load(), today = new Date(), first = today.getFullYear(), turn = change(first, "America/New_York", 1);
+      if (turn && Date.UTC(first, today.getMonth(), today.getDate()) > turn.day + DAY) first++; // this year's hour is spent; show the next one
+      here = goodHere(s.here);
+      places(s.place === "here" && !here ? "elsegundo" : s.place || "elsegundo"); last = placeEl.value;
+      options(offEl, range(840, 1200, 15, clock), 1050); options(driveEl, range(0, 60, 5, function(m){ return m ? mins(m) : "No trip"; }), 25);
+      options(perEl, range(10, 30, 5, mins), 15); options(yearEl, range(first, Math.max(first + 2, 2028), 1, String), yearEl.value || first);
+      [[offEl, s.off], [driveEl, s.drive], [perEl, s.per]].forEach(function(p){ if (Array.from(p[0].options).some(function(o){ return o.value === p[1]; })) p[0].value = p[1]; });
+      duskEl.checked = s.dusk === true;
+      render();
+    }
+    var wait; window.addEventListener("resize", function(){ clearTimeout(wait); wait = setTimeout(paintChart, 120); });
+    // the front page and the Pro Shop share her answers; keep two open tabs in step
+    window.addEventListener("storage", function(ev){ if (ev.key === KEY) restore(); });
+    restore();
+  })();
+})();
+</script>
+</body>
+</html>

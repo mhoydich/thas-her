@@ -51,3 +51,10 @@ test("robots.txt lets everyone in and llms.txt stays short", () => {
   assert.ok(read("public/index.html").includes('rel="describedby" href="/llms.txt"'));
   assert.ok(read("public/llms.txt").includes("Hollyglen Park in Hawthorne"));
 });
+
+test("no page uses the same id twice", () => {
+  for (const { path, html } of pages) {
+    const ids = [...html.replace(/<script[\s\S]*?<\/script>/g, "").matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+    assert.deepEqual(ids.filter((id, i) => ids.indexOf(id) !== i), [], path);
+  }
+});
