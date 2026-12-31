@@ -365,36 +365,38 @@
 
 
   /* ================= THE LATE LIGHT (issue 021) ================= */
-  .ll-form{ display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:16px; }
-  .ll-form label{ font-size:15px; font-weight:700; min-width:0; }
-  .ll-form select{ display:block; width:100%; min-height:48px; margin-top:5px; padding:8px 34px 8px 11px; font-family:var(--serif); font-size:16px; color:var(--ink); border:3px solid var(--ink); border-radius:0; appearance:none; background:linear-gradient(45deg, transparent 50%, var(--ink) 50%) right 17px center / 7px 7px no-repeat, linear-gradient(-45deg, transparent 50%, var(--ink) 50%) right 10px center / 7px 7px no-repeat, var(--paper); }
-  .ll-placesay{ font-size:15px; min-height:22px; margin-top:8px; color:var(--teal-deep); }
-  .ll-dusk{ display:flex; gap:12px; align-items:center; min-height:44px; font-size:16px; cursor:pointer; margin:4px 0 20px; }
-  .ll-dusk input{ appearance:none; flex:0 0 28px; width:28px; height:28px; border:3px solid var(--ink); background:var(--paper); cursor:pointer; }
-  .ll-dusk input:checked{ background:linear-gradient(var(--ink), var(--ink)) center / 14px 14px no-repeat, var(--acid); }
-  .ll-say{ border-left:8px solid var(--coral); padding:4px 0 4px 18px; }
-  .ll-say b{ display:block; font-family:var(--display); font-weight:400; font-size:clamp(34px, 6vw, 64px); line-height:1; text-transform:uppercase; }
-  .ll-say p{ font-size:18px; line-height:1.45; margin-top:8px; max-width:38em; }
-  .ll-sides{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:24px 0; }
-  .ll-side{ border:3px solid var(--ink); padding:14px 16px; min-width:0; } .ll-side.after{ background:var(--acid); }
-  .ll-side small{ display:block; font-size:15px; } .ll-side p{ font-size:15px; }
-  .ll-side b{ display:block; font-family:var(--display); font-weight:400; font-size:clamp(26px, 4vw, 38px); line-height:1.1; text-transform:uppercase; margin:4px 0 6px; }
-  .ll-balls{ display:flex; flex-wrap:wrap; gap:5px; min-height:22px; margin-bottom:8px; }
-  .ll-balls i{ width:22px; height:22px; border-radius:50%; border:3px solid var(--ink); background:var(--paper); }
-  .ll-chart{ display:block; width:100%; height:320px; }
-  .ll-key{ display:flex; flex-wrap:wrap; gap:6px 20px; font-size:14px; margin-top:8px; }
-  .ll-key i{ display:inline-block; width:14px; height:14px; border:2px solid var(--ink); vertical-align:-2px; margin-right:4px; }
-  .ll-key .play{ background:var(--acid); } .ll-key .early{ background:var(--teal); } .ll-key .dark{ background:var(--teal-deep); } .ll-key .turn{ background:var(--coral); }
-  .ll-h{ font-family:var(--display); font-weight:400; font-size:20px; text-transform:uppercase; color:var(--teal-deep); margin:24px 0 10px; }
-  .ll-months{ list-style:none; display:grid; grid-template-columns:repeat(12, 1fr); border:2px solid var(--ink); border-width:2px 0 0 2px; }
-  .ll-months li{ border:2px solid var(--ink); border-width:0 2px 2px 0; text-align:center; padding:6px 2px; font-size:14px; }
-  .ll-months b{ display:block; font-family:var(--display); font-weight:400; font-size:26px; line-height:1.15; }
-  .ll-cost{ font-size:16px; line-height:1.5; margin-top:18px; max-width:44em; }
-  .ll-foot{ display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; } .ll-foot .btn{ font-size:15px; padding:11px 16px; box-shadow:3px 3px 0 var(--ink); }
-  .ll-credit{ font-size:14px; margin-top:20px; max-width:56em; } .ll-credit a{ color:var(--teal-deep); }
-  #llPlateWrap{ margin-top:22px; } #llCv{ display:block; width:100%; max-width:900px; height:auto; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--coral); }
-  .ll-form select:focus-visible, .ll-dusk input:focus-visible, .ll-foot .btn:focus-visible{ outline:4px solid var(--coral); outline-offset:2px; }
-  @media (max-width:620px){ .ll-form{ grid-template-columns:1fr 1fr; gap:12px; } .ll-form label:first-child{ grid-column:1 / -1; } .ll-sides{ gap:10px; } .ll-side{ padding:10px; } .ll-months{ grid-template-columns:repeat(6, 1fr); } }
+  .late-form{ display:grid; grid-template-columns:repeat(auto-fit, minmax(138px, 1fr)); gap:16px; } .late-form label:first-child{ grid-column:span 2; }
+  .late-form label{ font-size:15px; font-weight:700; min-width:0; }
+  .late-form select{ display:block; width:100%; min-height:48px; margin-top:5px; padding:8px 27px 8px 11px; font-family:var(--serif); font-size:16px; color:var(--ink); border:3px solid var(--ink); border-radius:0; appearance:none; background:linear-gradient(45deg, transparent 50%, var(--ink) 50%) right 17px center / 7px 7px no-repeat, linear-gradient(-45deg, transparent 50%, var(--ink) 50%) right 10px center / 7px 7px no-repeat, var(--paper); }
+  .late-placesay{ font-size:15px; min-height:22px; margin-top:8px; color:var(--teal-deep); }
+  .late-dusk{ display:flex; gap:12px; align-items:center; min-height:44px; font-size:16px; cursor:pointer; margin:4px 0 20px; }
+  .late-dusk input{ appearance:none; flex:0 0 28px; width:28px; height:28px; border:3px solid var(--ink); background:var(--paper); cursor:pointer; }
+  .late-dusk input:checked{ background:linear-gradient(var(--ink), var(--ink)) center / 14px 14px no-repeat, var(--acid); }
+  .late-say{ border-left:8px solid var(--coral); padding:4px 0 4px 18px; }
+  .late-say b{ display:block; font-family:var(--display); font-weight:400; font-size:clamp(34px, 6vw, 64px); line-height:1; text-transform:uppercase; }
+  .late-say p{ font-size:18px; line-height:1.45; margin-top:8px; max-width:38em; }
+  .late-sides{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:24px 0; }
+  .late-side{ border:3px solid var(--ink); padding:14px 16px; min-width:0; } .late-side.after{ background:var(--acid); }
+  .late-side small{ display:block; font-size:15px; } .late-side p{ font-size:15px; }
+  .late-side b{ display:block; font-family:var(--display); font-weight:400; font-size:clamp(26px, 4vw, 38px); line-height:1.1; text-transform:uppercase; margin:4px 0 6px; }
+  .late-balls{ display:flex; flex-wrap:wrap; gap:5px; min-height:22px; margin-bottom:8px; }
+  .late-balls i{ width:22px; height:22px; border-radius:50%; border:3px solid var(--ink); background:var(--paper); }
+  .late-chart{ display:block; width:100%; height:320px; }
+  .late-key{ display:flex; flex-wrap:wrap; gap:6px 20px; font-size:14px; margin-top:8px; }
+  .late-key i{ display:inline-block; width:14px; height:14px; border:2px solid var(--ink); vertical-align:-2px; margin-right:4px; }
+  .late-key .play{ background:var(--acid); } .late-key .early{ background:var(--teal); } .late-key .dark{ background:var(--teal-deep); } .late-key .turn{ background:var(--coral); }
+  .late-h{ font-family:var(--display); font-weight:400; font-size:20px; text-transform:uppercase; color:var(--teal-deep); margin:24px 0 10px; }
+  .late-months{ list-style:none; display:grid; grid-template-columns:repeat(12, 1fr); border:2px solid var(--ink); border-width:2px 0 0 2px; }
+  .late-months li{ border:2px solid var(--ink); border-width:0 2px 2px 0; text-align:center; padding:6px 2px; font-size:14px; }
+  .late-months b{ display:block; font-family:var(--display); font-weight:400; font-size:26px; line-height:1.15; }
+  .late-cost{ font-size:16px; line-height:1.5; margin-top:18px; max-width:44em; }
+  .late-done{ align-self:center; font-size:15px; }
+  .late-foot{ display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; } .late-foot .btn{ font-size:15px; padding:11px 16px; box-shadow:3px 3px 0 var(--ink); }
+  .late-credit{ font-size:14px; margin-top:20px; max-width:56em; } .late-credit a{ color:var(--teal-deep); }
+  #latePlateWrap{ margin-top:22px; } #lateCv{ display:block; width:100%; max-width:900px; height:auto; border:3px solid var(--ink); box-shadow:8px 8px 0 var(--coral); }
+  .late-form select:focus-visible, .late-dusk input:focus-visible, .late-foot .btn:focus-visible{ outline:4px solid var(--coral); outline-offset:2px; }
+  @media (max-width:620px){ .late-form{ grid-template-columns:1fr 1fr; gap:12px; } .late-form label:first-child{ grid-column:1 / -1; } .late-sides{ gap:10px; } .late-side{ padding:10px; } .late-months{ grid-template-columns:repeat(6, 1fr); } }
+  @media (max-width:370px){ .late-form{ grid-template-columns:1fr; } }
 
   /* ================= THE DRAW (issue 020) ================= */
   .dr-hats{ display:grid; grid-template-columns:1fr 1fr; gap:22px; }
@@ -460,6 +462,7 @@
     .split .ctrl, .metro-visual{ border-right:none; border-bottom:4px solid var(--ink); }
     .pw-verdict, .sd-split, .species{ grid-template-columns:1fr; }
   }
+  .fromissue, .fromissue a{ color:var(--ink); font-size:13px; }
 </style>
 </head>
 <body>
@@ -1260,28 +1263,29 @@
         <span class="tm" style="color:var(--paper);">Sponsored by Office Noun · Same owner as this zine</span>
       </div>
       <div class="shell-body">
-        <div class="ll-form">
-          <label for="llPlace">Her court<select id="llPlace"></select></label>
-          <label for="llOff">She's off work at<select id="llOff"></select></label>
-          <label for="llDrive">Door to baseline<select id="llDrive"></select></label>
-          <label for="llPer">One game takes<select id="llPer"></select></label>
-          <label for="llYear">Year<select id="llYear"></select></label>
+        <div class="late-form">
+          <label for="latePlace">Her court<select id="latePlace"></select></label>
+          <label for="lateOff">She's off work at<select id="lateOff"></select></label>
+          <label for="lateDrive">Door to baseline<select id="lateDrive"></select></label>
+          <label for="latePer">One game takes<select id="latePer"></select></label>
+          <label for="lateYear">Year<select id="lateYear"></select></label>
         </div>
-        <p class="ll-placesay" id="llPlaceSay" role="status"></p>
-        <label class="ll-dusk"><input type="checkbox" id="llDusk"> Play on past sunset until it's properly dark. Somebody will say they can still see it.</label>
-        <div class="ll-say" aria-live="polite"><b id="llBig"></b><p id="llWhy"></p></div>
-        <div class="ll-sides" id="llSides"></div>
-        <canvas class="ll-chart" id="llChart" role="img"></canvas>
-        <p class="ll-key"><span><i class="play"></i> light she can play in</span><span><i class="early"></i> light while she's still at work or driving</span><span><i class="dark"></i> dark</span><span><i class="turn"></i> the clocks change</span></p>
-        <h4 class="ll-h">Games after work, on the 15th</h4>
-        <ol class="ll-months" id="llMonths"></ol>
-        <p class="ll-cost" id="llCost"></p>
-        <div class="ll-foot">
-          <button type="button" class="btn" id="llPrint">Make the card</button>
-          <a class="btn" id="llSave" download="thas-her-the-late-light.png" hidden>Save the card</a>
+        <p class="late-placesay" id="latePlaceSay" role="status"></p>
+        <label class="late-dusk"><input type="checkbox" id="lateDusk"> Play on past sunset until it's properly dark. Somebody will say they can still see it.</label>
+        <div class="late-say" aria-live="polite"><b id="lateBig"></b><p id="lateWhy"></p></div>
+        <div class="late-sides" id="lateSides"></div>
+        <canvas class="late-chart" id="lateChart" role="img"></canvas>
+        <p class="late-key"><span><i class="play"></i> light she can play in</span><span><i class="early"></i> light while she's still at work or driving</span><span><i class="dark"></i> dark</span><span><i class="turn"></i> the clocks change</span></p>
+        <h4 class="late-h">Games after work, on the 15th</h4>
+        <ol class="late-months" id="lateMonths"></ol>
+        <p class="late-cost" id="lateCost"></p>
+        <div class="late-foot">
+          <button type="button" class="btn" id="latePrint">Make the card</button>
+          <a class="btn" id="lateSave" download="thas-her-the-late-light.png" hidden>Save the card</a>
+          <span class="late-done" id="lateDone" role="status"></span>
         </div>
-        <div id="llPlateWrap" hidden><canvas id="llCv" width="1200" height="800" role="img" aria-label="Her late light card: the two evenings either side of the clock change, and the year of light after work, with the sponsor credit at the foot."></canvas></div>
-        <p class="ll-credit">Sun times are worked out in this browser, for flat ground and a clear sky. Hills, trees and clouds take their own cut. The clock changes are the ones this browser knows about; if the law changes, an updated browser will know. Her answers stay in this browser. The Late Light is sponsored by <a href="https://officenoun.xyz/apps/" rel="sponsored noopener" target="_blank">Office Noun</a>. Same owner as this zine.</p>
+        <div id="latePlateWrap" hidden><canvas id="lateCv" width="1200" height="800" role="img" aria-label="Her late light card: the two evenings either side of the clock change, and the year of light after work, with the sponsor credit at the foot."></canvas></div>
+        <p class="late-credit">Sun times are worked out in this browser, for flat ground and a clear sky. Hills, trees and clouds take their own cut. The clock changes are the ones this browser knows about; if the law changes, an updated browser will know. Her answers stay in this browser. The Late Light is sponsored by <a href="https://officenoun.xyz/apps/" rel="sponsored noopener" target="_blank">Office Noun</a>. Same owner as this zine.</p>
       </div>
     </div>
   </div>
@@ -3119,9 +3123,9 @@
     /* light engine: end */
 
     var $ = function(id){ return document.getElementById(id); };
-    var placeEl = $("llPlace"), offEl = $("llOff"), driveEl = $("llDrive"), perEl = $("llPer"), yearEl = $("llYear"), duskEl = $("llDusk");
-    var bigEl = $("llBig"), whyEl = $("llWhy"), sides = $("llSides"), costEl = $("llCost"), chart = $("llChart"), monthsEl = $("llMonths"), placeSay = $("llPlaceSay");
-    var printBtn = $("llPrint"), saveBtn = $("llSave"), wrap = $("llPlateWrap"), cv = $("llCv"), here = null, now = null;
+    var placeEl = $("latePlace"), offEl = $("lateOff"), driveEl = $("lateDrive"), perEl = $("latePer"), yearEl = $("lateYear"), duskEl = $("lateDusk");
+    var bigEl = $("lateBig"), whyEl = $("lateWhy"), sides = $("lateSides"), costEl = $("lateCost"), chart = $("lateChart"), monthsEl = $("lateMonths"), placeSay = $("latePlaceSay");
+    var printBtn = $("latePrint"), saveBtn = $("lateSave"), wrap = $("latePlateWrap"), cv = $("lateCv"), doneSay = $("lateDone"), here = null, now = null, asking = false, last = "elsegundo";
 
     var WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
     function word(n){ return WORDS[n] || String(n); }
@@ -3136,15 +3140,17 @@
     function range(a, b, step, say){ var out = []; for (var i = a; i <= b; i += step) out.push([String(i), say(i)]); return out; }
 
     function load(){ try { var s = JSON.parse(localStorage.getItem(KEY)); return s && typeof s === "object" ? s : {}; } catch(e){ return {}; } }
-    function save(){ try { localStorage.setItem(KEY, JSON.stringify({ place: placeEl.value, off: offEl.value, drive: driveEl.value, per: perEl.value, dusk: duskEl.checked, here: here })); } catch(e){} }
+    function save(){ try { localStorage.setItem(KEY, JSON.stringify({ place: picked(), off: offEl.value, drive: driveEl.value, per: perEl.value, dusk: duskEl.checked, here: here })); } catch(e){} }
     function goodHere(h){
       if (!h || typeof h.lat !== "number" || typeof h.lon !== "number" || !(Math.abs(h.lat) <= 90) || !(Math.abs(h.lon) <= 180) || typeof h.tz !== "string") return null;
       try { wall(0, h.tz); } catch(e){ return null; }
       return { lat: h.lat, lon: h.lon, tz: h.tz };
     }
+    // until the browser answers, "here" still means the last place she picked
+    function picked(){ return placeEl.value === "here" && !here ? last : placeEl.value; }
     function place(){
-      if (placeEl.value === "here" && here) return { name: "where she's standing", title: "HER COURT", lat: here.lat, lon: here.lon, tz: here.tz };
-      var p = PLACES.filter(function(x){ return x[0] === placeEl.value; })[0] || PLACES[0];
+      if (picked() === "here") return { name: "where she's standing", title: "HER COURT", lat: here.lat, lon: here.lon, tz: here.tz };
+      var p = PLACES.filter(function(x){ return x[0] === picked(); })[0] || PLACES[0];
       return { name: p[1].split(",")[0], title: p[1].toUpperCase(), lat: p[2], lon: p[3], tz: p[4] };
     }
 
@@ -3193,7 +3199,7 @@
     function render(){
       var p = place(), yr = Number(yearEl.value), arrive = Number(offEl.value) + Number(driveEl.value), per = Number(perEl.value), dusk = duskEl.checked;
       var r = compare(p, yr, arrive, per, dusk);
-      wrap.hidden = true; saveBtn.hidden = true; placeSay.textContent = "";
+      wrap.hidden = true; saveBtn.hidden = true; doneSay.textContent = ""; if (!asking) placeSay.textContent = "";
       sides.textContent = ""; monthsEl.textContent = "";
       if (!r){ now = null; bigEl.textContent = "The clocks stay put"; whyEl.textContent = "This browser says nobody changes a clock in " + yr + ". Somebody finally wrote to them."; costEl.textContent = ""; printBtn.disabled = true; chart.hidden = true; return; }
       printBtn.disabled = false; chart.hidden = false;
@@ -3201,10 +3207,10 @@
       for (var d = Date.UTC(yr, 0, 1); d < Date.UTC(yr + 1, 0, 1); d += DAY) now.ends.push(lightEnd(p, d, dusk));
       now.say = verdict(r, arrive, per); bigEl.textContent = now.say[0]; whyEl.textContent = now.say[1];
       [r.before, r.after].forEach(function(s, i){
-        var box = el("div", undefined, "ll-side" + (i ? " after" : ""));
+        var box = el("div", undefined, "late-side" + (i ? " after" : ""));
         box.appendChild(el("small", dated(s.day)));
         box.appendChild(el("b", cap(many(s.games, "game"))));
-        var row = el("div", undefined, "ll-balls"); row.setAttribute("aria-hidden", "true");
+        var row = el("div", undefined, "late-balls"); row.setAttribute("aria-hidden", "true");
         for (var k = 0; k < Math.min(s.games, 12); k++) row.appendChild(el("i"));
         box.appendChild(row);
         box.appendChild(el("p", "There by " + clock(arrive) + ". " + endSay(s.end) + "."));
@@ -3224,41 +3230,41 @@
       function fit(t, size, max, face){ do x.font = size + "px " + face; while (x.measureText(t).width > max && --size > 12); return t; }
       x.fillStyle = PAPER; x.fillRect(0, 0, W, H); x.fillStyle = INK; x.fillRect(0, 0, W, 150);
       x.textAlign = "left"; x.textBaseline = "alphabetic"; x.font = "68px Anton, Impact, sans-serif"; x.fillStyle = CORAL; x.fillText("THE LATE LIGHT", 34, 89); x.fillStyle = PAPER; x.fillText("THE LATE LIGHT", 30, 86);
-      x.fillStyle = ACID; x.font = "700 14px Menlo, monospace"; x.fillText("THAS HER Nº 021 · " + now.place.title + " · " + now.year + " · THERE BY " + clock(now.arrive) + " · " + now.per + " MINUTES A GAME", 30, 124);
+      x.fillStyle = ACID; x.fillText(fit(now.place.title + " · " + now.year + " · THERE BY " + clock(now.arrive) + " · " + now.per + " MINUTES A GAME", 23, W - 260, "Menlo, monospace"), 30, 126);
       x.fillStyle = ACID; x.beginPath(); x.arc(W - 110, 150, 72, Math.PI, 0); x.fill();
       x.fillStyle = INK; x.fillText(fit(now.say[0].toUpperCase(), 74, W - 60, "Anton, Impact, sans-serif"), 30, 246);
       [r.before, r.after].forEach(function(s, i){
         var a = 30 + i * 580;
         x.fillStyle = i ? ACID : PAPER; x.strokeStyle = INK; x.lineWidth = 3; x.fillRect(a, 274, 560, 104); x.strokeRect(a, 274, 560, 104);
-        x.fillStyle = INK; x.font = "700 15px Menlo, monospace"; x.fillText(dated(s.day).toUpperCase(), a + 18, 304);
-        x.font = "38px Anton, Impact, sans-serif"; x.fillText(many(s.games, "game").toUpperCase(), a + 18, 356);
-        x.font = "17px Georgia, serif"; x.textAlign = "right"; x.fillText(endSay(s.end), a + 542, 354); x.textAlign = "left";
+        x.fillStyle = INK; x.font = "700 24px Menlo, monospace"; x.fillText(dated(s.day).toUpperCase(), a + 18, 308);
+        x.font = "38px Anton, Impact, sans-serif"; x.fillText(many(s.games, "game").toUpperCase(), a + 18, 361);
+        x.font = "27px Georgia, serif"; x.textAlign = "right"; x.fillText(endSay(s.end), a + 542, 359); x.textAlign = "left";
       });
-      year(x, 30, 404, W - 60, 320, 15);
-      x.fillStyle = INK; x.fillRect(0, H - 48, W, 48); x.fillStyle = ACID; x.font = "700 14px Menlo, monospace";
-      x.fillText("SPONSORED BY OFFICE NOUN (OFFICENOUN.XYZ). SAME OWNER AS THAS HER.", 30, H - 19); x.textAlign = "right"; x.fillText("THASHER.XYZ", W - 30, H - 19); x.textAlign = "left";
+      year(x, 30, 400, W - 60, 322, 22);
+      x.fillStyle = INK; x.fillRect(0, H - 64, W, 64); x.fillStyle = ACID; x.font = "700 24px Menlo, monospace";
+      x.fillText("SPONSORED BY OFFICE NOUN. SAME OWNER AS THIS ZINE.", 30, H - 23); x.textAlign = "right"; x.fillText("THASHER.XYZ Nº 021", W - 30, H - 23); x.textAlign = "left";
       x.globalAlpha = .05; x.fillStyle = INK; for (var g = 0; g < 7000; g++) x.fillRect(Math.random() * W, Math.random() * H, 1.4, 1.4); x.globalAlpha = 1;
     }
     printBtn.addEventListener("click", function(){
       if (!now) return;
       var type = document.fonts && document.fonts.load ? document.fonts.load("68px Anton").catch(function(){}) : Promise.resolve();
       type.then(function(){
-        plate(); wrap.hidden = false; saveBtn.href = cv.toDataURL("image/png"); saveBtn.hidden = false;
+        plate(); wrap.hidden = false; saveBtn.href = cv.toDataURL("image/png"); saveBtn.hidden = false; doneSay.textContent = "The card is ready to save.";
         wrap.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
       });
     });
 
     function places(value){ options(placeEl, PLACES.map(function(p){ return [p[0], p[1]]; }).concat([["here", here ? "Where I'm standing" : "Where I'm standing (asks first)"]]), value); }
-    var last = "elsegundo";
     placeEl.addEventListener("change", function(){
-      if (placeEl.value !== "here"){ last = placeEl.value; save(); return render(); }
-      var back = function(why){ placeEl.value = last; render(); placeSay.textContent = why; };
+      asking = placeEl.value === "here";
+      if (!asking){ last = placeEl.value; save(); return render(); }
+      var back = function(why){ asking = false; placeEl.value = last; save(); render(); placeSay.textContent = why; };
       if (!navigator.geolocation) return back("This browser won't say where it is. Pick the nearest city.");
       placeSay.textContent = "Asking the browser where you are…";
       navigator.geolocation.getCurrentPosition(function(pos){
         if (placeEl.value !== "here") return; // she picked a city while it was looking
         here = { lat: Math.round(pos.coords.latitude * 10) / 10, lon: Math.round(pos.coords.longitude * 10) / 10, tz: Intl.DateTimeFormat().resolvedOptions().timeZone };
-        last = "here"; places("here"); save(); render();
+        asking = false; last = "here"; places("here"); save(); render();
       }, function(){ if (placeEl.value === "here") back("No location, no problem. Pick the nearest city."); }, { timeout: 15000, maximumAge: 3600000 });
     });
     [offEl, driveEl, perEl, yearEl, duskEl].forEach(function(n){ n.addEventListener("change", function(){ save(); render(); }); });
@@ -3268,7 +3274,7 @@
       if (turn && Date.UTC(first, today.getMonth(), today.getDate()) > turn.day + DAY) first++; // this year's hour is spent; show the next one
       here = goodHere(s.here);
       places(s.place === "here" && !here ? "elsegundo" : s.place || "elsegundo"); last = placeEl.value;
-      options(offEl, range(840, 1200, 15, clock), 1050); options(driveEl, range(0, 60, 5, function(m){ return m ? mins(m) : "She's already there"; }), 25);
+      options(offEl, range(840, 1200, 15, clock), 1050); options(driveEl, range(0, 60, 5, function(m){ return m ? mins(m) : "No trip"; }), 25);
       options(perEl, range(10, 30, 5, mins), 15); options(yearEl, range(first, Math.max(first + 2, 2028), 1, String), yearEl.value || first);
       [[offEl, s.off], [driveEl, s.drive], [perEl, s.per]].forEach(function(p){ if (Array.from(p[0].options).some(function(o){ return o.value === p[1]; })) p[0].value = p[1]; });
       duskEl.checked = s.dusk === true;
